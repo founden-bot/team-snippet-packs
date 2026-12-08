@@ -1,0 +1,62 @@
+[
+  {
+    "name": "SEV-1 / SEV-2 incident declaration",
+    "text": ":rotating_light: **INCIDENT DECLARED ({date} {time})**\n- **Severity:** SEV-[1/2]\n- **Commander:** @[name]\n- **Customer impact:** {cursor}\n- **Affected service:** [service]\n- **Status page:** [URL]\n- **Next update:** in 15 minutes",
+    "keyword": "/sev1"
+  },
+  {
+    "name": "Incident mitigated / monitoring update",
+    "text": "**Incident Mitigated ({date} {time})**\n- **Mitigation taken:** {cursor}\n- **Metrics:** Error rate and p99 latency returning to baseline\n- **Monitoring window:** Watching for 30 minutes before declaring resolved\n- **Postmortem owner:** @[name]",
+    "keyword": "/sevmit"
+  },
+  {
+    "name": "Blameless postmortem skeleton",
+    "text": "# Incident Postmortem: {cursor}\n- **Date:** {date}\n- **Duration:** [start] to [end] UTC\n- **Severity & Impact:** \n\n## Root Cause\n\n## Timeline (UTC)\n- HH:MM - \n\n## What Went Well / What Got Lucky\n\n## Action Items (Owner + Due Date)\n- [ ] ",
+    "keyword": "/postm"
+  },
+  {
+    "name": "PR approval with non-blocking comments",
+    "text": "LGTM with a couple of non-blocking notes below. Feel free to merge once CI is green: {cursor}",
+    "keyword": "/prlgtm"
+  },
+  {
+    "name": "PR request changes (blocking)",
+    "text": "**Blocking before merge:** {cursor}\n\nHappy to re-review right away once this is addressed.",
+    "keyword": "/prblock"
+  },
+  {
+    "name": "Database migration safety checklist",
+    "text": "## Migration Safety Checklist ({date})\n- [ ] Backward compatible with currently running app version\n- [ ] No full-table lock on hot tables (CREATE INDEX CONCURRENTLY / expand-contract)\n- [ ] Rollback plan verified: {cursor}\n- [ ] Tested against staging row volume",
+    "keyword": "/dbmig"
+  },
+  {
+    "name": "Production rollback log entry",
+    "text": "**Production Rollback ({date} {time})**\n- **Reverted commit/release:** {clipboard}\n- **Reason:** {cursor}\n- **Verification:** Health checks green, error budget stabilized\n- **Follow-up issue:** #[id]",
+    "keyword": "/rollbk"
+  },
+  {
+    "name": "On-call shift handoff note",
+    "text": "## On-Call Handoff ({date})\n- **Outgoing:** @[name] -> **Incoming:** @[name]\n- **Active alerts / muted monitors:** {cursor}\n- **Open incidents / risky deploys:** None\n- **Follow-ups from this shift:** ",
+    "keyword": "/oncall"
+  },
+  {
+    "name": "Engineering RFC / design doc header",
+    "text": "# RFC: {cursor}\n- **Author:** [Name] | **Date:** {date} | **Status:** Draft\n- **Reviewers:** \n\n## Problem Statement\n\n## Proposed Design\n\n## Security, Reliability & Cost Impact\n\n## Rollout & Rollback Plan",
+    "keyword": "/rfc"
+  },
+  {
+    "name": "Release notes / changelog block",
+    "text": "## Release [vX.Y.Z] ({date})\n### Added\n- {cursor}\n\n### Fixed\n- \n\n### Rollback / Verification\n- ",
+    "keyword": "/relnote"
+  },
+  {
+    "name": "PR security & auth review check",
+    "text": "Security check on this endpoint: can we confirm server-side authorization (`auth.uid()` / ownership check) and input validation are enforced before {cursor}?",
+    "keyword": "/prsec"
+  },
+  {
+    "name": "Flaky test quarantine ticket",
+    "text": "**Flaky Test Report ({date})**\n- **Test:** `{cursor}`\n- **Failing CI run:** {clipboard}\n- **Failure mode:** \n- **Owner:** @[name]",
+    "keyword": "/flaky"
+  }
+]

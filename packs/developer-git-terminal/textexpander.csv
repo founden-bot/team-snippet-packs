@@ -1,0 +1,50 @@
+abbreviation,snippet,label
+"/gfeat","git commit -m ""feat({cursor}): ""","Conventional feat commit"
+"/gfix","git commit -m ""fix({cursor}): ""","Conventional fix commit"
+"/grebase","git fetch origin && git rebase -i origin/main","Interactive rebase on main"
+"/gundo","git reset --soft HEAD~1","Undo last commit keep changes"
+"/gclean","git branch --merged main | grep -vE ""^(\*|  main$|  master$)"" | xargs -r git branch -d","Delete merged local branches"
+"/glog","git log --oneline --graph --decorate -n 20","Compact Git graph log"
+"/prdesc","## Summary
+- {cursor}
+
+## Root Cause / Context
+- 
+
+## Verification
+- [ ] Unit / integration tests pass
+- [ ] Type-check and lint clean
+- [ ] Verified locally or on staging","Pull request description template"
+"/bugrep","**Environment:** macOS / commit [sha]
+**Expected:** 
+**Actual:** 
+**Steps to reproduce:**
+1. {cursor}
+2. 
+**Logs / trace:**
+```
+
+```","Bug report template"
+"/curlpost","curl -sS -X POST ""{clipboard}"" \
+  -H ""Content-Type: application/json"" \
+  -d '{""{cursor}"": """"}' | jq .","cURL JSON POST command"
+"/sshtun","ssh -N -L {cursor}5432:127.0.0.1:5432 user@host","SSH local port forward"
+"/dprune","docker system prune -af --volumes","Docker disk cleanup"
+"/portwho","lsof -nP -iTCP:{cursor}3000 -sTCP:LISTEN","Find process listening on port"
+"/incid","**Incident Update ({date})**
+- **Status:** Investigating / Mitigated / Resolved
+- **Impact:** {cursor}
+- **Current action:** 
+- **Next update:** in 30 minutes","Incident status update"
+"/adr","# ADR: {cursor}
+Date: {date}
+Status: Proposed
+
+## Context
+
+## Decision
+
+## Alternatives Considered
+
+## Consequences","Architecture decision record (ADR)"
+"/crnit","nit (non-blocking): {cursor}","Code review nitpick prefix"

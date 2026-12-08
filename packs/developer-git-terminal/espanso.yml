@@ -1,0 +1,85 @@
+matches:
+  - trigger: /gfeat
+    replace: 'git commit -m "feat({cursor}): "'
+    label: Conventional feat commit
+  - trigger: /gfix
+    replace: 'git commit -m "fix({cursor}): "'
+    label: Conventional fix commit
+  - trigger: /grebase
+    replace: git fetch origin && git rebase -i origin/main
+    label: Interactive rebase on main
+  - trigger: /gundo
+    replace: git reset --soft HEAD~1
+    label: Undo last commit keep changes
+  - trigger: /gclean
+    replace: git branch --merged main | grep -vE "^(\*|  main$|  master$)" | xargs -r git branch -d
+    label: Delete merged local branches
+  - trigger: /glog
+    replace: git log --oneline --graph --decorate -n 20
+    label: Compact Git graph log
+  - trigger: /prdesc
+    replace: |-
+      ## Summary
+      - {cursor}
+
+      ## Root Cause / Context
+      - 
+
+      ## Verification
+      - [ ] Unit / integration tests pass
+      - [ ] Type-check and lint clean
+      - [ ] Verified locally or on staging
+    label: Pull request description template
+  - trigger: /bugrep
+    replace: |-
+      **Environment:** macOS / commit [sha]
+      **Expected:** 
+      **Actual:** 
+      **Steps to reproduce:**
+      1. {cursor}
+      2. 
+      **Logs / trace:**
+      ```
+
+      ```
+    label: Bug report template
+  - trigger: /curlpost
+    replace: |-
+      curl -sS -X POST "{clipboard}" \
+        -H "Content-Type: application/json" \
+        -d '{"{cursor}": ""}' | jq .
+    label: cURL JSON POST command
+  - trigger: /sshtun
+    replace: ssh -N -L {cursor}5432:127.0.0.1:5432 user@host
+    label: SSH local port forward
+  - trigger: /dprune
+    replace: docker system prune -af --volumes
+    label: Docker disk cleanup
+  - trigger: /portwho
+    replace: lsof -nP -iTCP:{cursor}3000 -sTCP:LISTEN
+    label: Find process listening on port
+  - trigger: /incid
+    replace: |-
+      **Incident Update ({date})**
+      - **Status:** Investigating / Mitigated / Resolved
+      - **Impact:** {cursor}
+      - **Current action:** 
+      - **Next update:** in 30 minutes
+    label: Incident status update
+  - trigger: /adr
+    replace: |-
+      # ADR: {cursor}
+      Date: {date}
+      Status: Proposed
+
+      ## Context
+
+      ## Decision
+
+      ## Alternatives Considered
+
+      ## Consequences
+    label: Architecture decision record (ADR)
+  - trigger: /crnit
+    replace: "nit (non-blocking): {cursor}"
+    label: Code review nitpick prefix

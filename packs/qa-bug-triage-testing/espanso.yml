@@ -1,0 +1,77 @@
+matches:
+  - trigger: /qabug
+    replace: |-
+      **Bug Report ({date})**
+      - **Build / Env:** [staging / prod] | [version]
+      - **URL / Screen:** {clipboard}
+      - **Steps to Reproduce:**
+        1. {cursor}
+        2. 
+      - **Expected Result:** 
+      - **Actual Result:** 
+      - **Severity:** [Blocker / High / Medium / Low]
+    label: Full bug reproduction report
+  - trigger: /qago
+    replace: |-
+      **QA Release Sign-Off ({date} {time})**
+      - **Release:** [vX.Y.Z] ({clipboard})
+      - **Status:** GO / HOLD
+      - **Smoke suite:** Passed
+      - **Known non-blocking issues:** {cursor}
+    label: Release QA sign-off
+  - trigger: /qahold
+    replace: |-
+      **RELEASE HOLD ({date} {time})**
+      - **Blocker ticket:** {clipboard}
+      - **Regression observed:** {cursor}
+      - **Required before ship:** Fix verified on staging + green CI
+    label: Release hold / blocker alert
+  - trigger: /qamatrix
+    replace: |-
+      **Cross-Browser Verification ({date})**
+      - [ ] Chrome Desktop (1440px)
+      - [ ] Safari macOS (1440px)
+      - [ ] Firefox Desktop
+      - [ ] Mobile viewport (375px / 320px, zero horizontal overflow)
+      - Notes: {cursor}
+    label: Browser & viewport test matrix
+  - trigger: /qaverif
+    replace: Verified fixed on `[staging / prod]` build `[sha]` on {date}. Tested primary path + edge case ({cursor}). Closing ticket.
+    label: Verified fixed on staging
+  - trigger: /qanorepro
+    replace: "Attempted to reproduce on `[env / version]` ({date}) following the listed steps without seeing the failure. Could you share: account ID, exact timestamp, and a short screen recording or console log?"
+    label: Cannot reproduce / need more info
+  - trigger: /qadup
+    replace: Closing as duplicate of {clipboard}. Added this report's reproduction context and affected customer count to the parent ticket.
+    label: Duplicate bug link
+  - trigger: /qaa11y
+    replace: |-
+      **Accessibility Check ({date})**
+      - [ ] Full keyboard tab order + visible focus rings
+      - [ ] Form inputs have explicit labels + error `role="alert"`
+      - [ ] Contrast passes WCAG AA
+      - [ ] Touch targets >= 44px on mobile
+      - Findings: {cursor}
+    label: Accessibility quick audit checklist
+  - trigger: /qaapi
+    replace: |-
+      **API Edge-Case Pass ({date})**
+      - [ ] Unauthenticated -> 401
+      - [ ] Wrong tenant / unauthorized -> 403
+      - [ ] Malformed JSON / missing fields -> 400
+      - [ ] Idempotency / double-submit safe
+      - Notes: {cursor}
+    label: API contract edge-case checklist
+  - trigger: /qareset
+    replace: "Heads up team: resetting staging seed data at {time} ({date}) for [reason]. Expect a 2-minute blip on staging tests."
+    label: Staging environment reset notice
+  - trigger: /qasev
+    replace: "Triaged as **P[1/2/3]** on {date}: affects [scope of users], workaround available: [Yes / No]. Targeting [sprint / release]: {cursor}"
+    label: Triage severity justification
+  - trigger: /qahotfix
+    replace: |-
+      **Hotfix Verified ({date} {time})**
+      - **PR / Commit:** {clipboard}
+      - **Verified on production:** {cursor}
+      - **Logs / Error rate:** Clean after deploy
+    label: Hotfix verification summary

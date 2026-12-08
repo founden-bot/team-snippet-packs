@@ -1,0 +1,73 @@
+abbreviation,snippet,label
+"/sqldedup","WITH ranked AS (
+  SELECT *,
+    ROW_NUMBER() OVER (PARTITION BY {cursor}user_id ORDER BY updated_at DESC) AS rn
+  FROM table_name
+)
+SELECT * FROM ranked WHERE rn = 1;","Dedupe latest row per key"
+"/sqldaily","SELECT
+  DATE_TRUNC('day', created_at)::date AS day,
+  COUNT(*) AS rows,
+  COUNT(DISTINCT user_id) AS unique_users
+FROM {cursor}events
+WHERE created_at >= NOW() - INTERVAL '30 days'
+GROUP BY 1
+ORDER BY 1 DESC;","Daily count rollup (last 30 days)"
+"/sqlroll","SELECT
+  day,
+  metric,
+  ROUND(AVG(metric) OVER (ORDER BY day ROWS BETWEEN 6 PRECEDING AND CURRENT ROW), 2) AS rolling_7d
+FROM {cursor}daily_metrics
+ORDER BY day DESC;","7-day rolling average"
+"/sqlwow","WITH weekly AS (
+  SELECT DATE_TRUNC('week', created_at)::date AS wk, COUNT(*) AS n
+  FROM {cursor}events
+  GROUP BY 1
+)
+SELECT
+  wk,
+  n,
+  LAG(n) OVER (ORDER BY wk) AS prev_wk,
+  ROUND(100.0 * (n - LAG(n) OVER (ORDER BY wk)) / NULLIF(LAG(n) OVER (ORDER BY wk), 0), 1) AS wow_pct
+FROM weekly
+ORDER BY wk DESC;","Week-over-week growth"
+"/sqlpct","ROUND(100.0 * {cursor}numerator / NULLIF(denominator, 0), 2)","Safe division percentage"
+"/sqlfunnel","SELECT
+  COUNT(DISTINCT CASE WHEN event = 'visit' THEN user_id END) AS step1_visit,
+  COUNT(DISTINCT CASE WHEN event = 'signup' THEN user_id END) AS step2_signup,
+  COUNT(DISTINCT CASE WHEN event = 'paid' THEN user_id END) AS step3_paid
+FROM {cursor}analytics_events
+WHERE created_at >= NOW() - INTERVAL '30 days';","Funnel step conversion"
+"/sqlexp","EXPLAIN (ANALYZE, BUFFERS, VERBOSE)
+{cursor}","EXPLAIN ANALYZE with buffers"
+"/sqlsize","SELECT
+  relname AS table_name,
+  pg_size_pretty(pg_total_relation_size(relid)) AS total_size,
+  n_live_tup AS est_rows
+FROM pg_stat_user_tables
+ORDER BY pg_total_relation_size(relid) DESC
+LIMIT 20;","Postgres largest tables"
+"/sqlaudit","SELECT
+  COUNT(*) AS total_rows,
+  COUNT({cursor}col) AS non_null,
+  COUNT(*) - COUNT(col) AS nulls,
+  COUNT(DISTINCT col) AS distinct_vals
+FROM table_name;","Null and duplicate column audit"
+"/sqllocks","SELECT pid, state, NOW() - query_start AS duration, wait_event_type, LEFT(query, 120) AS query
+FROM pg_stat_activity
+WHERE state <> 'idle'
+ORDER BY duration DESC;","Postgres active queries and locks"
+"/sqlspine","SELECT d::date AS day
+FROM generate_series(CURRENT_DATE - INTERVAL '29 days', CURRENT_DATE, INTERVAL '1 day') AS d","Generate daily date spine"
+"/sqlcohort","WITH cohort AS (
+  SELECT user_id, DATE_TRUNC('week', MIN(created_at))::date AS cohort_wk
+  FROM {cursor}events GROUP BY 1
+)
+SELECT
+  c.cohort_wk,
+  ((DATE_TRUNC('week', e.created_at)::date - c.cohort_wk) / 7) AS wk_num,
+  COUNT(DISTINCT e.user_id) AS active_users
+FROM cohort c
+JOIN events e USING (user_id)
+GROUP BY 1, 2
+ORDER BY 1 DESC, 2;","Cohort retention skeleton"

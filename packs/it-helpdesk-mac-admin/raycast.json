@@ -1,0 +1,67 @@
+[
+  {
+    "name": "MDM profile enrollment steps",
+    "text": "Hi [first name],\n\nPlease complete your Mac device enrollment under System Settings > General > Device Management:\n1. Double-click the [Company] MDM profile and click Enroll\n2. Enter your Mac login password when prompted\n3. Reply here once Self Service appears in your Applications folder\n\nThanks,\n[Your name] (IT)",
+    "keyword": "/mdmenroll"
+  },
+  {
+    "name": "SSO / Okta password & MFA reset",
+    "text": "Hi [first name],\n\nI have triggered a one-time SSO/MFA reset after verifying your identity on our call. Open the reset link within 15 minutes, enroll Okta Verify / Authenticator on your phone, and test signing in at [SSO URL].\n\nBest,\n[Your name] (IT)",
+    "keyword": "/ssoreset"
+  },
+  {
+    "name": "VPN connection troubleshooting",
+    "text": "Hi [first name],\n\nIf VPN is stuck connecting on your Mac:\n1. Quit [Tailscale / Cloudflare WARP / GlobalProtect] from the top menu bar\n2. Toggle Wi-Fi off for 5 seconds and back on\n3. Reopen the VPN app and click Sign In via SSO\n\nIf it still fails, send a screenshot of the status window.\n\nThanks,\n[Your name]",
+    "keyword": "/vpnfix"
+  },
+  {
+    "name": "Required macOS security update notice",
+    "text": "Hi [first name],\n\nYour Mac needs the latest macOS security update ([version]) before [deadline date]. Save your open work, open System Settings > General > Software Update, and click Update Now (takes ~15 minutes).\n\nThanks,\n[Your name] (IT)",
+    "keyword": "/macupdate"
+  },
+  {
+    "name": "New-hire Mac welcome & day-one checklist",
+    "text": "Welcome aboard, [first name]!\n\nYour MacBook is shipped (tracking: [tracking URL]). On Day 1:\n1. Sign in to Wi-Fi during Setup Assistant so MDM configures your apps automatically\n2. Open 1Password / SSO from your email invite\n3. Join #[it-help] in Slack if anything asks for admin approval\n\nBest,\n[Your name]",
+    "keyword": "/newmac"
+  },
+  {
+    "name": "Software access request approved",
+    "text": "Hi [first name],\n\nYour access to [tool / role] has been approved by [approver] and provisioned via SSO. Sign out and back in to your Okta/SSO dashboard and you will see the tile live.\n\nBest,\n[Your name]",
+    "keyword": "/accessgrant"
+  },
+  {
+    "name": "Phishing report verdict",
+    "text": "Hi [first name],\n\nThanks for reporting that message before clicking. Confirmed: it is an external phishing attempt. We have blocked the sender domain across Workspace/Exchange and purged matching copies. You can safely delete it.\n\nThanks,\n[Your name] (Security / IT)",
+    "keyword": "/phishcheck"
+  },
+  {
+    "name": "Free up Mac disk space fast",
+    "text": "Hi [first name],\n\nYour Mac startup disk is above 90%. To reclaim space safely:\n1. Empty Trash and clear old `.dmg` / `.zip` installers from Downloads\n2. Open System Settings > General > Storage to review Large Files\n3. If you run Xcode or Docker, reply here and I will share the safe cache prune command.\n\nBest,\n[Your name]",
+    "keyword": "/diskfull"
+  },
+  {
+    "name": "Hardware return shipping label (offboarding)",
+    "text": "Hi [first name],\n\nAttached is a prepaid [FedEx / UPS] return label for your company MacBook and charger. Please drop the boxed laptop at any staffed location by [date] and keep the drop-off receipt.\n\nWishing you all the best,\n[Your name]",
+    "keyword": "/offboard"
+  },
+  {
+    "name": "Office printer IP setup on Mac",
+    "text": "Hi [first name],\n\nTo add the office printer on macOS:\n1. Connect to the `[Office-Corp]` Wi-Fi network\n2. Open System Settings > Printers & Scanners > Add Printer > IP tab\n3. Enter address `[printer IP]` with AirPrint / IPP protocol and click Add.\n\nBest,\n[Your name]",
+    "keyword": "/printerfix"
+  },
+  {
+    "name": "2FA hardware key / passkey enrollment",
+    "text": "Hi [first name],\n\nI have cleared your lost authenticator device after live video verification. Please register your replacement passkey or YubiKey under Security > Multi-Factor Authentication right now before closing your browser.\n\nBest,\n[Your name]",
+    "keyword": "/2fareset"
+  },
+  {
+    "name": "Fix Xcode Command Line Tools / Homebrew after macOS upgrade",
+    "text": "After a major macOS upgrade, run `xcode-select --install` in Terminal (or `sudo rm -rf /Library/Developer/CommandLineTools && xcode-select --install` if Git/Homebrew reports a missing SDK), then `brew doctor`.",
+    "keyword": "/brewfix"
+  },
+  {
+    "name": "Close resolved IT ticket",
+    "text": "Hi [first name],\n\nMarking ticket #[ticket ID] resolved since everything looks healthy on your Mac. Reply directly to this thread anytime if it pops back up and the ticket will reopen automatically.\n\nBest,\n[Your name] (IT)",
+    "keyword": "/ticketclose"
+  }
+]

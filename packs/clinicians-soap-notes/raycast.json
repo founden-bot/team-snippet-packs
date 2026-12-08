@@ -1,0 +1,62 @@
+[
+  {
+    "name": "SOAP progress note",
+    "text": "Date of Service: {date}\n\nSubjective:\n- Chief concern / interval history: {cursor}\n\nObjective:\n- Observations / vitals / presentation:\n\nAssessment:\n- Clinical impression / progress toward goals:\n\nPlan:\n- Interventions, homework, next appointment:",
+    "keyword": "/soap"
+  },
+  {
+    "name": "DAP therapy note",
+    "text": "Session Date: {date} | Modality: [In-person / Telehealth] | Duration: [50] min\n\nData:\n- Reported updates and session content: {cursor}\n\nAssessment:\n- Clinical formulation, affect, progress toward treatment plan:\n\nPlan:\n- Next session focus and client practice:",
+    "keyword": "/dap"
+  },
+  {
+    "name": "BIRP progress note",
+    "text": "Date: {date}\nBehavior: {cursor}\nIntervention: \nResponse: \nPlan: ",
+    "keyword": "/birp"
+  },
+  {
+    "name": "Mental Status Exam (MSE)",
+    "text": "Mental Status Exam:\n- Appearance / Grooming: [appropriate / neat]\n- Behavior / Psychomotor: [cooperative / calm]\n- Speech: [normal rate, rhythm, volume]\n- Mood (reported): [{cursor}]\n- Affect (observed): [congruent, full range]\n- Thought Process / Content: [linear, goal-directed; denies SI/HI/AVH]\n- Orientation / Insight / Judgment: [oriented x4; fair/good]",
+    "keyword": "/mse"
+  },
+  {
+    "name": "Initial intake assessment",
+    "text": "Intake Date: {date}\nPresenting Concern: {cursor}\nHistory of Present Symptoms:\nMedical / Medication History:\nPsychosocial & Support System:\nRisk Screening:\nInitial Treatment Goals:\nRecommended Frequency:",
+    "keyword": "/intake"
+  },
+  {
+    "name": "Telehealth consent & location check",
+    "text": "Telehealth Verification ({date}): Client identity verified; physical location at time of session confirmed; emergency contact and local emergency services confirmed; client consented to telehealth modality.",
+    "keyword": "/telechk"
+  },
+  {
+    "name": "Safety screening check",
+    "text": "Risk Assessment ({date}): Screened for suicidal ideation, self-harm, and harm to others. Client [denies / reports {cursor}] active intent or plan. Protective factors reviewed; crisis resources confirmed.",
+    "keyword": "/safety"
+  },
+  {
+    "name": "Missed appointment / no-show note",
+    "text": "No-Show Documentation ({date}): Client did not attend scheduled [time] session. Outreach attempted at [time] via [phone / portal]. Cancellation policy applied per signed intake agreement; follow-up sent to reschedule.",
+    "keyword": "/noshow"
+  },
+  {
+    "name": "Coordination of care / referral",
+    "text": "Care Coordination ({date}): With signed ROI on file, contacted [provider / specialty] regarding [purpose]. Summary of discussion: {cursor}. Follow-up needed: [yes/no].",
+    "keyword": "/refdoc"
+  },
+  {
+    "name": "Treatment plan review",
+    "text": "Treatment Plan Review ({date}):\n- Goal 1 status: [Met / Progressing / Modified]\n- Goal 2 status: [Met / Progressing / Modified]\n- Client input: {cursor}\n- Updated plan and target review date: [date]",
+    "keyword": "/txrev"
+  },
+  {
+    "name": "Discharge summary skeleton",
+    "text": "Discharge Summary ({date}):\n- Dates of Care: [start] to {date}\n- Reason for Discharge: [goals met / transfer / client request]\n- Progress Summary: {cursor}\n- Aftercare Recommendations & Referrals:",
+    "keyword": "/disch"
+  },
+  {
+    "name": "Clinical supervision note",
+    "text": "Supervision Note ({date}) | Supervisor: [Name] | Duration: [60] min\nCases / Themes Reviewed: {cursor}\nEthical / Risk Considerations:\nAction Items Before Next Supervision:",
+    "keyword": "/superv"
+  }
+]

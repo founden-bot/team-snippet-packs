@@ -1,0 +1,93 @@
+matches:
+  - trigger: /hrday1
+    replace: |-
+      Welcome to [Company], [first name]!
+
+      We are thrilled to have you start on {date}. Your Day-1 schedule:
+      - [9:30 AM]: IT & workspace setup with [IT owner]
+      - [10:30 AM]: People Ops orientation ([meeting link])
+      - [1:00 PM]: Kickoff with [Manager]
+
+      Handbook & links: [Notion / handbook URL]
+    label: New hire Day-1 welcome note
+  - trigger: /hrship
+    replace: |-
+      Hi [first name],
+
+      We are getting your work MacBook ready to ship ahead of your [start date] start date. Please reply with:
+      1. Best shipping address + phone number for carrier delivery
+      2. Preferred keyboard layout (US / UK / ISO)
+
+      Thanks,
+      [Your name]
+    label: Laptop shipping & setup address request
+  - trigger: /hrscore
+    replace: |-
+      Hi [interviewer name],
+
+      Quick reminder to submit your scorecard for [candidate name] ([role]) in [Ashby / Greenhouse / Lever] by [time] today ({date}) so we can debrief while impressions are fresh. Link: {clipboard}
+    label: Interview panel scorecard reminder
+  - trigger: /hrben
+    replace: |-
+      Hi [first name],
+
+      Your benefits enrollment window in [Rippling / Gusto / Sequoia] closes on [deadline date]. Make sure to elect or waive medical, dental, vision, and 401(k) before then. Guide: [benefits URL].
+    label: Benefits enrollment window reminder
+  - trigger: /hrpto
+    replace: |-
+      Hi [first name],
+
+      Log your time off in [HRIS tool] and add an out-of-office hold on your calendar so the team knows who is covering. Full PTO & regional holiday policy: [policy URL]. Enjoy your time away!
+    label: PTO & holiday request answer
+  - trigger: /hr3060
+    replace: |-
+      Hi [first name],
+
+      Now that you are hitting your [30 / 60 / 90]-day mark, let us take 20 minutes to hear what has gone well and where onboarding or tooling had friction. Pick a time here: [calendar link].
+    label: 30-60-90 day check-in invite
+  - trigger: /hrverif
+    replace: |-
+      Hi [first name],
+
+      I have generated your employment and salary verification letter as of {date}. You can download the signed PDF from your [HRIS] documents tab (or let me know if the lender needs it emailed directly).
+    label: Employment verification letter response
+  - trigger: /hrbgc
+    replace: |-
+      Hi [first name],
+
+      You will receive an invite today from [Checkr / Sterling] to complete your standard background check. It takes about 5 minutes online and usually clears in 2 to 4 business days.
+    label: Background check heads-up
+  - trigger: /hrrev
+    replace: |-
+      Hi team,
+
+      Self-reflections for the [H1/H2] review cycle open today ({date}) and close [deadline date]. Focus on:
+      1. Top 3 shipped outcomes and measurable impact
+      2. One area you want to stretch into next half
+      3. Support you need from your manager
+    label: Performance review self-reflection prompt
+  - trigger: /hrstipend
+    replace: |-
+      Hi [first name],
+
+      Every teammate has a [amount] home-office stipend for ergonomic desk gear, monitors, and accessories. Submit itemized receipts under Home Office in [Ramp / Brex / Expensify].
+    label: Equipment & home-office stipend rules
+  - trigger: /hr1on1
+    replace: |-
+      1:1 Agenda ({date})
+      - Wins & energy check: {cursor}
+      - Current priorities & blockers:
+      - Feedback / career growth:
+      - Action items:
+    label: Manager 1:1 prep template
+  - trigger: /hroff
+    replace: |-
+      Hi [first name],
+
+      Thank you for your contributions at [Company]. Here is your offboarding checklist ahead of [last day]:
+      - Final paycheck & accrued PTO: issued on [date]
+      - Benefits end date: [date]
+      - Prepaid laptop return box: shipping to [address]
+
+      Please reach out to [personal contact email] if anything comes up after access closes.
+    label: Offboarding equipment return & final pay

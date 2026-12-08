@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Double opt-in intro ask",
+    "text": "Hi [first name],\n\nWould you like an intro to [person name] ([one-line bio / company])? They are working on [context] and asked if you might be open to connecting.\n\nNo pressure at all; let me know if it is a yes.\n\nBest,\n[Your name]",
+    "keyword": "/dblopt"
+  },
+  {
+    "name": "Warm two-way intro",
+    "text": "Hi [Person A] and [Person B],\n\nConnecting you two as promised.\n- [Person A]: [one-line context]\n- [Person B]: [one-line context]\n\nI will let you both take it from here (moving myself to BCC on replies).\n\nBest,\n[Your name]",
+    "keyword": "/wintro"
+  },
+  {
+    "name": "Move introducer to BCC",
+    "text": "Thanks for the intro, [introducer name] (moving you to BCC to spare your inbox). Great to meet you, [other name]! {cursor}",
+    "keyword": "/tobCC"
+  },
+  {
+    "name": "Polite no to a pitch or coffee",
+    "text": "Hi [first name],\n\nThanks for reaching out and sharing what you are building. I have to pass right now so I can stay focused on our current priorities, though I appreciate you thinking of me and wish you the best with it.\n\nBest,\n[Your name]",
+    "keyword": "/pno"
+  },
+  {
+    "name": "Polite vendor decline",
+    "text": "Hi [first name],\n\nThanks for the note. We are not evaluating new vendors in this category right now, so I will pass. Best of luck this quarter.\n\nBest,\n[Your name]",
+    "keyword": "/vno"
+  },
+  {
+    "name": "Time-zone clear scheduling",
+    "text": "Hi [first name],\n\nHappy to connect. Any of these windows work in [their time zone]:\n- [Day 1, time]\n- [Day 2, time]\n- [Day 3, time]\n\nOr grab any open slot directly here: [calendar link].\n\nBest,\n[Your name]",
+    "keyword": "/sched"
+  },
+  {
+    "name": "Monthly investor update skeleton",
+    "text": "Subject: [Company] Update - [Month Year]\n\nTL;DR:\n- Revenue / MRR: [number] ([MoM %])\n- Runway / Cash: [months]\n\nWins:\n- {cursor}\n\nChallenges:\n- \n\nAsks (where you can help):\n1. ",
+    "keyword": "/invupd"
+  },
+  {
+    "name": "Structured meeting notes",
+    "text": "Meeting: {cursor}\nDate: {date}\nAttendees: \n\nKey Decisions:\n- \n\nAction Items:\n- [ ] [Owner]: [Task] by [Date]",
+    "keyword": "/mnotes"
+  },
+  {
+    "name": "Post-meeting investor follow-up",
+    "text": "Hi [first name],\n\nThanks for the thoughtful questions today. As promised, here is [data room / deck / metric breakdown]: [link]. Let me know what else would be helpful as you dig in.\n\nBest,\n[Your name]",
+    "keyword": "/invfol"
+  },
+  {
+    "name": "Podcast or event decline",
+    "text": "Hi [first name],\n\nThanks for the invite to [event / podcast]. My calendar is locked down for product execution this quarter so I have to pass, though I appreciate you asking.\n\nBest,\n[Your name]",
+    "keyword": "/podno"
+  },
+  {
+    "name": "Press kit & bio block",
+    "text": "Company: [Company Name] ([URL])\nOne-liner: [Short description]\nFounder: [Name], [Title]\nLogos & screenshots: [Press kit URL]\nContact: [press email]",
+    "keyword": "/presskit"
+  },
+  {
+    "name": "EA scheduling on behalf of exec",
+    "text": "Hi [first name],\n\nJumping in for [Exec name] to get a [duration]-minute call on the calendar. Do any of these times in [time zone] work?\n- [Option 1]\n- [Option 2]\n- [Option 3]\n\nBest,\n[Your name], Executive Assistant to [Exec name]",
+    "keyword": "/easched"
+  },
+  {
+    "name": "End-of-day async summary",
+    "text": "EOD ({date}):\n- Shipped: {cursor}\n- Next up: \n- Blocked on: None",
+    "keyword": "/eod"
+  },
+  {
+    "name": "Quick Zoom / Meet link",
+    "text": "Here is my meeting room link whenever you are ready: [meeting URL]",
+    "keyword": "/meetme"
+  }
+]

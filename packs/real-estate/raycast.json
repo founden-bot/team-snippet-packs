@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Fast buyer lead response",
+    "text": "Hi [first name],\n\nThanks for reaching out about [property address / neighborhood]. It is currently [active / accepting showings].\n\nAre you hoping to tour it this week, or would you like me to send disclosures and comparable recent sales first?\n\nBest,\n[Your name] | [Brokerage] | [License #]",
+    "keyword": "/buyerlead"
+  },
+  {
+    "name": "Showing confirmation",
+    "text": "Hi [first name],\n\nYour private showing is confirmed:\n- Property: [address]\n- Date & Time: [date and time]\n- Meet at: [front entrance / driveway]\n\nText me at [phone] if traffic runs you a few minutes late.\n\nBest,\n[Your name]",
+    "keyword": "/showing"
+  },
+  {
+    "name": "Offer submission cover email",
+    "text": "Hi [listing agent name],\n\nAttached is our client's complete offer package for [property address]:\n- Offer Price: [price]\n- Earnest Money: [amount]\n- Financing / Cash: [type + pre-approval attached]\n- Inspection / Financing / Appraisal: [days]\n- Proposed Closing: [date]\n\nPlease confirm receipt and let me know when you expect to review with the seller.\n\nBest,\n[Your name]",
+    "keyword": "/offerpack"
+  },
+  {
+    "name": "Inspection scheduling update",
+    "text": "Hi [first name],\n\nYour general home inspection for [address] is scheduled for [date and time] with [inspector name]. Plan on about [2 to 3] hours; you are welcome to join for the final 45-minute walkthrough.\n\nInspection contingency deadline: [deadline date].\n\nBest,\n[Your name]",
+    "keyword": "/inspect"
+  },
+  {
+    "name": "Appraisal ordered / received",
+    "text": "Hi [first name],\n\nQuick update on [address]: the lender's appraisal is [scheduled for date / complete at value]. Next milestone is final underwriting clear-to-close targeted for [date].\n\nBest,\n[Your name]",
+    "keyword": "/apprais"
+  },
+  {
+    "name": "Pre-closing checklist for buyers",
+    "text": "Hi [first name],\n\nClosing day for [address] is [date and time] at [title company]. A quick checklist before signing:\n1. Government-issued photo ID\n2. Wire instructions verified by phone directly with [title officer] (never trust emailed wire changes)\n3. Proof of homeowner's insurance binder\n4. Final walkthrough scheduled for [walkthrough time]\n\nBest,\n[Your name]",
+    "keyword": "/closing"
+  },
+  {
+    "name": "Open house follow-up",
+    "text": "Hi [first name],\n\nGreat meeting you at the open house at [address] today. Happy to send the disclosures, HOA docs, or a short list of similar homes coming soon in [neighborhood]. What stood out most to you?\n\nBest,\n[Your name]",
+    "keyword": "/openhouse"
+  },
+  {
+    "name": "Listing consultation follow-up",
+    "text": "Hi [first name],\n\nThank you for walking me through [address] today. Attached is the comparative market analysis, recommended pricing strategy, and prep timeline we discussed. Let me know what questions come up as you review it.\n\nBest,\n[Your name]",
+    "keyword": "/listfollow"
+  },
+  {
+    "name": "Lender & title intro",
+    "text": "Hi [buyer name] and [lender / title name],\n\nConnecting you both on [property address] (executed contract attached, target close [date]). Key dates:\n- Earnest money due: [date]\n- Inspection deadline: [date]\n- Financing / appraisal deadline: [date]\n\nPlease reply-all with anything needed from our side.\n\nBest,\n[Your name]",
+    "keyword": "/lender"
+  },
+  {
+    "name": "Wire fraud reminder",
+    "text": "Important security note: Always verify wire instructions by calling [title company] at a phone number you independently verified before sending funds. We will never change wire instructions by email.",
+    "keyword": "/wirewarn"
+  },
+  {
+    "name": "Seller weekly showing summary",
+    "text": "Hi [seller name],\n\nWeekly activity update for [address] ({date}):\n- Showings this week: [count]\n- Feedback themes: {cursor}\n- Online views / inquiries: [count]\n- Recommended next step: [action]\n\nBest,\n[Your name]",
+    "keyword": "/sellupd"
+  },
+  {
+    "name": "Post-closing review request",
+    "text": "Hi [first name],\n\nCongratulations again on [address]! Now that the dust is settling, if you have two minutes to leave a brief review of working together here ([review link]), it helps other families find me.\n\nBest,\n[Your name]",
+    "keyword": "/rethanks"
+  }
+]

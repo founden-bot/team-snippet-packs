@@ -1,0 +1,97 @@
+abbreviation,snippet,label
+"/cswel","Hi [first name],
+
+Welcome to [Company]! I am [Your name], your Customer Success lead. To get your team seeing value quickly:
+1. Book our 30-minute kickoff call here: [link]
+2. Invite your core admins using this guide: [link]
+3. Reply with your top goal for the first 30 days
+
+Looking forward to working together.
+
+Best,
+[Your name]","New customer welcome & kickoff"
+"/cs30","Hi [first name],
+
+You are about 30 days in with [Company]. Looking at your workspace, your team has already [positive milestone].
+
+How is adoption feeling on the ground? Happy to run a quick 15-minute tune-up if anything still feels clunky.
+
+Best,
+[Your name]","30-day adoption check-in"
+"/qbr","Hi [first name],
+
+Proposed agenda for our Quarterly Review on [date and time zone]:
+1. Outcomes and usage highlights from the last quarter
+2. Open friction points and support themes
+3. Upcoming roadmap items relevant to [Company]
+4. Priorities for next quarter
+
+Let me know what else you want to put on the list.
+
+Best,
+[Your name]","QBR / EBR agenda"
+"/ren60","Hi [first name],
+
+Quick heads-up that your [Company] subscription renews on [renewal date] ([plan + seat count]). Everything looks healthy on our end; let me know if you need an updated quote, PO number added, or want to review your tier ahead of renewal.
+
+Best,
+[Your name]","60-day renewal heads-up"
+"/atrisk","Hi [first name],
+
+I noticed activity in your [Company] workspace dipped over the last few weeks. Usually that means a workflow changed or a blocker got in the way.
+
+Want to grab 15 minutes this week to get it unstuck? [calendar link]
+
+Best,
+[Your name]","Low-usage recovery check-in"
+"/trrecap","Hi team,
+
+Thanks for joining today's walkthrough ({date}). Here are the resources we covered:
+- Recording: [link]
+- Quick-start guide: [link]
+- Next step for this week: {cursor}
+
+Reply anytime if questions come up as you try it.
+
+Best,
+[Your name]","Training session recap"
+"/champ","Hi [new contact],
+
+[Outgoing champion] mentioned you are taking over [Company] administration. Welcome! I would love to spend 20 minutes walking you through your current setup and answering any questions: [calendar link].
+
+Best,
+[Your name]","New champion introduction"
+"/npshi","Hi [first name],
+
+Thank you for the kind feedback on our recent survey! Glad [specific highlight] has been working well for your team. If there is anything we can make even sharper this quarter, let me know.
+
+Best,
+[Your name]","NPS / CSAT promoter follow-up"
+"/npslo","Hi [first name],
+
+Thank you for your candid feedback on our survey regarding [issue]. I want to fix this properly rather than brush past it. Do you have 15 minutes this week so I can hear the full context and put an action plan together?
+
+Best,
+[Your name]","NPS detractor follow-up"
+"/execsum","Hi [exec name],
+
+Quick 3-line summary of [Customer]'s progress with [Company] this quarter:
+- Adoption: [metric]
+- Impact: [outcome]
+- Next quarter focus: {cursor}
+
+Happy to share the full deck anytime.
+
+Best,
+[Your name]","Executive summary email"
+"/csexp","Hi [first name],
+
+Your team is approaching [usage / seat threshold] on your current plan. Want me to put together a quick comparison showing what moving to [next tier] looks like so there are no surprises?
+
+Best,
+[Your name]","Expansion / tier upgrade note"
+"/cslog","Health Check ({date}): [Green / Yellow / Red]
+Champion: [Name]
+Usage trend: {cursor}
+Open risks:
+Next touchpoint: [Date]","Account health log"

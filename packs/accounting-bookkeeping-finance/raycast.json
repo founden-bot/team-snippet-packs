@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Friendly upcoming / just-due invoice reminder",
+    "text": "Hi [first name],\n\nQuick note that invoice #[number] for [amount] (sent [issue date]) is due on [due date]. You can pay via ACH or card straight from the invoice link here: [payment URL].\n\nPlease let me know if your AP team needs our W-9 or vendor form.\n\nBest,\n[Your name]",
+    "keyword": "/invdue"
+  },
+  {
+    "name": "14-day past-due invoice follow-up",
+    "text": "Hi [first name],\n\nFollowing up on invoice #[number] ([amount]), now 14 days past its [due date] due date. Could you confirm the scheduled payment date or connect me with accounts payable if anything is holding it up?\n\nInvoice PDF & payment link: [payment URL]\n\nThanks,\n[Your name]",
+    "keyword": "/invlate"
+  },
+  {
+    "name": "Request vendor Form W-9 / W-8BEN before payout",
+    "text": "Hi [first name],\n\nBefore we release payment on invoice #[number], please send over a signed Form W-9 (US entities) or Form W-8BEN / W-8BEN-E (non-US vendors) matching the legal payee name on your invoice.\n\nThanks,\n[Your name]",
+    "keyword": "/w9req"
+  },
+  {
+    "name": "ACH / wire remittance verification note",
+    "text": "Hi [first name],\n\nOur official ACH and wire remittance instructions are attached on company letterhead (also printed on invoice #[number]). For security, we never change bank details over email alone; feel free to call our main number on file to verify.\n\nBest,\n[Your name]",
+    "keyword": "/achinfo"
+  },
+  {
+    "name": "Missing corporate card receipt request",
+    "text": "Hi [first name],\n\nWe are missing an itemized receipt for your [amount] charge at [merchant] on [date]. Please upload a PDF or photo in [Ramp / Brex / Expensify] (or reply to this email) by [Friday] so we can close the books.\n\nThanks,\n[Your name]",
+    "keyword": "/receiptmiss"
+  },
+  {
+    "name": "Month-end close document checklist",
+    "text": "Hi [first name],\n\nTo wrap up the [Month YYYY] close by [target date], please upload:\n1. Bank and credit card statements through month-end\n2. Payroll summary report for [Month]\n3. Any unbilled vendor invoices or new SaaS agreements\n\nPortal folder: [upload link]\n\nBest,\n[Your name]",
+    "keyword": "/closemonth"
+  },
+  {
+    "name": "Uncategorized transaction clarification",
+    "text": "Hi [first name],\n\nWhile reconciling [account ending XXXX], I spotted the item(s) below and want to categorize them accurately:\n- {cursor}[Date] | [Merchant] | [Amount]\n\nCould you let me know the business purpose (and attach any invoice)?\n\nThanks,\n[Your name]",
+    "keyword": "/reconcile"
+  },
+  {
+    "name": "Outgoing wire / ACH payment confirmation",
+    "text": "Hi [first name],\n\nConfirming we initiated payment of [amount] for invoice #[number] today ({date}) via [ACH / wire], reference `[trace ID]`. Funds typically settle within 1 to 2 business days.\n\nBest,\n[Your name]",
+    "keyword": "/wireconfirm"
+  },
+  {
+    "name": "Expense reimbursement approval rules",
+    "text": "Hi [first name],\n\nPlease submit reimbursable expenses in [system] within 30 days of purchase with an itemized receipt showing merchant, date, line items, and total paid. Approved reimbursements run with the next payroll cycle.\n\nBest,\n[Your name]",
+    "keyword": "/expensereq"
+  },
+  {
+    "name": "VAT / tax ID invoice correction request",
+    "text": "Hi Billing Team,\n\nCould you reissue invoice #[number] with our legal entity name and tax/VAT ID shown on the header?\n- Entity: [Legal Company Name]\n- Address: [Registered Address]\n- Tax / VAT ID: [ID]\n\nThanks,\n[Your name]",
+    "keyword": "/vatcheck"
+  },
+  {
+    "name": "Payroll submission cutoff reminder",
+    "text": "Hi team,\n\nReminder that hours, PTO updates, and bonus approvals for the [pay period] payroll run are due by [Day at Time TZ] so direct deposits settle on schedule on [pay date].\n\nThanks,\n[Your name]",
+    "keyword": "/payrollcut"
+  },
+  {
+    "name": "Audit / diligence PBC document response",
+    "text": "Hi [first name],\n\nUploaded PBC item #[request ID] ([document name]) for period [period] to the data room folder `[folder path]` on {date}. Let me know if you need the underlying trial-balance export as well.\n\nBest,\n[Your name]",
+    "keyword": "/auditdoc"
+  },
+  {
+    "name": "Tax extension & quarterly estimate reminder",
+    "text": "Hi [first name],\n\nReminder that an extension extends the time to file until [extension date], not the time to pay. Based on year-to-date numbers, your estimated payment due by [due date] is [amount] via [IRS Direct Pay / EFTPS].\n\nBest,\n[Your name]",
+    "keyword": "/taxext"
+  }
+]

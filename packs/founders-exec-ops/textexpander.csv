@@ -1,0 +1,97 @@
+abbreviation,snippet,label
+"/dblopt","Hi [first name],
+
+Would you like an intro to [person name] ([one-line bio / company])? They are working on [context] and asked if you might be open to connecting.
+
+No pressure at all; let me know if it is a yes.
+
+Best,
+[Your name]","Double opt-in intro ask"
+"/wintro","Hi [Person A] and [Person B],
+
+Connecting you two as promised.
+- [Person A]: [one-line context]
+- [Person B]: [one-line context]
+
+I will let you both take it from here (moving myself to BCC on replies).
+
+Best,
+[Your name]","Warm two-way intro"
+"/tobCC","Thanks for the intro, [introducer name] (moving you to BCC to spare your inbox). Great to meet you, [other name]! {cursor}","Move introducer to BCC"
+"/pno","Hi [first name],
+
+Thanks for reaching out and sharing what you are building. I have to pass right now so I can stay focused on our current priorities, though I appreciate you thinking of me and wish you the best with it.
+
+Best,
+[Your name]","Polite no to a pitch or coffee"
+"/vno","Hi [first name],
+
+Thanks for the note. We are not evaluating new vendors in this category right now, so I will pass. Best of luck this quarter.
+
+Best,
+[Your name]","Polite vendor decline"
+"/sched","Hi [first name],
+
+Happy to connect. Any of these windows work in [their time zone]:
+- [Day 1, time]
+- [Day 2, time]
+- [Day 3, time]
+
+Or grab any open slot directly here: [calendar link].
+
+Best,
+[Your name]","Time-zone clear scheduling"
+"/invupd","Subject: [Company] Update - [Month Year]
+
+TL;DR:
+- Revenue / MRR: [number] ([MoM %])
+- Runway / Cash: [months]
+
+Wins:
+- {cursor}
+
+Challenges:
+- 
+
+Asks (where you can help):
+1. ","Monthly investor update skeleton"
+"/mnotes","Meeting: {cursor}
+Date: {date}
+Attendees: 
+
+Key Decisions:
+- 
+
+Action Items:
+- [ ] [Owner]: [Task] by [Date]","Structured meeting notes"
+"/invfol","Hi [first name],
+
+Thanks for the thoughtful questions today. As promised, here is [data room / deck / metric breakdown]: [link]. Let me know what else would be helpful as you dig in.
+
+Best,
+[Your name]","Post-meeting investor follow-up"
+"/podno","Hi [first name],
+
+Thanks for the invite to [event / podcast]. My calendar is locked down for product execution this quarter so I have to pass, though I appreciate you asking.
+
+Best,
+[Your name]","Podcast or event decline"
+"/presskit","Company: [Company Name] ([URL])
+One-liner: [Short description]
+Founder: [Name], [Title]
+Logos & screenshots: [Press kit URL]
+Contact: [press email]","Press kit & bio block"
+"/easched","Hi [first name],
+
+Jumping in for [Exec name] to get a [duration]-minute call on the calendar. Do any of these times in [time zone] work?
+- [Option 1]
+- [Option 2]
+- [Option 3]
+
+Best,
+[Your name], Executive Assistant to [Exec name]","EA scheduling on behalf of exec"
+"/eod","EOD ({date}):
+- Shipped: {cursor}
+- Next up: 
+- Blocked on: None","End-of-day async summary"
+"/meetme","Here is my meeting room link whenever you are ready: [meeting URL]","Quick Zoom / Meet link"

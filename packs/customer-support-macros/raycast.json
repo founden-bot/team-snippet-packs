@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Acknowledge a ticket",
+    "text": "Hi [first name],\n\nThanks for flagging this. I am looking into [issue] now and will update you by [time and time zone].\n\nBest,\n[Your name]",
+    "keyword": "/ack"
+  },
+  {
+    "name": "Request reproduction steps",
+    "text": "Hi [first name],\n\nTo narrow this down quickly, could you share:\n1. What you were doing right before [issue] happened\n2. The exact error message or screenshot (with passwords or private tokens hidden)\n3. Your macOS / browser version\n\nThanks,\n[Your name]",
+    "keyword": "/repro"
+  },
+  {
+    "name": "Share a status update",
+    "text": "Hi [first name],\n\nQuick update on [issue]: we have confirmed [finding]. Next step is [next step], and I will follow up again by [time and time zone].\n\nBest,\n[Your name]",
+    "keyword": "/upd"
+  },
+  {
+    "name": "Confirm a bug fix",
+    "text": "Hi [first name],\n\nWe shipped a fix for [issue] today ({date}). Could you try [verification step] and let me know if everything looks good on your end?\n\nBest,\n[Your name]",
+    "keyword": "/fixed"
+  },
+  {
+    "name": "Confirm a refund",
+    "text": "Hi [first name],\n\nI have issued a full refund of [amount] back to your original payment method. Most banks post refunds within 5 to 10 business days. Receipt reference: [reference].\n\nBest,\n[Your name]",
+    "keyword": "/refund"
+  },
+  {
+    "name": "Escalate to engineering",
+    "text": "Hi [first name],\n\nI have escalated this to our engineering team with your logs and account context (internal ticket #[id]). I own this thread and will update you as soon as they report back, no later than [time and time zone].\n\nBest,\n[Your name]",
+    "keyword": "/escalate"
+  },
+  {
+    "name": "Update billing details",
+    "text": "Hi [first name],\n\nYou can update your card, download past invoices, or change your billing email anytime from your billing portal here: [portal link]. Let me know if you need an updated PDF invoice with VAT or PO details.\n\nBest,\n[Your name]",
+    "keyword": "/billing"
+  },
+  {
+    "name": "Confirm cancellation",
+    "text": "Hi [first name],\n\nYour subscription is cancelled and will not renew. You will keep full access through [period end date], and no further charges will be made. If you ever decide to come back, your settings can be restored anytime.\n\nBest,\n[Your name]",
+    "keyword": "/cancelok"
+  },
+  {
+    "name": "Log a feature request",
+    "text": "Hi [first name],\n\nThanks for explaining how you would use [feature]. We do not support that today, so I have logged your exact workflow for our product team so it is factored into our roadmap. I will follow up here if we ship it.\n\nBest,\n[Your name]",
+    "keyword": "/featreq"
+  },
+  {
+    "name": "Share security overview",
+    "text": "Hi [first name],\n\nHere is our security overview covering encryption, access controls, and data retention: [security URL]. If your team needs a signed DPA or has specific questionnaire items, reply here and I will handle them.\n\nBest,\n[Your name]",
+    "keyword": "/secinfo"
+  },
+  {
+    "name": "Gentle follow-up check",
+    "text": "Hi [first name],\n\nChecking in on [issue] from [day]. Did [suggested step] resolve it, or are you still running into trouble? Reply anytime and I will pick it right back up.\n\nBest,\n[Your name]",
+    "keyword": "/pingcust"
+  },
+  {
+    "name": "Outage or incident notice",
+    "text": "Hi [first name],\n\nWe are currently seeing elevated errors affecting [component]. Our engineers are actively mitigating it now, and live updates are posted here: [status URL]. I will also email you directly once service is fully restored.\n\nBest,\n[Your name]",
+    "keyword": "/outage"
+  },
+  {
+    "name": "Account export request",
+    "text": "Hi [first name],\n\nYou can export your workspace data directly from Settings > Export as [format]. If you need a full archive generated for compliance or offboarding, confirm the workspace name here and we will prepare it within [timeframe].\n\nBest,\n[Your name]",
+    "keyword": "/dataexp"
+  },
+  {
+    "name": "Book a live troubleshooting call",
+    "text": "Hi [first name],\n\nIt may be faster to look at this together on a quick 15-minute screen share. Pick any slot that works for your time zone here: [calendar link].\n\nBest,\n[Your name]",
+    "keyword": "/calllink"
+  },
+  {
+    "name": "Close a resolved ticket",
+    "text": "Hi [first name],\n\nGlad that sorted it out. I am marking this ticket as resolved for now, though replying to this email will reopen it immediately if anything else comes up.\n\nBest,\n[Your name]",
+    "keyword": "/closeok"
+  }
+]

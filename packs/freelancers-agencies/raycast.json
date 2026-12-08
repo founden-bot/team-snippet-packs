@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Project kickoff welcome",
+    "text": "Hi [first name],\n\nExcited to get started on [project]. Here is everything we need for week one:\n- Shared folder / workspace: [link]\n- Kickoff call: [date and time zone]\n- Assets needed from your side: {cursor}\n\nI will send a brief progress update every [Friday] so you always know where things stand.\n\nBest,\n[Your name]",
+    "keyword": "/kickoff"
+  },
+  {
+    "name": "Weekly client status update",
+    "text": "Hi [first name],\n\nWeekly update for [project] ({date}):\n- Completed this week: {cursor}\n- Up next week:\n- Needed from your side:\n- Timeline status: On track for [milestone date]\n\nBest,\n[Your name]",
+    "keyword": "/wkupd"
+  },
+  {
+    "name": "Polite scope change order",
+    "text": "Hi [first name],\n\nHappy to add [new request] to the project. Because it sits outside our original [SOW / milestone] scope, here are two clean options:\n1. Add it as a separate change order for [amount] (+[days] to the timeline)\n2. Swap it in place of [existing deliverable] to keep budget and dates unchanged\n\nLet me know which you prefer and I will adjust the plan.\n\nBest,\n[Your name]",
+    "keyword": "/scope"
+  },
+  {
+    "name": "Gentle invoice reminder (7 days)",
+    "text": "Hi [first name],\n\nQuick nudge on invoice #[number] ([amount], due [due date]). Resending the link here in case it got buried: [invoice link]. Let me know if AP needs anything else from my side.\n\nBest,\n[Your name]",
+    "keyword": "/inv7"
+  },
+  {
+    "name": "Firm invoice follow-up (14+ days)",
+    "text": "Hi [first name],\n\nFollowing up on invoice #[number] for [amount], which is now [days] days past due (original due date [due date]). Could you confirm the scheduled payment date with your billing team? Invoice link: [invoice link].\n\nThanks,\n[Your name]",
+    "keyword": "/inv14"
+  },
+  {
+    "name": "Deposit invoice before starting",
+    "text": "Hi [first name],\n\nAttached is the signed scope and the [50%] deposit invoice ([invoice link]). As soon as the deposit clears, I will lock [start date] on my calendar and kick off.\n\nBest,\n[Your name]",
+    "keyword": "/deposit"
+  },
+  {
+    "name": "Testimonial request",
+    "text": "Hi [first name],\n\nIt was a pleasure shipping [project] with you. If you are happy with how it turned out, would you be open to sharing 2 or 3 sentences I can quote on my site (what problem we solved and the result)?\n\nThank you!\n[Your name]",
+    "keyword": "/testim"
+  },
+  {
+    "name": "Project handoff summary",
+    "text": "Hi [first name],\n\nEverything for [project] is now live and handed over:\n- Final deliverables / repo: [link]\n- Admin logins / documentation: [link]\n- Bug-fix warranty window: [30 days through date]\n\nThanks again for a great collaboration.\n\nBest,\n[Your name]",
+    "keyword": "/handoff"
+  },
+  {
+    "name": "Retainer renewal check-in",
+    "text": "Hi [first name],\n\nOur current retainer runs through [date]. Here is what we shipped over the last cycle: {cursor}. Would you like to roll into [next month / quarter] under the same terms?\n\nBest,\n[Your name]",
+    "keyword": "/retainer"
+  },
+  {
+    "name": "Proposal follow-up",
+    "text": "Hi [first name],\n\nChecking in on the proposal I sent over on [day] for [project]. Happy to clarify timeline, deliverables, or trim scope to fit a smaller first phase if helpful.\n\nBest,\n[Your name]",
+    "keyword": "/propfol"
+  },
+  {
+    "name": "Out-of-office heads-up",
+    "text": "Quick heads-up: I will be out of office from [start date] through [end date] with limited email access. Any deliverables due before then will be sent by [date], and I will pick back up on [return date].",
+    "keyword": "/ooonote"
+  },
+  {
+    "name": "Discovery lead intake questions",
+    "text": "Hi [first name],\n\nThanks for reaching out! To make our first call productive, could you share a quick line on:\n1. What you want to build or improve\n2. Target launch window\n3. Rough budget range\n\nOnce I see those, I will send a few times to talk.\n\nBest,\n[Your name]",
+    "keyword": "/leadq"
+  }
+]

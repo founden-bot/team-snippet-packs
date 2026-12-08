@@ -1,0 +1,95 @@
+matches:
+  - trigger: /soap
+    replace: |-
+      Date of Service: {date}
+
+      Subjective:
+      - Chief concern / interval history: {cursor}
+
+      Objective:
+      - Observations / vitals / presentation:
+
+      Assessment:
+      - Clinical impression / progress toward goals:
+
+      Plan:
+      - Interventions, homework, next appointment:
+    label: SOAP progress note
+  - trigger: /dap
+    replace: |-
+      Session Date: {date} | Modality: [In-person / Telehealth] | Duration: [50] min
+
+      Data:
+      - Reported updates and session content: {cursor}
+
+      Assessment:
+      - Clinical formulation, affect, progress toward treatment plan:
+
+      Plan:
+      - Next session focus and client practice:
+    label: DAP therapy note
+  - trigger: /birp
+    replace: |-
+      Date: {date}
+      Behavior: {cursor}
+      Intervention: 
+      Response: 
+      Plan: 
+    label: BIRP progress note
+  - trigger: /mse
+    replace: |-
+      Mental Status Exam:
+      - Appearance / Grooming: [appropriate / neat]
+      - Behavior / Psychomotor: [cooperative / calm]
+      - Speech: [normal rate, rhythm, volume]
+      - Mood (reported): [{cursor}]
+      - Affect (observed): [congruent, full range]
+      - Thought Process / Content: [linear, goal-directed; denies SI/HI/AVH]
+      - Orientation / Insight / Judgment: [oriented x4; fair/good]
+    label: Mental Status Exam (MSE)
+  - trigger: /intake
+    replace: |-
+      Intake Date: {date}
+      Presenting Concern: {cursor}
+      History of Present Symptoms:
+      Medical / Medication History:
+      Psychosocial & Support System:
+      Risk Screening:
+      Initial Treatment Goals:
+      Recommended Frequency:
+    label: Initial intake assessment
+  - trigger: /telechk
+    replace: "Telehealth Verification ({date}): Client identity verified; physical location at time of session confirmed; emergency contact and local emergency services confirmed; client consented to telehealth modality."
+    label: Telehealth consent & location check
+  - trigger: /safety
+    replace: "Risk Assessment ({date}): Screened for suicidal ideation, self-harm, and harm to others. Client [denies / reports {cursor}] active intent or plan. Protective factors reviewed; crisis resources confirmed."
+    label: Safety screening check
+  - trigger: /noshow
+    replace: "No-Show Documentation ({date}): Client did not attend scheduled [time] session. Outreach attempted at [time] via [phone / portal]. Cancellation policy applied per signed intake agreement; follow-up sent to reschedule."
+    label: Missed appointment / no-show note
+  - trigger: /refdoc
+    replace: "Care Coordination ({date}): With signed ROI on file, contacted [provider / specialty] regarding [purpose]. Summary of discussion: {cursor}. Follow-up needed: [yes/no]."
+    label: Coordination of care / referral
+  - trigger: /txrev
+    replace: |-
+      Treatment Plan Review ({date}):
+      - Goal 1 status: [Met / Progressing / Modified]
+      - Goal 2 status: [Met / Progressing / Modified]
+      - Client input: {cursor}
+      - Updated plan and target review date: [date]
+    label: Treatment plan review
+  - trigger: /disch
+    replace: |-
+      Discharge Summary ({date}):
+      - Dates of Care: [start] to {date}
+      - Reason for Discharge: [goals met / transfer / client request]
+      - Progress Summary: {cursor}
+      - Aftercare Recommendations & Referrals:
+    label: Discharge summary skeleton
+  - trigger: /superv
+    replace: |-
+      Supervision Note ({date}) | Supervisor: [Name] | Duration: [60] min
+      Cases / Themes Reviewed: {cursor}
+      Ethical / Risk Considerations:
+      Action Items Before Next Supervision:
+    label: Clinical supervision note

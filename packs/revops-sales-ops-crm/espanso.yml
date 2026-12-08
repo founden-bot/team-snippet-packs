@@ -1,0 +1,103 @@
+matches:
+  - trigger: /meddpicc
+    replace: |-
+      MEDDPICC Snapshot ({date}):
+      - **Metrics:** {cursor}
+      - **Economic Buyer:** 
+      - **Decision Criteria:** 
+      - **Decision Process:** 
+      - **Paper Process:** 
+      - **Identify Pain:** 
+      - **Champion:** 
+      - **Competition:** 
+    label: MEDDPICC opportunity update
+  - trigger: /dealdesk
+    replace: |-
+      **Deal Desk Approval Request ({date})**
+      - **Account / Opp:** [Account] ({clipboard})
+      - **ARR / Term:** $[amount] | [12/24/36] mo
+      - **Requested discount / terms:** {cursor}
+      - **Give-get:** [multi-year prepay / case study / sign by EOM]
+      - **Close date:** [date]
+    label: Deal desk discount approval request
+  - trigger: /wonhand
+    replace: |-
+      **Closed-Won Handoff ({date})**
+      - **Customer:** [Company] | **ARR:** $[amount]
+      - **Primary Champion:** [Name, email]
+      - **Success Criteria:** {cursor}
+      - **Contract / Order Form:** {clipboard}
+      - **Target Kickoff:** [date]
+    label: Closed-won handoff to CS & Billing
+  - trigger: /lostnote
+    replace: |-
+      **Closed-Lost Summary ({date})**
+      - **Primary Reason:** [Price / Missing feature / No decision / Competitor]
+      - **Competitor (if any):** {cursor}
+      - **Key Learning:** 
+      - **Re-engage Date:** [YYYY-MM]
+    label: Closed-lost structured postmortem
+  - trigger: /renrisk
+    replace: |-
+      **Renewal Risk Alert ({date})**
+      - **Account:** [Company] | **Renewal:** [date] | **ARR:** $[amount]
+      - **Risk Level:** Red / Amber
+      - **Driver:** {cursor}
+      - **Save Plan & Owner:** 
+    label: Renewal risk escalation brief
+  - trigger: /fcast
+    replace: |-
+      Weekly Forecast ({date})
+      - **Closed Won:** $[amount]
+      - **Commit:** $[amount]
+      - **Best Case:** $[amount]
+      - **Top Slip Risks:** {cursor}
+      - **Help Needed:** 
+    label: Weekly forecast commit update
+  - trigger: /crmclean
+    replace: "Hi [rep name], quick pipeline hygiene check ahead of [day]'s forecast call: [count] open opps have a past close date or empty Next Step ({clipboard}). Could you update those before [time]?"
+    label: CRM hygiene nudge for stale opps
+  - trigger: /procure
+    replace: |-
+      Hi [first name],
+
+      Here is everything your procurement team needs to set us up as a vendor:
+      - Signed W-9 & banking details: [link]
+      - Standard MSA & DPA: [link]
+      - Certificate of Insurance / Security overview: [link]
+
+      Let us know your PO number once issued.
+
+      Best,
+      [Your name]
+    label: Procurement & vendor onboarding packet
+  - trigger: /expquote
+    replace: |-
+      Hi [first name],
+
+      Attached is the expansion order form adding [count] seats/units co-termed through [end date] (prorated total: $[amount]). Once signed, provisioning activates immediately.
+
+      Best,
+      [Your name]
+    label: Multi-year expansion quote note
+  - trigger: /leadsla
+    replace: |-
+      Inbound hand-raiser assigned ({date} {time}): {clipboard}
+      - **SLA:** First personalized touch within 15 minutes
+      - **Notes:** {cursor}
+    label: Lead routing SLA reminder
+  - trigger: /acctxfer
+    replace: |-
+      **Account Transfer Request ({date})**
+      - **Account:** [Company] ({clipboard})
+      - **From:** @[old owner] -> **To:** @[new owner]
+      - **Reason:** {cursor}
+    label: Territory / account transfer request
+  - trigger: /qbrsum
+    replace: |-
+      **QBR Summary ({date})**
+      - **Usage / Adoption:** {cursor}
+      - **ROI Delivered:** 
+      - **Open Requests:** 
+      - **Next Quarter Goals:** 
+    label: QBR executive summary note

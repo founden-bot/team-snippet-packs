@@ -1,0 +1,62 @@
+[
+  {
+    "name": "New customer welcome & kickoff",
+    "text": "Hi [first name],\n\nWelcome to [Company]! I am [Your name], your Customer Success lead. To get your team seeing value quickly:\n1. Book our 30-minute kickoff call here: [link]\n2. Invite your core admins using this guide: [link]\n3. Reply with your top goal for the first 30 days\n\nLooking forward to working together.\n\nBest,\n[Your name]",
+    "keyword": "/cswel"
+  },
+  {
+    "name": "30-day adoption check-in",
+    "text": "Hi [first name],\n\nYou are about 30 days in with [Company]. Looking at your workspace, your team has already [positive milestone].\n\nHow is adoption feeling on the ground? Happy to run a quick 15-minute tune-up if anything still feels clunky.\n\nBest,\n[Your name]",
+    "keyword": "/cs30"
+  },
+  {
+    "name": "QBR / EBR agenda",
+    "text": "Hi [first name],\n\nProposed agenda for our Quarterly Review on [date and time zone]:\n1. Outcomes and usage highlights from the last quarter\n2. Open friction points and support themes\n3. Upcoming roadmap items relevant to [Company]\n4. Priorities for next quarter\n\nLet me know what else you want to put on the list.\n\nBest,\n[Your name]",
+    "keyword": "/qbr"
+  },
+  {
+    "name": "60-day renewal heads-up",
+    "text": "Hi [first name],\n\nQuick heads-up that your [Company] subscription renews on [renewal date] ([plan + seat count]). Everything looks healthy on our end; let me know if you need an updated quote, PO number added, or want to review your tier ahead of renewal.\n\nBest,\n[Your name]",
+    "keyword": "/ren60"
+  },
+  {
+    "name": "Low-usage recovery check-in",
+    "text": "Hi [first name],\n\nI noticed activity in your [Company] workspace dipped over the last few weeks. Usually that means a workflow changed or a blocker got in the way.\n\nWant to grab 15 minutes this week to get it unstuck? [calendar link]\n\nBest,\n[Your name]",
+    "keyword": "/atrisk"
+  },
+  {
+    "name": "Training session recap",
+    "text": "Hi team,\n\nThanks for joining today's walkthrough ({date}). Here are the resources we covered:\n- Recording: [link]\n- Quick-start guide: [link]\n- Next step for this week: {cursor}\n\nReply anytime if questions come up as you try it.\n\nBest,\n[Your name]",
+    "keyword": "/trrecap"
+  },
+  {
+    "name": "New champion introduction",
+    "text": "Hi [new contact],\n\n[Outgoing champion] mentioned you are taking over [Company] administration. Welcome! I would love to spend 20 minutes walking you through your current setup and answering any questions: [calendar link].\n\nBest,\n[Your name]",
+    "keyword": "/champ"
+  },
+  {
+    "name": "NPS / CSAT promoter follow-up",
+    "text": "Hi [first name],\n\nThank you for the kind feedback on our recent survey! Glad [specific highlight] has been working well for your team. If there is anything we can make even sharper this quarter, let me know.\n\nBest,\n[Your name]",
+    "keyword": "/npshi"
+  },
+  {
+    "name": "NPS detractor follow-up",
+    "text": "Hi [first name],\n\nThank you for your candid feedback on our survey regarding [issue]. I want to fix this properly rather than brush past it. Do you have 15 minutes this week so I can hear the full context and put an action plan together?\n\nBest,\n[Your name]",
+    "keyword": "/npslo"
+  },
+  {
+    "name": "Executive summary email",
+    "text": "Hi [exec name],\n\nQuick 3-line summary of [Customer]'s progress with [Company] this quarter:\n- Adoption: [metric]\n- Impact: [outcome]\n- Next quarter focus: {cursor}\n\nHappy to share the full deck anytime.\n\nBest,\n[Your name]",
+    "keyword": "/execsum"
+  },
+  {
+    "name": "Expansion / tier upgrade note",
+    "text": "Hi [first name],\n\nYour team is approaching [usage / seat threshold] on your current plan. Want me to put together a quick comparison showing what moving to [next tier] looks like so there are no surprises?\n\nBest,\n[Your name]",
+    "keyword": "/csexp"
+  },
+  {
+    "name": "Account health log",
+    "text": "Health Check ({date}): [Green / Yellow / Red]\nChampion: [Name]\nUsage trend: {cursor}\nOpen risks:\nNext touchpoint: [Date]",
+    "keyword": "/cslog"
+  }
+]

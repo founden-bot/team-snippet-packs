@@ -1,0 +1,72 @@
+abbreviation,snippet,label
+"/sev1",":rotating_light: **INCIDENT DECLARED ({date} {time})**
+- **Severity:** SEV-[1/2]
+- **Commander:** @[name]
+- **Customer impact:** {cursor}
+- **Affected service:** [service]
+- **Status page:** [URL]
+- **Next update:** in 15 minutes","SEV-1 / SEV-2 incident declaration"
+"/sevmit","**Incident Mitigated ({date} {time})**
+- **Mitigation taken:** {cursor}
+- **Metrics:** Error rate and p99 latency returning to baseline
+- **Monitoring window:** Watching for 30 minutes before declaring resolved
+- **Postmortem owner:** @[name]","Incident mitigated / monitoring update"
+"/postm","# Incident Postmortem: {cursor}
+- **Date:** {date}
+- **Duration:** [start] to [end] UTC
+- **Severity & Impact:** 
+
+## Root Cause
+
+## Timeline (UTC)
+- HH:MM - 
+
+## What Went Well / What Got Lucky
+
+## Action Items (Owner + Due Date)
+- [ ] ","Blameless postmortem skeleton"
+"/prlgtm","LGTM with a couple of non-blocking notes below. Feel free to merge once CI is green: {cursor}","PR approval with non-blocking comments"
+"/prblock","**Blocking before merge:** {cursor}
+
+Happy to re-review right away once this is addressed.","PR request changes (blocking)"
+"/dbmig","## Migration Safety Checklist ({date})
+- [ ] Backward compatible with currently running app version
+- [ ] No full-table lock on hot tables (CREATE INDEX CONCURRENTLY / expand-contract)
+- [ ] Rollback plan verified: {cursor}
+- [ ] Tested against staging row volume","Database migration safety checklist"
+"/rollbk","**Production Rollback ({date} {time})**
+- **Reverted commit/release:** {clipboard}
+- **Reason:** {cursor}
+- **Verification:** Health checks green, error budget stabilized
+- **Follow-up issue:** #[id]","Production rollback log entry"
+"/oncall","## On-Call Handoff ({date})
+- **Outgoing:** @[name] -> **Incoming:** @[name]
+- **Active alerts / muted monitors:** {cursor}
+- **Open incidents / risky deploys:** None
+- **Follow-ups from this shift:** ","On-call shift handoff note"
+"/rfc","# RFC: {cursor}
+- **Author:** [Name] | **Date:** {date} | **Status:** Draft
+- **Reviewers:** 
+
+## Problem Statement
+
+## Proposed Design
+
+## Security, Reliability & Cost Impact
+
+## Rollout & Rollback Plan","Engineering RFC / design doc header"
+"/relnote","## Release [vX.Y.Z] ({date})
+### Added
+- {cursor}
+
+### Fixed
+- 
+
+### Rollback / Verification
+- ","Release notes / changelog block"
+"/prsec","Security check on this endpoint: can we confirm server-side authorization (`auth.uid()` / ownership check) and input validation are enforced before {cursor}?","PR security & auth review check"
+"/flaky","**Flaky Test Report ({date})**
+- **Test:** `{cursor}`
+- **Failing CI run:** {clipboard}
+- **Failure mode:** 
+- **Owner:** @[name]","Flaky test quarantine ticket"

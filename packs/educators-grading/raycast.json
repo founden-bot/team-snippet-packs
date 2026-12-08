@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Strong thesis, deepen evidence",
+    "text": "Your central claim is clear and focused. To push this to the top rubric band, anchor each paragraph with a specific primary quote or data point and explain how it supports your argument.",
+    "keyword": "/fbthesis"
+  },
+  {
+    "name": "Citation & attribution reminder",
+    "text": "Remember to include an in-text citation and matching reference entry in [APA / MLA / Chicago] format for every external statistic, paraphrase, or direct quotation.",
+    "keyword": "/fbcite"
+  },
+  {
+    "name": "Structure & transitions feedback",
+    "text": "Good ideas throughout, though several paragraphs combine multiple points. Try one main idea per paragraph with a clear topic sentence and a brief transition linking back to your thesis.",
+    "keyword": "/fbstruct"
+  },
+  {
+    "name": "Excellent work commendation",
+    "text": "Strong submission. Your analysis of {cursor} is thorough, well-structured, and supported by clear evidence throughout.",
+    "keyword": "/fbgreat"
+  },
+  {
+    "name": "Office hours invitation",
+    "text": "Hi [student name],\n\nGood question. It will be easier to walk through this together live. Drop by office hours ([days and times], [room / Zoom link]) or reply with two times that fit your schedule.\n\nBest,\n[Your name]",
+    "keyword": "/offhrs"
+  },
+  {
+    "name": "Extension approval",
+    "text": "Hi [student name],\n\nThanks for letting me know ahead of time. You have an approved extension on [assignment] until [new date and time]. Submit through [LMS] as usual and let me know if you need anything else.\n\nBest,\n[Your name]",
+    "keyword": "/extok"
+  },
+  {
+    "name": "Recommendation letter requirements",
+    "text": "Hi [student name],\n\nI would be glad to write a letter for [program / role]. Please send me one email at least [2 weeks] before the first deadline with:\n1. Your current CV / resume\n2. Program list and exact deadlines\n3. 3 bullet points on projects or moments from class you want highlighted\n\nBest,\n[Your name]",
+    "keyword": "/recltr"
+  },
+  {
+    "name": "Draft revision feedback",
+    "text": "Promising draft! Focus your revision on two priorities:\n1. {cursor}\n2. \nFeel free to bring the revised version to office hours before the final deadline.",
+    "keyword": "/fbdraft"
+  },
+  {
+    "name": "Syllabus policy pointer",
+    "text": "Hi [student name],\n\nThat policy is covered in the course syllabus under [section] (posted in [LMS]). Summary: {cursor}. Let me know if anything there is still unclear.\n\nBest,\n[Your name]",
+    "keyword": "/syllq"
+  },
+  {
+    "name": "Missing work check-in",
+    "text": "Hi [student name],\n\nI noticed [assignment] has not been submitted yet. Checking in to make sure everything is okay and see how we can get you back on track before [date].\n\nBest,\n[Your name]",
+    "keyword": "/misschk"
+  },
+  {
+    "name": "Regrade request process",
+    "text": "Hi [student name],\n\nHappy to review this. Please send a short written note within [7 days] pointing to the specific rubric criterion and section of your submission you want reconsidered, and I will take a fresh look.\n\nBest,\n[Your name]",
+    "keyword": "/regrade"
+  },
+  {
+    "name": "Group project check-in",
+    "text": "Hi team,\n\nQuick midpoint check on [project]: please reply with each member's current deliverable and any blockers so we can resolve them well before [due date].\n\nBest,\n[Your name]",
+    "keyword": "/grpchk"
+  }
+]

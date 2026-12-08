@@ -1,0 +1,67 @@
+abbreviation,snippet,label
+"/prd","# PRD: {cursor}
+Owner: [Name] | Date: {date}
+
+## Problem & Evidence
+- 
+
+## Goals & Success Metric
+- 
+
+## Non-Goals
+- 
+
+## User Flow & Edge Cases
+- 
+
+## Rollout & Verification
+- ","One-page PRD skeleton"
+"/uxinv","Hi [first name],
+
+I am on the product team at [Company] and noticed you recently used [feature]. We are improving [workflow] and would love 20 minutes of your candid feedback (nothing to prepare, and [incentive if applicable]).
+
+Pick any slot here: [calendar link].
+
+Thanks,
+[Your name]","User interview invite"
+"/custsyn","Customer Call ({date}) - [Customer / Segment]
+Top Job to Be Done: {cursor}
+Current Workaround:
+Strongest Quote:
+Friction / Feature Gap:
+Follow-up Committed:","Customer call synthesis"
+"/chlog","## [Release Title] ({date})
+**What changed:** {cursor}
+**Why it matters:** 
+**How to try it:** ","Release changelog entry"
+"/triage","Triage ({date}): Severity [P1/P2/P3] | Affected users: {cursor} | Workaround: [yes/no] | Owner: [Name] | Target milestone: [Sprint]","Bug triage note"
+"/decis","Decision ({date}): {cursor}
+Decider: [Name]
+Tradeoff Accepted:
+What Would Make Us Reverse This:","Product decision log"
+"/expbrf","Experiment: {cursor}
+Hypothesis: If we [change], then [metric] will move because [reason].
+Primary Metric:
+Guardrail Metrics:
+Run Window / Sample:","Experiment brief"
+"/lchk","Launch Checklist ({date}):
+- [ ] Analytics events verified
+- [ ] Docs and help center updated
+- [ ] Support team briefed
+- [ ] Rollback plan tested
+- [ ] Announcement ready","Launch readiness checklist"
+"/retro","Retro ({date}):
+- Went well: {cursor}
+- Slowed us down:
+- One concrete change for next sprint:","Sprint retro prompts"
+"/pmno","Thanks for sharing this context. We are not planning to build [feature] in the next two quarters because we are focused on [priority]. Sharing that plainly so you can plan around it.","Say no to feature request (honest)"
+"/pmupd","Product Update ({date}):
+- Shipped: {cursor}
+- In progress:
+- Risks / decisions needed:","Stakeholder weekly update"
+"/uxthx","Hi [first name],
+
+Thank you for taking the time to walk us through your workflow today. Your feedback on [specific detail] directly sharpened what we are building next.
+
+Best,
+[Your name]","UX feedback reply"

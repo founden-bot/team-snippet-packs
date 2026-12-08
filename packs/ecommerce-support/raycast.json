@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Where is my order (tracking update)",
+    "text": "Hi [first name],\n\nI checked order #[order number]: it is currently in transit with [carrier] and scheduled for delivery by [date]. Live tracking link: [tracking URL].\n\nLet me know if it does not arrive by then and I will step in right away.\n\nBest,\n[Your name]",
+    "keyword": "/wismo"
+  },
+  {
+    "name": "Shipping delay apology",
+    "text": "Hi [first name],\n\nSorry for the delay on order #[order number]. Our fulfillment center is running [X] days behind due to [reason], and your package is queued to ship by [date]. You will get tracking automatically as soon as it scans.\n\nThanks for your patience,\n[Your name]",
+    "keyword": "/shipdel"
+  },
+  {
+    "name": "Return or exchange instructions",
+    "text": "Hi [first name],\n\nHappy to help with a return or exchange on order #[order number]. Start your prepaid label here: [returns portal URL] (returns are accepted within [30] days in unused condition).\n\nRefunds or exchanges process automatically once the carrier scans the label.\n\nBest,\n[Your name]",
+    "keyword": "/return"
+  },
+  {
+    "name": "Damaged item replacement",
+    "text": "Hi [first name],\n\nSo sorry your order arrived damaged. No need to send the broken item back; reply with one quick photo of the item and box and I will ship a free replacement right away.\n\nBest,\n[Your name]",
+    "keyword": "/damaged"
+  },
+  {
+    "name": "Shipping address change",
+    "text": "Hi [first name],\n\nI have updated the shipping address on order #[order number] to:\n{cursor}\n\nPlease confirm that looks right before it leaves the warehouse.\n\nBest,\n[Your name]",
+    "keyword": "/addrchg"
+  },
+  {
+    "name": "Lost package resolution",
+    "text": "Hi [first name],\n\nSince tracking on order #[order number] has not moved since [date], I am filing a carrier claim on our side and can either reship your order today or issue a full refund. Which would you prefer?\n\nBest,\n[Your name]",
+    "keyword": "/lostpkg"
+  },
+  {
+    "name": "Order cancellation confirmed",
+    "text": "Hi [first name],\n\nI caught order #[order number] before fulfillment and cancelled it for you. Your full refund has been issued and typically appears within 3 to 5 business days.\n\nBest,\n[Your name]",
+    "keyword": "/ordcan"
+  },
+  {
+    "name": "Out-of-stock restock timeline",
+    "text": "Hi [first name],\n\n[Product name] is currently sold out, with our next batch arriving around [month / date]. You can join the restock alert right on the product page so you get first notice: [product URL].\n\nBest,\n[Your name]",
+    "keyword": "/restock"
+  },
+  {
+    "name": "VIP goodwill discount code",
+    "text": "Hi [first name],\n\nThanks for bearing with us. Here is a [15%] thank-you code for your next order: [CODE] (enter it at checkout, no minimum).\n\nBest,\n[Your name]",
+    "keyword": "/vipcode"
+  },
+  {
+    "name": "Wholesale inquiry response",
+    "text": "Hi [first name],\n\nThanks for your interest in carrying [Brand]. Our wholesale catalog, minimum order quantities, and margins are here: [wholesale URL]. Reply with your store name and location and I will set up an account.\n\nBest,\n[Your name]",
+    "keyword": "/whlsale"
+  },
+  {
+    "name": "Pre-order shipping schedule",
+    "text": "Hi [first name],\n\nOrder #[order number] includes our pre-order item [product], which is on schedule to ship the week of [date]. We will email tracking the moment it leaves.\n\nBest,\n[Your name]",
+    "keyword": "/preord"
+  },
+  {
+    "name": "Size or product recommendation",
+    "text": "Hi [first name],\n\nBased on what you shared, I would recommend [size / variant] because [reason]. If it does not feel right once you try it on, exchanges are free within [30] days.\n\nBest,\n[Your name]",
+    "keyword": "/fithelp"
+  }
+]

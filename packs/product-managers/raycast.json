@@ -1,0 +1,62 @@
+[
+  {
+    "name": "One-page PRD skeleton",
+    "text": "# PRD: {cursor}\nOwner: [Name] | Date: {date}\n\n## Problem & Evidence\n- \n\n## Goals & Success Metric\n- \n\n## Non-Goals\n- \n\n## User Flow & Edge Cases\n- \n\n## Rollout & Verification\n- ",
+    "keyword": "/prd"
+  },
+  {
+    "name": "User interview invite",
+    "text": "Hi [first name],\n\nI am on the product team at [Company] and noticed you recently used [feature]. We are improving [workflow] and would love 20 minutes of your candid feedback (nothing to prepare, and [incentive if applicable]).\n\nPick any slot here: [calendar link].\n\nThanks,\n[Your name]",
+    "keyword": "/uxinv"
+  },
+  {
+    "name": "Customer call synthesis",
+    "text": "Customer Call ({date}) - [Customer / Segment]\nTop Job to Be Done: {cursor}\nCurrent Workaround:\nStrongest Quote:\nFriction / Feature Gap:\nFollow-up Committed:",
+    "keyword": "/custsyn"
+  },
+  {
+    "name": "Release changelog entry",
+    "text": "## [Release Title] ({date})\n**What changed:** {cursor}\n**Why it matters:** \n**How to try it:** ",
+    "keyword": "/chlog"
+  },
+  {
+    "name": "Bug triage note",
+    "text": "Triage ({date}): Severity [P1/P2/P3] | Affected users: {cursor} | Workaround: [yes/no] | Owner: [Name] | Target milestone: [Sprint]",
+    "keyword": "/triage"
+  },
+  {
+    "name": "Product decision log",
+    "text": "Decision ({date}): {cursor}\nDecider: [Name]\nTradeoff Accepted:\nWhat Would Make Us Reverse This:",
+    "keyword": "/decis"
+  },
+  {
+    "name": "Experiment brief",
+    "text": "Experiment: {cursor}\nHypothesis: If we [change], then [metric] will move because [reason].\nPrimary Metric:\nGuardrail Metrics:\nRun Window / Sample:",
+    "keyword": "/expbrf"
+  },
+  {
+    "name": "Launch readiness checklist",
+    "text": "Launch Checklist ({date}):\n- [ ] Analytics events verified\n- [ ] Docs and help center updated\n- [ ] Support team briefed\n- [ ] Rollback plan tested\n- [ ] Announcement ready",
+    "keyword": "/lchk"
+  },
+  {
+    "name": "Sprint retro prompts",
+    "text": "Retro ({date}):\n- Went well: {cursor}\n- Slowed us down:\n- One concrete change for next sprint:",
+    "keyword": "/retro"
+  },
+  {
+    "name": "Say no to feature request (honest)",
+    "text": "Thanks for sharing this context. We are not planning to build [feature] in the next two quarters because we are focused on [priority]. Sharing that plainly so you can plan around it.",
+    "keyword": "/pmno"
+  },
+  {
+    "name": "Stakeholder weekly update",
+    "text": "Product Update ({date}):\n- Shipped: {cursor}\n- In progress:\n- Risks / decisions needed:",
+    "keyword": "/pmupd"
+  },
+  {
+    "name": "UX feedback reply",
+    "text": "Hi [first name],\n\nThank you for taking the time to walk us through your workflow today. Your feedback on [specific detail] directly sharpened what we are building next.\n\nBest,\n[Your name]",
+    "keyword": "/uxthx"
+  }
+]

@@ -1,0 +1,106 @@
+matches:
+  - trigger: /sev1
+    replace: |-
+      :rotating_light: **INCIDENT DECLARED ({date} {time})**
+      - **Severity:** SEV-[1/2]
+      - **Commander:** @[name]
+      - **Customer impact:** {cursor}
+      - **Affected service:** [service]
+      - **Status page:** [URL]
+      - **Next update:** in 15 minutes
+    label: SEV-1 / SEV-2 incident declaration
+  - trigger: /sevmit
+    replace: |-
+      **Incident Mitigated ({date} {time})**
+      - **Mitigation taken:** {cursor}
+      - **Metrics:** Error rate and p99 latency returning to baseline
+      - **Monitoring window:** Watching for 30 minutes before declaring resolved
+      - **Postmortem owner:** @[name]
+    label: Incident mitigated / monitoring update
+  - trigger: /postm
+    replace: |-
+      # Incident Postmortem: {cursor}
+      - **Date:** {date}
+      - **Duration:** [start] to [end] UTC
+      - **Severity & Impact:** 
+
+      ## Root Cause
+
+      ## Timeline (UTC)
+      - HH:MM - 
+
+      ## What Went Well / What Got Lucky
+
+      ## Action Items (Owner + Due Date)
+      - [ ] 
+    label: Blameless postmortem skeleton
+  - trigger: /prlgtm
+    replace: "LGTM with a couple of non-blocking notes below. Feel free to merge once CI is green: {cursor}"
+    label: PR approval with non-blocking comments
+  - trigger: /prblock
+    replace: |-
+      **Blocking before merge:** {cursor}
+
+      Happy to re-review right away once this is addressed.
+    label: PR request changes (blocking)
+  - trigger: /dbmig
+    replace: |-
+      ## Migration Safety Checklist ({date})
+      - [ ] Backward compatible with currently running app version
+      - [ ] No full-table lock on hot tables (CREATE INDEX CONCURRENTLY / expand-contract)
+      - [ ] Rollback plan verified: {cursor}
+      - [ ] Tested against staging row volume
+    label: Database migration safety checklist
+  - trigger: /rollbk
+    replace: |-
+      **Production Rollback ({date} {time})**
+      - **Reverted commit/release:** {clipboard}
+      - **Reason:** {cursor}
+      - **Verification:** Health checks green, error budget stabilized
+      - **Follow-up issue:** #[id]
+    label: Production rollback log entry
+  - trigger: /oncall
+    replace: |-
+      ## On-Call Handoff ({date})
+      - **Outgoing:** @[name] -> **Incoming:** @[name]
+      - **Active alerts / muted monitors:** {cursor}
+      - **Open incidents / risky deploys:** None
+      - **Follow-ups from this shift:** 
+    label: On-call shift handoff note
+  - trigger: /rfc
+    replace: |-
+      # RFC: {cursor}
+      - **Author:** [Name] | **Date:** {date} | **Status:** Draft
+      - **Reviewers:** 
+
+      ## Problem Statement
+
+      ## Proposed Design
+
+      ## Security, Reliability & Cost Impact
+
+      ## Rollout & Rollback Plan
+    label: Engineering RFC / design doc header
+  - trigger: /relnote
+    replace: |-
+      ## Release [vX.Y.Z] ({date})
+      ### Added
+      - {cursor}
+
+      ### Fixed
+      - 
+
+      ### Rollback / Verification
+      - 
+    label: Release notes / changelog block
+  - trigger: /prsec
+    replace: "Security check on this endpoint: can we confirm server-side authorization (`auth.uid()` / ownership check) and input validation are enforced before {cursor}?"
+    label: PR security & auth review check
+  - trigger: /flaky
+    replace: |-
+      **Flaky Test Report ({date})**
+      - **Test:** `{cursor}`
+      - **Failing CI run:** {clipboard}
+      - **Failure mode:** 
+      - **Owner:** @[name]
+    label: Flaky test quarantine ticket

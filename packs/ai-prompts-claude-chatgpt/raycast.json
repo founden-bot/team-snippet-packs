@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Strict code review prompt",
+    "text": "Review the code below for real bugs, race conditions, security flaws, edge cases, and regressions. Skip style nitpicks; list only concrete defects with file/line context and the exact fix:\n\n```\n{clipboard}\n```{cursor}",
+    "keyword": "/review"
+  },
+  {
+    "name": "Root-cause bug diagnosis",
+    "text": "Trace the root cause of this failure (do not propose a band-aid or try/catch mask). Explain why it fails, what invariant broke, and give the minimal structural fix:\n\nError / logs:\n```\n{clipboard}\n```\nContext: {cursor}",
+    "keyword": "/bugfix"
+  },
+  {
+    "name": "Behavior-preserving refactor",
+    "text": "Refactor the code below to simplify control flow, eliminate duplication, and keep strict type safety without changing external behavior or public signatures:\n\n```\n{clipboard}\n```",
+    "keyword": "/refactor"
+  },
+  {
+    "name": "High-signal unit test generator",
+    "text": "Write focused unit tests for the code below covering the happy path, boundary inputs, error handling, and regression edge cases. Avoid brittle implementation mocks:\n\n```\n{clipboard}\n```",
+    "keyword": "/tests"
+  },
+  {
+    "name": "Postgres / SQL query optimization",
+    "text": "Analyze this SQL query for full table scans, N+1 patterns, lock contention, and missing composite indexes. Provide the optimized query and exact CREATE INDEX statements:\n\n```sql\n{clipboard}\n```",
+    "keyword": "/sqlopt"
+  },
+  {
+    "name": "Executive summary without fluff",
+    "text": "Summarize the text below into: (1) core outcome in one sentence, (2) key facts and numbers, and (3) open decisions or action items. Keep it crisp with zero filler:\n\n{clipboard}",
+    "keyword": "/summarize"
+  },
+  {
+    "name": "Tighten prose to plain English",
+    "text": "Rewrite the draft below so it is direct, clear, and natural. Cut jargon, hedging, and filler sentences while keeping every concrete fact:\n\n{clipboard}",
+    "keyword": "/rewrite"
+  },
+  {
+    "name": "One-page feature spec / PRD",
+    "text": "Draft a concise 1-page engineering spec for: {cursor}\n\nInclude:\n1. Problem & user evidence\n2. Non-goals\n3. User flow & edge cases\n4. Data model / API changes\n5. Success metric",
+    "keyword": "/prd"
+  },
+  {
+    "name": "Security threat model check",
+    "text": "Run a security review on this design or endpoint: check authentication, authorization/IDOR, input validation, rate limiting, secret exposure, and injection vectors:\n\n{clipboard}",
+    "keyword": "/threatmodel"
+  },
+  {
+    "name": "Build and explain regex",
+    "text": "Write a clean, non-catastrophic regular expression for: {cursor}\n\nShow matching examples, rejected edge cases, and a brief token-by-token breakdown.",
+    "keyword": "/regex"
+  },
+  {
+    "name": "Conventional commit message from diff",
+    "text": "Write a concise git commit subject (imperative, <=72 chars) and short body explaining WHY this change was made from the diff below:\n\n```diff\n{clipboard}\n```",
+    "keyword": "/commitmsg"
+  },
+  {
+    "name": "Explain unfamiliar codebase module",
+    "text": "Explain how this code works: its inputs, state transitions, external side effects, and any non-obvious invariants a maintainer must preserve:\n\n```\n{clipboard}\n```",
+    "keyword": "/explain"
+  },
+  {
+    "name": "Strict JSON Schema output contract",
+    "text": "Return ONLY valid JSON matching a strict JSON Schema for: {cursor}\n\nInclude required fields, explicit types, `additionalProperties: false`, and one valid example payload.",
+    "keyword": "/jsonschema"
+  }
+]

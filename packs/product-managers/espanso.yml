@@ -1,0 +1,101 @@
+matches:
+  - trigger: /prd
+    replace: |-
+      # PRD: {cursor}
+      Owner: [Name] | Date: {date}
+
+      ## Problem & Evidence
+      - 
+
+      ## Goals & Success Metric
+      - 
+
+      ## Non-Goals
+      - 
+
+      ## User Flow & Edge Cases
+      - 
+
+      ## Rollout & Verification
+      - 
+    label: One-page PRD skeleton
+  - trigger: /uxinv
+    replace: |-
+      Hi [first name],
+
+      I am on the product team at [Company] and noticed you recently used [feature]. We are improving [workflow] and would love 20 minutes of your candid feedback (nothing to prepare, and [incentive if applicable]).
+
+      Pick any slot here: [calendar link].
+
+      Thanks,
+      [Your name]
+    label: User interview invite
+  - trigger: /custsyn
+    replace: |-
+      Customer Call ({date}) - [Customer / Segment]
+      Top Job to Be Done: {cursor}
+      Current Workaround:
+      Strongest Quote:
+      Friction / Feature Gap:
+      Follow-up Committed:
+    label: Customer call synthesis
+  - trigger: /chlog
+    replace: |-
+      ## [Release Title] ({date})
+      **What changed:** {cursor}
+      **Why it matters:** 
+      **How to try it:** 
+    label: Release changelog entry
+  - trigger: /triage
+    replace: "Triage ({date}): Severity [P1/P2/P3] | Affected users: {cursor} | Workaround: [yes/no] | Owner: [Name] | Target milestone: [Sprint]"
+    label: Bug triage note
+  - trigger: /decis
+    replace: |-
+      Decision ({date}): {cursor}
+      Decider: [Name]
+      Tradeoff Accepted:
+      What Would Make Us Reverse This:
+    label: Product decision log
+  - trigger: /expbrf
+    replace: |-
+      Experiment: {cursor}
+      Hypothesis: If we [change], then [metric] will move because [reason].
+      Primary Metric:
+      Guardrail Metrics:
+      Run Window / Sample:
+    label: Experiment brief
+  - trigger: /lchk
+    replace: |-
+      Launch Checklist ({date}):
+      - [ ] Analytics events verified
+      - [ ] Docs and help center updated
+      - [ ] Support team briefed
+      - [ ] Rollback plan tested
+      - [ ] Announcement ready
+    label: Launch readiness checklist
+  - trigger: /retro
+    replace: |-
+      Retro ({date}):
+      - Went well: {cursor}
+      - Slowed us down:
+      - One concrete change for next sprint:
+    label: Sprint retro prompts
+  - trigger: /pmno
+    replace: Thanks for sharing this context. We are not planning to build [feature] in the next two quarters because we are focused on [priority]. Sharing that plainly so you can plan around it.
+    label: Say no to feature request (honest)
+  - trigger: /pmupd
+    replace: |-
+      Product Update ({date}):
+      - Shipped: {cursor}
+      - In progress:
+      - Risks / decisions needed:
+    label: Stakeholder weekly update
+  - trigger: /uxthx
+    replace: |-
+      Hi [first name],
+
+      Thank you for taking the time to walk us through your workflow today. Your feedback on [specific detail] directly sharpened what we are building next.
+
+      Best,
+      [Your name]
+    label: UX feedback reply

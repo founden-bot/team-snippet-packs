@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Full bug reproduction report",
+    "text": "**Bug Report ({date})**\n- **Build / Env:** [staging / prod] | [version]\n- **URL / Screen:** {clipboard}\n- **Steps to Reproduce:**\n  1. {cursor}\n  2. \n- **Expected Result:** \n- **Actual Result:** \n- **Severity:** [Blocker / High / Medium / Low]",
+    "keyword": "/qabug"
+  },
+  {
+    "name": "Release QA sign-off",
+    "text": "**QA Release Sign-Off ({date} {time})**\n- **Release:** [vX.Y.Z] ({clipboard})\n- **Status:** GO / HOLD\n- **Smoke suite:** Passed\n- **Known non-blocking issues:** {cursor}",
+    "keyword": "/qago"
+  },
+  {
+    "name": "Release hold / blocker alert",
+    "text": "**RELEASE HOLD ({date} {time})**\n- **Blocker ticket:** {clipboard}\n- **Regression observed:** {cursor}\n- **Required before ship:** Fix verified on staging + green CI",
+    "keyword": "/qahold"
+  },
+  {
+    "name": "Browser & viewport test matrix",
+    "text": "**Cross-Browser Verification ({date})**\n- [ ] Chrome Desktop (1440px)\n- [ ] Safari macOS (1440px)\n- [ ] Firefox Desktop\n- [ ] Mobile viewport (375px / 320px, zero horizontal overflow)\n- Notes: {cursor}",
+    "keyword": "/qamatrix"
+  },
+  {
+    "name": "Verified fixed on staging",
+    "text": "Verified fixed on `[staging / prod]` build `[sha]` on {date}. Tested primary path + edge case ({cursor}). Closing ticket.",
+    "keyword": "/qaverif"
+  },
+  {
+    "name": "Cannot reproduce / need more info",
+    "text": "Attempted to reproduce on `[env / version]` ({date}) following the listed steps without seeing the failure. Could you share: account ID, exact timestamp, and a short screen recording or console log?",
+    "keyword": "/qanorepro"
+  },
+  {
+    "name": "Duplicate bug link",
+    "text": "Closing as duplicate of {clipboard}. Added this report's reproduction context and affected customer count to the parent ticket.",
+    "keyword": "/qadup"
+  },
+  {
+    "name": "Accessibility quick audit checklist",
+    "text": "**Accessibility Check ({date})**\n- [ ] Full keyboard tab order + visible focus rings\n- [ ] Form inputs have explicit labels + error `role=\"alert\"`\n- [ ] Contrast passes WCAG AA\n- [ ] Touch targets >= 44px on mobile\n- Findings: {cursor}",
+    "keyword": "/qaa11y"
+  },
+  {
+    "name": "API contract edge-case checklist",
+    "text": "**API Edge-Case Pass ({date})**\n- [ ] Unauthenticated -> 401\n- [ ] Wrong tenant / unauthorized -> 403\n- [ ] Malformed JSON / missing fields -> 400\n- [ ] Idempotency / double-submit safe\n- Notes: {cursor}",
+    "keyword": "/qaapi"
+  },
+  {
+    "name": "Staging environment reset notice",
+    "text": "Heads up team: resetting staging seed data at {time} ({date}) for [reason]. Expect a 2-minute blip on staging tests.",
+    "keyword": "/qareset"
+  },
+  {
+    "name": "Triage severity justification",
+    "text": "Triaged as **P[1/2/3]** on {date}: affects [scope of users], workaround available: [Yes / No]. Targeting [sprint / release]: {cursor}",
+    "keyword": "/qasev"
+  },
+  {
+    "name": "Hotfix verification summary",
+    "text": "**Hotfix Verified ({date} {time})**\n- **PR / Commit:** {clipboard}\n- **Verified on production:** {cursor}\n- **Logs / Error rate:** Clean after deploy",
+    "keyword": "/qahotfix"
+  }
+]

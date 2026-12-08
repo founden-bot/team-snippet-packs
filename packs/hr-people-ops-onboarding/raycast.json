@@ -1,0 +1,62 @@
+[
+  {
+    "name": "New hire Day-1 welcome note",
+    "text": "Welcome to [Company], [first name]!\n\nWe are thrilled to have you start on {date}. Your Day-1 schedule:\n- [9:30 AM]: IT & workspace setup with [IT owner]\n- [10:30 AM]: People Ops orientation ([meeting link])\n- [1:00 PM]: Kickoff with [Manager]\n\nHandbook & links: [Notion / handbook URL]",
+    "keyword": "/hrday1"
+  },
+  {
+    "name": "Laptop shipping & setup address request",
+    "text": "Hi [first name],\n\nWe are getting your work MacBook ready to ship ahead of your [start date] start date. Please reply with:\n1. Best shipping address + phone number for carrier delivery\n2. Preferred keyboard layout (US / UK / ISO)\n\nThanks,\n[Your name]",
+    "keyword": "/hrship"
+  },
+  {
+    "name": "Interview panel scorecard reminder",
+    "text": "Hi [interviewer name],\n\nQuick reminder to submit your scorecard for [candidate name] ([role]) in [Ashby / Greenhouse / Lever] by [time] today ({date}) so we can debrief while impressions are fresh. Link: {clipboard}",
+    "keyword": "/hrscore"
+  },
+  {
+    "name": "Benefits enrollment window reminder",
+    "text": "Hi [first name],\n\nYour benefits enrollment window in [Rippling / Gusto / Sequoia] closes on [deadline date]. Make sure to elect or waive medical, dental, vision, and 401(k) before then. Guide: [benefits URL].",
+    "keyword": "/hrben"
+  },
+  {
+    "name": "PTO & holiday request answer",
+    "text": "Hi [first name],\n\nLog your time off in [HRIS tool] and add an out-of-office hold on your calendar so the team knows who is covering. Full PTO & regional holiday policy: [policy URL]. Enjoy your time away!",
+    "keyword": "/hrpto"
+  },
+  {
+    "name": "30-60-90 day check-in invite",
+    "text": "Hi [first name],\n\nNow that you are hitting your [30 / 60 / 90]-day mark, let us take 20 minutes to hear what has gone well and where onboarding or tooling had friction. Pick a time here: [calendar link].",
+    "keyword": "/hr3060"
+  },
+  {
+    "name": "Employment verification letter response",
+    "text": "Hi [first name],\n\nI have generated your employment and salary verification letter as of {date}. You can download the signed PDF from your [HRIS] documents tab (or let me know if the lender needs it emailed directly).",
+    "keyword": "/hrverif"
+  },
+  {
+    "name": "Background check heads-up",
+    "text": "Hi [first name],\n\nYou will receive an invite today from [Checkr / Sterling] to complete your standard background check. It takes about 5 minutes online and usually clears in 2 to 4 business days.",
+    "keyword": "/hrbgc"
+  },
+  {
+    "name": "Performance review self-reflection prompt",
+    "text": "Hi team,\n\nSelf-reflections for the [H1/H2] review cycle open today ({date}) and close [deadline date]. Focus on:\n1. Top 3 shipped outcomes and measurable impact\n2. One area you want to stretch into next half\n3. Support you need from your manager",
+    "keyword": "/hrrev"
+  },
+  {
+    "name": "Equipment & home-office stipend rules",
+    "text": "Hi [first name],\n\nEvery teammate has a [amount] home-office stipend for ergonomic desk gear, monitors, and accessories. Submit itemized receipts under Home Office in [Ramp / Brex / Expensify].",
+    "keyword": "/hrstipend"
+  },
+  {
+    "name": "Manager 1:1 prep template",
+    "text": "1:1 Agenda ({date})\n- Wins & energy check: {cursor}\n- Current priorities & blockers:\n- Feedback / career growth:\n- Action items:",
+    "keyword": "/hr1on1"
+  },
+  {
+    "name": "Offboarding equipment return & final pay",
+    "text": "Hi [first name],\n\nThank you for your contributions at [Company]. Here is your offboarding checklist ahead of [last day]:\n- Final paycheck & accrued PTO: issued on [date]\n- Benefits end date: [date]\n- Prepaid laptop return box: shipping to [address]\n\nPlease reach out to [personal contact email] if anything comes up after access closes.",
+    "keyword": "/hroff"
+  }
+]

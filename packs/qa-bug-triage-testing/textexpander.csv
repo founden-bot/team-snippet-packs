@@ -1,0 +1,46 @@
+abbreviation,snippet,label
+"/qabug","**Bug Report ({date})**
+- **Build / Env:** [staging / prod] | [version]
+- **URL / Screen:** {clipboard}
+- **Steps to Reproduce:**
+  1. {cursor}
+  2. 
+- **Expected Result:** 
+- **Actual Result:** 
+- **Severity:** [Blocker / High / Medium / Low]","Full bug reproduction report"
+"/qago","**QA Release Sign-Off ({date} {time})**
+- **Release:** [vX.Y.Z] ({clipboard})
+- **Status:** GO / HOLD
+- **Smoke suite:** Passed
+- **Known non-blocking issues:** {cursor}","Release QA sign-off"
+"/qahold","**RELEASE HOLD ({date} {time})**
+- **Blocker ticket:** {clipboard}
+- **Regression observed:** {cursor}
+- **Required before ship:** Fix verified on staging + green CI","Release hold / blocker alert"
+"/qamatrix","**Cross-Browser Verification ({date})**
+- [ ] Chrome Desktop (1440px)
+- [ ] Safari macOS (1440px)
+- [ ] Firefox Desktop
+- [ ] Mobile viewport (375px / 320px, zero horizontal overflow)
+- Notes: {cursor}","Browser & viewport test matrix"
+"/qaverif","Verified fixed on `[staging / prod]` build `[sha]` on {date}. Tested primary path + edge case ({cursor}). Closing ticket.","Verified fixed on staging"
+"/qanorepro","Attempted to reproduce on `[env / version]` ({date}) following the listed steps without seeing the failure. Could you share: account ID, exact timestamp, and a short screen recording or console log?","Cannot reproduce / need more info"
+"/qadup","Closing as duplicate of {clipboard}. Added this report's reproduction context and affected customer count to the parent ticket.","Duplicate bug link"
+"/qaa11y","**Accessibility Check ({date})**
+- [ ] Full keyboard tab order + visible focus rings
+- [ ] Form inputs have explicit labels + error `role=""alert""`
+- [ ] Contrast passes WCAG AA
+- [ ] Touch targets >= 44px on mobile
+- Findings: {cursor}","Accessibility quick audit checklist"
+"/qaapi","**API Edge-Case Pass ({date})**
+- [ ] Unauthenticated -> 401
+- [ ] Wrong tenant / unauthorized -> 403
+- [ ] Malformed JSON / missing fields -> 400
+- [ ] Idempotency / double-submit safe
+- Notes: {cursor}","API contract edge-case checklist"
+"/qareset","Heads up team: resetting staging seed data at {time} ({date}) for [reason]. Expect a 2-minute blip on staging tests.","Staging environment reset notice"
+"/qasev","Triaged as **P[1/2/3]** on {date}: affects [scope of users], workaround available: [Yes / No]. Targeting [sprint / release]: {cursor}","Triage severity justification"
+"/qahotfix","**Hotfix Verified ({date} {time})**
+- **PR / Commit:** {clipboard}
+- **Verified on production:** {cursor}
+- **Logs / Error rate:** Clean after deploy","Hotfix verification summary"

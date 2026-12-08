@@ -1,0 +1,94 @@
+abbreviation,snippet,label
+"/ack","Hi [first name],
+
+Thanks for flagging this. I am looking into [issue] now and will update you by [time and time zone].
+
+Best,
+[Your name]","Acknowledge a ticket"
+"/repro","Hi [first name],
+
+To narrow this down quickly, could you share:
+1. What you were doing right before [issue] happened
+2. The exact error message or screenshot (with passwords or private tokens hidden)
+3. Your macOS / browser version
+
+Thanks,
+[Your name]","Request reproduction steps"
+"/upd","Hi [first name],
+
+Quick update on [issue]: we have confirmed [finding]. Next step is [next step], and I will follow up again by [time and time zone].
+
+Best,
+[Your name]","Share a status update"
+"/fixed","Hi [first name],
+
+We shipped a fix for [issue] today ({date}). Could you try [verification step] and let me know if everything looks good on your end?
+
+Best,
+[Your name]","Confirm a bug fix"
+"/refund","Hi [first name],
+
+I have issued a full refund of [amount] back to your original payment method. Most banks post refunds within 5 to 10 business days. Receipt reference: [reference].
+
+Best,
+[Your name]","Confirm a refund"
+"/escalate","Hi [first name],
+
+I have escalated this to our engineering team with your logs and account context (internal ticket #[id]). I own this thread and will update you as soon as they report back, no later than [time and time zone].
+
+Best,
+[Your name]","Escalate to engineering"
+"/billing","Hi [first name],
+
+You can update your card, download past invoices, or change your billing email anytime from your billing portal here: [portal link]. Let me know if you need an updated PDF invoice with VAT or PO details.
+
+Best,
+[Your name]","Update billing details"
+"/cancelok","Hi [first name],
+
+Your subscription is cancelled and will not renew. You will keep full access through [period end date], and no further charges will be made. If you ever decide to come back, your settings can be restored anytime.
+
+Best,
+[Your name]","Confirm cancellation"
+"/featreq","Hi [first name],
+
+Thanks for explaining how you would use [feature]. We do not support that today, so I have logged your exact workflow for our product team so it is factored into our roadmap. I will follow up here if we ship it.
+
+Best,
+[Your name]","Log a feature request"
+"/secinfo","Hi [first name],
+
+Here is our security overview covering encryption, access controls, and data retention: [security URL]. If your team needs a signed DPA or has specific questionnaire items, reply here and I will handle them.
+
+Best,
+[Your name]","Share security overview"
+"/pingcust","Hi [first name],
+
+Checking in on [issue] from [day]. Did [suggested step] resolve it, or are you still running into trouble? Reply anytime and I will pick it right back up.
+
+Best,
+[Your name]","Gentle follow-up check"
+"/outage","Hi [first name],
+
+We are currently seeing elevated errors affecting [component]. Our engineers are actively mitigating it now, and live updates are posted here: [status URL]. I will also email you directly once service is fully restored.
+
+Best,
+[Your name]","Outage or incident notice"
+"/dataexp","Hi [first name],
+
+You can export your workspace data directly from Settings > Export as [format]. If you need a full archive generated for compliance or offboarding, confirm the workspace name here and we will prepare it within [timeframe].
+
+Best,
+[Your name]","Account export request"
+"/calllink","Hi [first name],
+
+It may be faster to look at this together on a quick 15-minute screen share. Pick any slot that works for your time zone here: [calendar link].
+
+Best,
+[Your name]","Book a live troubleshooting call"
+"/closeok","Hi [first name],
+
+Glad that sorted it out. I am marking this ticket as resolved for now, though replying to this email will reopen it immediately if anything else comes up.
+
+Best,
+[Your name]","Close a resolved ticket"

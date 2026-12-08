@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Dedupe latest row per key",
+    "text": "WITH ranked AS (\n  SELECT *,\n    ROW_NUMBER() OVER (PARTITION BY {cursor}user_id ORDER BY updated_at DESC) AS rn\n  FROM table_name\n)\nSELECT * FROM ranked WHERE rn = 1;",
+    "keyword": "/sqldedup"
+  },
+  {
+    "name": "Daily count rollup (last 30 days)",
+    "text": "SELECT\n  DATE_TRUNC('day', created_at)::date AS day,\n  COUNT(*) AS rows,\n  COUNT(DISTINCT user_id) AS unique_users\nFROM {cursor}events\nWHERE created_at >= NOW() - INTERVAL '30 days'\nGROUP BY 1\nORDER BY 1 DESC;",
+    "keyword": "/sqldaily"
+  },
+  {
+    "name": "7-day rolling average",
+    "text": "SELECT\n  day,\n  metric,\n  ROUND(AVG(metric) OVER (ORDER BY day ROWS BETWEEN 6 PRECEDING AND CURRENT ROW), 2) AS rolling_7d\nFROM {cursor}daily_metrics\nORDER BY day DESC;",
+    "keyword": "/sqlroll"
+  },
+  {
+    "name": "Week-over-week growth",
+    "text": "WITH weekly AS (\n  SELECT DATE_TRUNC('week', created_at)::date AS wk, COUNT(*) AS n\n  FROM {cursor}events\n  GROUP BY 1\n)\nSELECT\n  wk,\n  n,\n  LAG(n) OVER (ORDER BY wk) AS prev_wk,\n  ROUND(100.0 * (n - LAG(n) OVER (ORDER BY wk)) / NULLIF(LAG(n) OVER (ORDER BY wk), 0), 1) AS wow_pct\nFROM weekly\nORDER BY wk DESC;",
+    "keyword": "/sqlwow"
+  },
+  {
+    "name": "Safe division percentage",
+    "text": "ROUND(100.0 * {cursor}numerator / NULLIF(denominator, 0), 2)",
+    "keyword": "/sqlpct"
+  },
+  {
+    "name": "Funnel step conversion",
+    "text": "SELECT\n  COUNT(DISTINCT CASE WHEN event = 'visit' THEN user_id END) AS step1_visit,\n  COUNT(DISTINCT CASE WHEN event = 'signup' THEN user_id END) AS step2_signup,\n  COUNT(DISTINCT CASE WHEN event = 'paid' THEN user_id END) AS step3_paid\nFROM {cursor}analytics_events\nWHERE created_at >= NOW() - INTERVAL '30 days';",
+    "keyword": "/sqlfunnel"
+  },
+  {
+    "name": "EXPLAIN ANALYZE with buffers",
+    "text": "EXPLAIN (ANALYZE, BUFFERS, VERBOSE)\n{cursor}",
+    "keyword": "/sqlexp"
+  },
+  {
+    "name": "Postgres largest tables",
+    "text": "SELECT\n  relname AS table_name,\n  pg_size_pretty(pg_total_relation_size(relid)) AS total_size,\n  n_live_tup AS est_rows\nFROM pg_stat_user_tables\nORDER BY pg_total_relation_size(relid) DESC\nLIMIT 20;",
+    "keyword": "/sqlsize"
+  },
+  {
+    "name": "Null and duplicate column audit",
+    "text": "SELECT\n  COUNT(*) AS total_rows,\n  COUNT({cursor}col) AS non_null,\n  COUNT(*) - COUNT(col) AS nulls,\n  COUNT(DISTINCT col) AS distinct_vals\nFROM table_name;",
+    "keyword": "/sqlaudit"
+  },
+  {
+    "name": "Postgres active queries and locks",
+    "text": "SELECT pid, state, NOW() - query_start AS duration, wait_event_type, LEFT(query, 120) AS query\nFROM pg_stat_activity\nWHERE state <> 'idle'\nORDER BY duration DESC;",
+    "keyword": "/sqllocks"
+  },
+  {
+    "name": "Generate daily date spine",
+    "text": "SELECT d::date AS day\nFROM generate_series(CURRENT_DATE - INTERVAL '29 days', CURRENT_DATE, INTERVAL '1 day') AS d",
+    "keyword": "/sqlspine"
+  },
+  {
+    "name": "Cohort retention skeleton",
+    "text": "WITH cohort AS (\n  SELECT user_id, DATE_TRUNC('week', MIN(created_at))::date AS cohort_wk\n  FROM {cursor}events GROUP BY 1\n)\nSELECT\n  c.cohort_wk,\n  ((DATE_TRUNC('week', e.created_at)::date - c.cohort_wk) / 7) AS wk_num,\n  COUNT(DISTINCT e.user_id) AS active_users\nFROM cohort c\nJOIN events e USING (user_id)\nGROUP BY 1, 2\nORDER BY 1 DESC, 2;",
+    "keyword": "/sqlcohort"
+  }
+]

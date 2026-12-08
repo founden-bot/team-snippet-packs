@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Conventional feat commit",
+    "text": "git commit -m \"feat({cursor}): \"",
+    "keyword": "/gfeat"
+  },
+  {
+    "name": "Conventional fix commit",
+    "text": "git commit -m \"fix({cursor}): \"",
+    "keyword": "/gfix"
+  },
+  {
+    "name": "Interactive rebase on main",
+    "text": "git fetch origin && git rebase -i origin/main",
+    "keyword": "/grebase"
+  },
+  {
+    "name": "Undo last commit keep changes",
+    "text": "git reset --soft HEAD~1",
+    "keyword": "/gundo"
+  },
+  {
+    "name": "Delete merged local branches",
+    "text": "git branch --merged main | grep -vE \"^(\\*|  main$|  master$)\" | xargs -r git branch -d",
+    "keyword": "/gclean"
+  },
+  {
+    "name": "Compact Git graph log",
+    "text": "git log --oneline --graph --decorate -n 20",
+    "keyword": "/glog"
+  },
+  {
+    "name": "Pull request description template",
+    "text": "## Summary\n- {cursor}\n\n## Root Cause / Context\n- \n\n## Verification\n- [ ] Unit / integration tests pass\n- [ ] Type-check and lint clean\n- [ ] Verified locally or on staging",
+    "keyword": "/prdesc"
+  },
+  {
+    "name": "Bug report template",
+    "text": "**Environment:** macOS / commit [sha]\n**Expected:** \n**Actual:** \n**Steps to reproduce:**\n1. {cursor}\n2. \n**Logs / trace:**\n```\n\n```",
+    "keyword": "/bugrep"
+  },
+  {
+    "name": "cURL JSON POST command",
+    "text": "curl -sS -X POST \"{clipboard}\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"{cursor}\": \"\"}' | jq .",
+    "keyword": "/curlpost"
+  },
+  {
+    "name": "SSH local port forward",
+    "text": "ssh -N -L {cursor}5432:127.0.0.1:5432 user@host",
+    "keyword": "/sshtun"
+  },
+  {
+    "name": "Docker disk cleanup",
+    "text": "docker system prune -af --volumes",
+    "keyword": "/dprune"
+  },
+  {
+    "name": "Find process listening on port",
+    "text": "lsof -nP -iTCP:{cursor}3000 -sTCP:LISTEN",
+    "keyword": "/portwho"
+  },
+  {
+    "name": "Incident status update",
+    "text": "**Incident Update ({date})**\n- **Status:** Investigating / Mitigated / Resolved\n- **Impact:** {cursor}\n- **Current action:** \n- **Next update:** in 30 minutes",
+    "keyword": "/incid"
+  },
+  {
+    "name": "Architecture decision record (ADR)",
+    "text": "# ADR: {cursor}\nDate: {date}\nStatus: Proposed\n\n## Context\n\n## Decision\n\n## Alternatives Considered\n\n## Consequences",
+    "keyword": "/adr"
+  },
+  {
+    "name": "Code review nitpick prefix",
+    "text": "nit (non-blocking): {cursor}",
+    "keyword": "/crnit"
+  }
+]

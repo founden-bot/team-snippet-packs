@@ -1,0 +1,97 @@
+abbreviation,snippet,label
+"/buyerlead","Hi [first name],
+
+Thanks for reaching out about [property address / neighborhood]. It is currently [active / accepting showings].
+
+Are you hoping to tour it this week, or would you like me to send disclosures and comparable recent sales first?
+
+Best,
+[Your name] | [Brokerage] | [License #]","Fast buyer lead response"
+"/showing","Hi [first name],
+
+Your private showing is confirmed:
+- Property: [address]
+- Date & Time: [date and time]
+- Meet at: [front entrance / driveway]
+
+Text me at [phone] if traffic runs you a few minutes late.
+
+Best,
+[Your name]","Showing confirmation"
+"/offerpack","Hi [listing agent name],
+
+Attached is our client's complete offer package for [property address]:
+- Offer Price: [price]
+- Earnest Money: [amount]
+- Financing / Cash: [type + pre-approval attached]
+- Inspection / Financing / Appraisal: [days]
+- Proposed Closing: [date]
+
+Please confirm receipt and let me know when you expect to review with the seller.
+
+Best,
+[Your name]","Offer submission cover email"
+"/inspect","Hi [first name],
+
+Your general home inspection for [address] is scheduled for [date and time] with [inspector name]. Plan on about [2 to 3] hours; you are welcome to join for the final 45-minute walkthrough.
+
+Inspection contingency deadline: [deadline date].
+
+Best,
+[Your name]","Inspection scheduling update"
+"/apprais","Hi [first name],
+
+Quick update on [address]: the lender's appraisal is [scheduled for date / complete at value]. Next milestone is final underwriting clear-to-close targeted for [date].
+
+Best,
+[Your name]","Appraisal ordered / received"
+"/closing","Hi [first name],
+
+Closing day for [address] is [date and time] at [title company]. A quick checklist before signing:
+1. Government-issued photo ID
+2. Wire instructions verified by phone directly with [title officer] (never trust emailed wire changes)
+3. Proof of homeowner's insurance binder
+4. Final walkthrough scheduled for [walkthrough time]
+
+Best,
+[Your name]","Pre-closing checklist for buyers"
+"/openhouse","Hi [first name],
+
+Great meeting you at the open house at [address] today. Happy to send the disclosures, HOA docs, or a short list of similar homes coming soon in [neighborhood]. What stood out most to you?
+
+Best,
+[Your name]","Open house follow-up"
+"/listfollow","Hi [first name],
+
+Thank you for walking me through [address] today. Attached is the comparative market analysis, recommended pricing strategy, and prep timeline we discussed. Let me know what questions come up as you review it.
+
+Best,
+[Your name]","Listing consultation follow-up"
+"/lender","Hi [buyer name] and [lender / title name],
+
+Connecting you both on [property address] (executed contract attached, target close [date]). Key dates:
+- Earnest money due: [date]
+- Inspection deadline: [date]
+- Financing / appraisal deadline: [date]
+
+Please reply-all with anything needed from our side.
+
+Best,
+[Your name]","Lender & title intro"
+"/wirewarn","Important security note: Always verify wire instructions by calling [title company] at a phone number you independently verified before sending funds. We will never change wire instructions by email.","Wire fraud reminder"
+"/sellupd","Hi [seller name],
+
+Weekly activity update for [address] ({date}):
+- Showings this week: [count]
+- Feedback themes: {cursor}
+- Online views / inquiries: [count]
+- Recommended next step: [action]
+
+Best,
+[Your name]","Seller weekly showing summary"
+"/rethanks","Hi [first name],
+
+Congratulations again on [address]! Now that the dust is settling, if you have two minutes to leave a brief review of working together here ([review link]), it helps other families find me.
+
+Best,
+[Your name]","Post-closing review request"

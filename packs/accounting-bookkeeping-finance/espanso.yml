@@ -1,0 +1,133 @@
+matches:
+  - trigger: /invdue
+    replace: |-
+      Hi [first name],
+
+      Quick note that invoice #[number] for [amount] (sent [issue date]) is due on [due date]. You can pay via ACH or card straight from the invoice link here: [payment URL].
+
+      Please let me know if your AP team needs our W-9 or vendor form.
+
+      Best,
+      [Your name]
+    label: Friendly upcoming / just-due invoice reminder
+  - trigger: /invlate
+    replace: |-
+      Hi [first name],
+
+      Following up on invoice #[number] ([amount]), now 14 days past its [due date] due date. Could you confirm the scheduled payment date or connect me with accounts payable if anything is holding it up?
+
+      Invoice PDF & payment link: [payment URL]
+
+      Thanks,
+      [Your name]
+    label: 14-day past-due invoice follow-up
+  - trigger: /w9req
+    replace: |-
+      Hi [first name],
+
+      Before we release payment on invoice #[number], please send over a signed Form W-9 (US entities) or Form W-8BEN / W-8BEN-E (non-US vendors) matching the legal payee name on your invoice.
+
+      Thanks,
+      [Your name]
+    label: Request vendor Form W-9 / W-8BEN before payout
+  - trigger: /achinfo
+    replace: |-
+      Hi [first name],
+
+      Our official ACH and wire remittance instructions are attached on company letterhead (also printed on invoice #[number]). For security, we never change bank details over email alone; feel free to call our main number on file to verify.
+
+      Best,
+      [Your name]
+    label: ACH / wire remittance verification note
+  - trigger: /receiptmiss
+    replace: |-
+      Hi [first name],
+
+      We are missing an itemized receipt for your [amount] charge at [merchant] on [date]. Please upload a PDF or photo in [Ramp / Brex / Expensify] (or reply to this email) by [Friday] so we can close the books.
+
+      Thanks,
+      [Your name]
+    label: Missing corporate card receipt request
+  - trigger: /closemonth
+    replace: |-
+      Hi [first name],
+
+      To wrap up the [Month YYYY] close by [target date], please upload:
+      1. Bank and credit card statements through month-end
+      2. Payroll summary report for [Month]
+      3. Any unbilled vendor invoices or new SaaS agreements
+
+      Portal folder: [upload link]
+
+      Best,
+      [Your name]
+    label: Month-end close document checklist
+  - trigger: /reconcile
+    replace: |-
+      Hi [first name],
+
+      While reconciling [account ending XXXX], I spotted the item(s) below and want to categorize them accurately:
+      - {cursor}[Date] | [Merchant] | [Amount]
+
+      Could you let me know the business purpose (and attach any invoice)?
+
+      Thanks,
+      [Your name]
+    label: Uncategorized transaction clarification
+  - trigger: /wireconfirm
+    replace: |-
+      Hi [first name],
+
+      Confirming we initiated payment of [amount] for invoice #[number] today ({date}) via [ACH / wire], reference `[trace ID]`. Funds typically settle within 1 to 2 business days.
+
+      Best,
+      [Your name]
+    label: Outgoing wire / ACH payment confirmation
+  - trigger: /expensereq
+    replace: |-
+      Hi [first name],
+
+      Please submit reimbursable expenses in [system] within 30 days of purchase with an itemized receipt showing merchant, date, line items, and total paid. Approved reimbursements run with the next payroll cycle.
+
+      Best,
+      [Your name]
+    label: Expense reimbursement approval rules
+  - trigger: /vatcheck
+    replace: |-
+      Hi Billing Team,
+
+      Could you reissue invoice #[number] with our legal entity name and tax/VAT ID shown on the header?
+      - Entity: [Legal Company Name]
+      - Address: [Registered Address]
+      - Tax / VAT ID: [ID]
+
+      Thanks,
+      [Your name]
+    label: VAT / tax ID invoice correction request
+  - trigger: /payrollcut
+    replace: |-
+      Hi team,
+
+      Reminder that hours, PTO updates, and bonus approvals for the [pay period] payroll run are due by [Day at Time TZ] so direct deposits settle on schedule on [pay date].
+
+      Thanks,
+      [Your name]
+    label: Payroll submission cutoff reminder
+  - trigger: /auditdoc
+    replace: |-
+      Hi [first name],
+
+      Uploaded PBC item #[request ID] ([document name]) for period [period] to the data room folder `[folder path]` on {date}. Let me know if you need the underlying trial-balance export as well.
+
+      Best,
+      [Your name]
+    label: Audit / diligence PBC document response
+  - trigger: /taxext
+    replace: |-
+      Hi [first name],
+
+      Reminder that an extension extends the time to file until [extension date], not the time to pay. Based on year-to-date numbers, your estimated payment due by [due date] is [amount] via [IRS Direct Pay / EFTPS].
+
+      Best,
+      [Your name]
+    label: Tax extension & quarterly estimate reminder

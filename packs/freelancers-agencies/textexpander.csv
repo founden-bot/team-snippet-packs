@@ -1,0 +1,91 @@
+abbreviation,snippet,label
+"/kickoff","Hi [first name],
+
+Excited to get started on [project]. Here is everything we need for week one:
+- Shared folder / workspace: [link]
+- Kickoff call: [date and time zone]
+- Assets needed from your side: {cursor}
+
+I will send a brief progress update every [Friday] so you always know where things stand.
+
+Best,
+[Your name]","Project kickoff welcome"
+"/wkupd","Hi [first name],
+
+Weekly update for [project] ({date}):
+- Completed this week: {cursor}
+- Up next week:
+- Needed from your side:
+- Timeline status: On track for [milestone date]
+
+Best,
+[Your name]","Weekly client status update"
+"/scope","Hi [first name],
+
+Happy to add [new request] to the project. Because it sits outside our original [SOW / milestone] scope, here are two clean options:
+1. Add it as a separate change order for [amount] (+[days] to the timeline)
+2. Swap it in place of [existing deliverable] to keep budget and dates unchanged
+
+Let me know which you prefer and I will adjust the plan.
+
+Best,
+[Your name]","Polite scope change order"
+"/inv7","Hi [first name],
+
+Quick nudge on invoice #[number] ([amount], due [due date]). Resending the link here in case it got buried: [invoice link]. Let me know if AP needs anything else from my side.
+
+Best,
+[Your name]","Gentle invoice reminder (7 days)"
+"/inv14","Hi [first name],
+
+Following up on invoice #[number] for [amount], which is now [days] days past due (original due date [due date]). Could you confirm the scheduled payment date with your billing team? Invoice link: [invoice link].
+
+Thanks,
+[Your name]","Firm invoice follow-up (14+ days)"
+"/deposit","Hi [first name],
+
+Attached is the signed scope and the [50%] deposit invoice ([invoice link]). As soon as the deposit clears, I will lock [start date] on my calendar and kick off.
+
+Best,
+[Your name]","Deposit invoice before starting"
+"/testim","Hi [first name],
+
+It was a pleasure shipping [project] with you. If you are happy with how it turned out, would you be open to sharing 2 or 3 sentences I can quote on my site (what problem we solved and the result)?
+
+Thank you!
+[Your name]","Testimonial request"
+"/handoff","Hi [first name],
+
+Everything for [project] is now live and handed over:
+- Final deliverables / repo: [link]
+- Admin logins / documentation: [link]
+- Bug-fix warranty window: [30 days through date]
+
+Thanks again for a great collaboration.
+
+Best,
+[Your name]","Project handoff summary"
+"/retainer","Hi [first name],
+
+Our current retainer runs through [date]. Here is what we shipped over the last cycle: {cursor}. Would you like to roll into [next month / quarter] under the same terms?
+
+Best,
+[Your name]","Retainer renewal check-in"
+"/propfol","Hi [first name],
+
+Checking in on the proposal I sent over on [day] for [project]. Happy to clarify timeline, deliverables, or trim scope to fit a smaller first phase if helpful.
+
+Best,
+[Your name]","Proposal follow-up"
+"/ooonote","Quick heads-up: I will be out of office from [start date] through [end date] with limited email access. Any deliverables due before then will be sent by [date], and I will pick back up on [return date].","Out-of-office heads-up"
+"/leadq","Hi [first name],
+
+Thanks for reaching out! To make our first call productive, could you share a quick line on:
+1. What you want to build or improve
+2. Target launch window
+3. Rough budget range
+
+Once I see those, I will send a few times to talk.
+
+Best,
+[Your name]","Discovery lead intake questions"

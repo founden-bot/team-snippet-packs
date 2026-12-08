@@ -1,0 +1,91 @@
+abbreviation,snippet,label
+"/mdmenroll","Hi [first name],
+
+Please complete your Mac device enrollment under System Settings > General > Device Management:
+1. Double-click the [Company] MDM profile and click Enroll
+2. Enter your Mac login password when prompted
+3. Reply here once Self Service appears in your Applications folder
+
+Thanks,
+[Your name] (IT)","MDM profile enrollment steps"
+"/ssoreset","Hi [first name],
+
+I have triggered a one-time SSO/MFA reset after verifying your identity on our call. Open the reset link within 15 minutes, enroll Okta Verify / Authenticator on your phone, and test signing in at [SSO URL].
+
+Best,
+[Your name] (IT)","SSO / Okta password & MFA reset"
+"/vpnfix","Hi [first name],
+
+If VPN is stuck connecting on your Mac:
+1. Quit [Tailscale / Cloudflare WARP / GlobalProtect] from the top menu bar
+2. Toggle Wi-Fi off for 5 seconds and back on
+3. Reopen the VPN app and click Sign In via SSO
+
+If it still fails, send a screenshot of the status window.
+
+Thanks,
+[Your name]","VPN connection troubleshooting"
+"/macupdate","Hi [first name],
+
+Your Mac needs the latest macOS security update ([version]) before [deadline date]. Save your open work, open System Settings > General > Software Update, and click Update Now (takes ~15 minutes).
+
+Thanks,
+[Your name] (IT)","Required macOS security update notice"
+"/newmac","Welcome aboard, [first name]!
+
+Your MacBook is shipped (tracking: [tracking URL]). On Day 1:
+1. Sign in to Wi-Fi during Setup Assistant so MDM configures your apps automatically
+2. Open 1Password / SSO from your email invite
+3. Join #[it-help] in Slack if anything asks for admin approval
+
+Best,
+[Your name]","New-hire Mac welcome & day-one checklist"
+"/accessgrant","Hi [first name],
+
+Your access to [tool / role] has been approved by [approver] and provisioned via SSO. Sign out and back in to your Okta/SSO dashboard and you will see the tile live.
+
+Best,
+[Your name]","Software access request approved"
+"/phishcheck","Hi [first name],
+
+Thanks for reporting that message before clicking. Confirmed: it is an external phishing attempt. We have blocked the sender domain across Workspace/Exchange and purged matching copies. You can safely delete it.
+
+Thanks,
+[Your name] (Security / IT)","Phishing report verdict"
+"/diskfull","Hi [first name],
+
+Your Mac startup disk is above 90%. To reclaim space safely:
+1. Empty Trash and clear old `.dmg` / `.zip` installers from Downloads
+2. Open System Settings > General > Storage to review Large Files
+3. If you run Xcode or Docker, reply here and I will share the safe cache prune command.
+
+Best,
+[Your name]","Free up Mac disk space fast"
+"/offboard","Hi [first name],
+
+Attached is a prepaid [FedEx / UPS] return label for your company MacBook and charger. Please drop the boxed laptop at any staffed location by [date] and keep the drop-off receipt.
+
+Wishing you all the best,
+[Your name]","Hardware return shipping label (offboarding)"
+"/printerfix","Hi [first name],
+
+To add the office printer on macOS:
+1. Connect to the `[Office-Corp]` Wi-Fi network
+2. Open System Settings > Printers & Scanners > Add Printer > IP tab
+3. Enter address `[printer IP]` with AirPrint / IPP protocol and click Add.
+
+Best,
+[Your name]","Office printer IP setup on Mac"
+"/2fareset","Hi [first name],
+
+I have cleared your lost authenticator device after live video verification. Please register your replacement passkey or YubiKey under Security > Multi-Factor Authentication right now before closing your browser.
+
+Best,
+[Your name]","2FA hardware key / passkey enrollment"
+"/brewfix","After a major macOS upgrade, run `xcode-select --install` in Terminal (or `sudo rm -rf /Library/Developer/CommandLineTools && xcode-select --install` if Git/Homebrew reports a missing SDK), then `brew doctor`.","Fix Xcode Command Line Tools / Homebrew after macOS upgrade"
+"/ticketclose","Hi [first name],
+
+Marking ticket #[ticket ID] resolved since everything looks healthy on your Mac. Reply directly to this thread anytime if it pops back up and the ticket will reopen automatically.
+
+Best,
+[Your name] (IT)","Close resolved IT ticket"

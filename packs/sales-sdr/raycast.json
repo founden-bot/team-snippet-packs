@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Short outbound intro",
+    "text": "Hi [first name],\n\nNoticed [specific trigger at company]. Teams in [industry] usually run into [concrete bottleneck] at that stage.\n\nWe help [peer companies] solve it by [one-line outcome]. Worth a 15-minute look next week?\n\nBest,\n[Your name]",
+    "keyword": "/sintro"
+  },
+  {
+    "name": "Warm referral opener",
+    "text": "Hi [first name],\n\n[Mutual contact] suggested I reach out regarding [topic]. They mentioned your team is evaluating [goal] this quarter.\n\nHappy to share how we approached this with [customer] on a brief call. Do any slots next week work?\n\nBest,\n[Your name]",
+    "keyword": "/swarm"
+  },
+  {
+    "name": "Concise follow-up bump",
+    "text": "Hi [first name],\n\nQuick follow-up on my note below. Still happy to send a 2-minute walkthrough tailored to [company] if a live call is too much right now.\n\nBest,\n[Your name]",
+    "keyword": "/sbump"
+  },
+  {
+    "name": "Discovery call agenda",
+    "text": "Hi [first name],\n\nLooking forward to our call on [date and time zone]. Proposed 20-minute agenda:\n1. Current workflow and what prompted the search\n2. Must-have requirements and timeline\n3. Quick look at whether we are a fit (and next steps if so)\n\nAnything else you want to make sure we cover?\n\nBest,\n[Your name]",
+    "keyword": "/disco"
+  },
+  {
+    "name": "Post-demo recap email",
+    "text": "Hi [first name],\n\nThanks for the conversation today ({date}). Here is a quick summary of what we covered:\n- Goal: [customer goal]\n- Current friction: [pain point]\n- What we showed: [key capability]\n- Next steps: [owner + action + date]\n\nLinks mentioned on the call: [recording / docs link].\n\nBest,\n[Your name]",
+    "keyword": "/recap"
+  },
+  {
+    "name": "Mutual action plan skeleton",
+    "text": "Mutual Action Plan ([Company] x [Your Company])\nTarget go-live: [Date]\n\n1. [Date] - Technical / security review ([Owner])\n2. [Date] - Pilot / sandbox validation ([Owner])\n3. [Date] - Commercial and legal sign-off ([Owner])\n4. [Date] - Onboarding kickoff ([Owner])",
+    "keyword": "/map"
+  },
+  {
+    "name": "Pricing & ROI summary",
+    "text": "Hi [first name],\n\nAs discussed, pricing for [team size / tier] is [price] ([billing cadence]), which includes [included items]. Compared to [current cost or hours saved], teams typically break even within [timeframe].\n\nHappy to walk finance or procurement through the breakdown.\n\nBest,\n[Your name]",
+    "keyword": "/sprice"
+  },
+  {
+    "name": "Security & legal packet handoff",
+    "text": "Hi [first name],\n\nAttached / linked is our security and compliance packet for your review team:\n- Security overview: [URL]\n- Standard DPA: [URL]\n- Subprocessors list: [URL]\n\nSend over any custom questionnaire and we will turn it around within [SLA].\n\nBest,\n[Your name]",
+    "keyword": "/secpack"
+  },
+  {
+    "name": "Pilot or trial kickoff",
+    "text": "Hi [first name],\n\nYour [duration]-day pilot workspace is ready: [link]. To make sure you get a clear yes or no quickly, I suggest testing these three workflows first:\n1. [Workflow 1]\n2. [Workflow 2]\n3. [Workflow 3]\n\nLet us check in on [date] to review results.\n\nBest,\n[Your name]",
+    "keyword": "/trial"
+  },
+  {
+    "name": "Clean breakup note",
+    "text": "Hi [first name],\n\nI have not heard back, so I will assume [topic] is not a priority right now and stop crowding your inbox. If it comes back onto the roadmap later, reply here anytime.\n\nBest,\n[Your name]",
+    "keyword": "/breakup"
+  },
+  {
+    "name": "Ask for right owner",
+    "text": "Hi [first name],\n\nIf [topic] sits with someone else on your team, could you point me to the right person so I do not keep bothering you?\n\nThanks,\n[Your name]",
+    "keyword": "/owner"
+  },
+  {
+    "name": "Relevant customer proof",
+    "text": "Hi [first name],\n\nThought this might be useful given what you mentioned about [pain point]: [Customer] ran into the same bottleneck and saw [measured outcome] after switching. Summary here: [link].\n\nBest,\n[Your name]",
+    "keyword": "/scase"
+  },
+  {
+    "name": "CRM call log template",
+    "text": "Call Date: {date}\nAttendees: [Names]\nPain / Trigger: [What hurts today]\nDecision Process: [Stakeholders + steps]\nTimeline: [Target date]\nRisks: [Blockers]\nNext Step: [Action + owner + date]",
+    "keyword": "/crmlog"
+  },
+  {
+    "name": "Scheduling link with time zone",
+    "text": "You can pick any open slot in your own time zone here: [calendar link]. If none of those line up, reply with two times that work for you and I will make one fit.",
+    "keyword": "/sbook"
+  }
+]

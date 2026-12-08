@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Passive engineer outreach",
+    "text": "Hi [first name],\n\nI saw your work on [specific project or repo] at [company]. We are hiring a [role] at [hiring company] ([location / remote], comp band [range]) to own [concrete problem].\n\nOpen to a quick 15-minute chat next week to see if it is even worth exploring?\n\nBest,\n[Your name]",
+    "keyword": "/reach"
+  },
+  {
+    "name": "Short follow-up bump",
+    "text": "Hi [first name],\n\nFloating this back up in case last week was busy. Still happy to share the engineering spec and comp range for the [role] role if you are curious, even if timing is later this year.\n\nBest,\n[Your name]",
+    "keyword": "/rping"
+  },
+  {
+    "name": "Intro screen invite",
+    "text": "Hi [first name],\n\nGreat to hear from you. Let us set up a 25-minute intro call to walk through the team, roadmap, and what you are looking for next.\n\nGrab any time that fits your clock here: [scheduling link], or reply with two windows in your time zone.\n\nBest,\n[Your name]",
+    "keyword": "/screen"
+  },
+  {
+    "name": "Technical interview prep guide",
+    "text": "Hi [first name],\n\nHere is what to expect in your [duration]-minute technical session with [interviewer names] on [date and time zone]:\n- Format: [live pairing / architecture discussion / debugging]\n- Focus areas: [topics]\n- No trick whiteboard puzzles; feel free to use docs and your own editor.\n\nLet me know if you have any questions ahead of time.\n\nBest,\n[Your name]",
+    "keyword": "/prep"
+  },
+  {
+    "name": "Take-home exercise instructions",
+    "text": "Hi [first name],\n\nHere is the take-home prompt we discussed: [link]. Please cap your time at [hours] hours; we care far more about clear tradeoffs and readable code than polish.\n\nSend back a repo link or zip whenever you are ready (target [target date]).\n\nBest,\n[Your name]",
+    "keyword": "/takehome"
+  },
+  {
+    "name": "Final loop confirmation",
+    "text": "Hi [first name],\n\nYour final interview loop is confirmed for [date]:\n- [Time 1]: [Interviewer 1] ([topic])\n- [Time 2]: [Interviewer 2] ([topic])\n- [Time 3]: [Hiring Manager] ([topic])\n\nVideo link for all sessions: [meeting link]. Looking forward to it.\n\nBest,\n[Your name]",
+    "keyword": "/onsite"
+  },
+  {
+    "name": "Post-interview decline with respect",
+    "text": "Hi [first name],\n\nThank you for spending time with our team for the [role] role. After reviewing the full loop, we have decided to move forward with another candidate whose background aligns more closely with [specific need].\n\nI appreciate your effort throughout the process and would be glad to stay in touch for future roles.\n\nBest,\n[Your name]",
+    "keyword": "/reject"
+  },
+  {
+    "name": "Compensation range transparency",
+    "text": "Hi [first name],\n\nFor full transparency upfront: the base salary band for this [role] role is [base range], plus [equity / bonus details], [benefits highlight]. Does that line up with what you are targeting?\n\nBest,\n[Your name]",
+    "keyword": "/comp"
+  },
+  {
+    "name": "Hiring manager candidate brief",
+    "text": "Candidate: [Name] ({clipboard})\nRole: [Role]\nCurrent: [Title] at [Company]\nHighlights:\n- [Strength 1]\n- [Strength 2]\nComp target: [Target]\nNotice / timeline: [Timeline]\nRecommendation: [Advance to screen / Hold]",
+    "keyword": "/hmbrief"
+  },
+  {
+    "name": "Offer call scheduling",
+    "text": "Hi [first name],\n\nThe team loved speaking with you and we have exciting news to share. Do you have 20 minutes today or tomorrow to walk through our formal offer details together?\n\nBest,\n[Your name]",
+    "keyword": "/offer"
+  },
+  {
+    "name": "Referral thank-you",
+    "text": "Hi [referrer name],\n\nThank you for introducing [candidate name] for the [role] opening. I have reached out to them today and will keep you posted as they move through the process.\n\nBest,\n[Your name]",
+    "keyword": "/refthx"
+  },
+  {
+    "name": "Request candidate availability",
+    "text": "Hi [first name],\n\nCould you send 3 or 4 windows over the next few days when you are free for a [duration]-minute call, along with your time zone?\n\nBest,\n[Your name]",
+    "keyword": "/avail"
+  },
+  {
+    "name": "Reference check request",
+    "text": "Hi [reference name],\n\n[Candidate name] listed you as a reference for our [role] position at [company]. Would you have 15 minutes this week for a quick confidential call about working together?\n\nBest,\n[Your name]",
+    "keyword": "/refchk"
+  },
+  {
+    "name": "Keep warm for future roles",
+    "text": "Hi [first name],\n\nTotally understand the timing is not right today. Mind if I check back in around [month] once [project / milestone] wraps up? Wishing you a great quarter.\n\nBest,\n[Your name]",
+    "keyword": "/keepwarm"
+  }
+]

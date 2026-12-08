@@ -1,0 +1,75 @@
+abbreviation,snippet,label
+"/impkick","Hi [first name],
+
+Excited to kick off your [Company] rollout on [date and time zone]. Proposed 45-minute agenda:
+1. Success goals & target go-live ([target date])
+2. Technical prerequisites (SSO, data import, permissions)
+3. Weekly milestone plan and owners
+
+Pre-work checklist: [URL]
+
+Best,
+[Your name]","Implementation kickoff agenda"
+"/impstat","**Weekly Rollout Update ({date})**
+- **Overall Status:** On Track / At Risk (Target Go-Live: [date])
+- **Completed this week:** {cursor}
+- **Up next:** 
+- **Items needed from your team:** ","Weekly implementation status pulse"
+"/impmig","Hi [first name],
+
+Before we run the production import on [date], please confirm:
+- Sample export uploaded to [secure link]
+- Required IDs & date formats (ISO-8601) checked
+- Owner assigned to spot-check 20 imported records in staging
+
+Best,
+[Your name]","Data migration CSV/API validation checklist"
+"/impscim","Hi [first name],
+
+Here are the coordinates to connect SAML SSO and SCIM user provisioning:
+- Setup guide: [docs URL]
+- Test user email: [email]
+- Once configured in your IdP, reply with your metadata XML (or URL) and we will enable it in staging first.
+
+Best,
+[Your name]","SSO & SCIM setup instructions"
+"/impuat","Hi [first name],
+
+Your staging environment is ready for UAT ({clipboard}). Please run through these core flows by [date]:
+1. Admin SSO login & role permissions
+2. Primary daily workflow ({cursor})
+3. Reporting / export check
+
+Log any edge cases directly in our shared Slack channel.","Sandbox / UAT test script handoff"
+"/imptrain","Hi team,
+
+Thanks for joining today's ({date}) admin training! Recording & resources:
+- Recording: {clipboard}
+- Quick-start guide for end users: [URL]
+- Support escalation path: [email / Slack]
+
+Let us know any questions ahead of launch!","Admin training session recap"
+"/impgo","**Go-Live Readiness Check ({date})**
+- [ ] Data migration validated
+- [ ] SSO / roles tested
+- [ ] End-user launch email scheduled
+- [ ] Hypercare support window confirmed ([dates])
+
+Reply with a quick thumbs-up to green-light launch!","Go-live readiness sign-off"
+"/impscope","Great suggestion, [first name]. To protect your [date] go-live date, let us keep Phase 1 focused on the core launch items and log [requested item] into our Phase-2 backlog right after launch.","Scope change / phase-2 parking lot"
+"/impblk","Hi [first name],
+
+Flagging that [prerequisite item] is now our critical path for hitting the [target date] go-live. Could we loop in [IT / Security owner] today so we keep launch on schedule?
+
+Best,
+[Your name]","Blocked prerequisite gentle escalation"
+"/impslack","Welcome to our shared rollout channel! Use this space for quick implementation questions, screenshots, and milestone updates. For urgent production outages after launch, always tag [support email / portal].","Slack Connect channel welcome"
+"/imphyper","Hi [first name],
+
+Now that your team has been live for [5] days, how is adoption looking? Sharing quick usage highlights ({cursor}) and happy to tune any workflows on our check-in this [day].","Post-launch hypercare check-in"
+"/impgrad","Hi [first name],
+
+Congratulations on a smooth rollout! With [Company] live and running cleanly as of {date}, I am formally handing day-to-day partnership over to [CSM name] (cc'd), who already has full context on your setup and Phase-2 goals.
+
+Best,
+[Your name]","Graduation handoff to ongoing CSM"

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "MEDDPICC opportunity update",
+    "text": "MEDDPICC Snapshot ({date}):\n- **Metrics:** {cursor}\n- **Economic Buyer:** \n- **Decision Criteria:** \n- **Decision Process:** \n- **Paper Process:** \n- **Identify Pain:** \n- **Champion:** \n- **Competition:** ",
+    "keyword": "/meddpicc"
+  },
+  {
+    "name": "Deal desk discount approval request",
+    "text": "**Deal Desk Approval Request ({date})**\n- **Account / Opp:** [Account] ({clipboard})\n- **ARR / Term:** $[amount] | [12/24/36] mo\n- **Requested discount / terms:** {cursor}\n- **Give-get:** [multi-year prepay / case study / sign by EOM]\n- **Close date:** [date]",
+    "keyword": "/dealdesk"
+  },
+  {
+    "name": "Closed-won handoff to CS & Billing",
+    "text": "**Closed-Won Handoff ({date})**\n- **Customer:** [Company] | **ARR:** $[amount]\n- **Primary Champion:** [Name, email]\n- **Success Criteria:** {cursor}\n- **Contract / Order Form:** {clipboard}\n- **Target Kickoff:** [date]",
+    "keyword": "/wonhand"
+  },
+  {
+    "name": "Closed-lost structured postmortem",
+    "text": "**Closed-Lost Summary ({date})**\n- **Primary Reason:** [Price / Missing feature / No decision / Competitor]\n- **Competitor (if any):** {cursor}\n- **Key Learning:** \n- **Re-engage Date:** [YYYY-MM]",
+    "keyword": "/lostnote"
+  },
+  {
+    "name": "Renewal risk escalation brief",
+    "text": "**Renewal Risk Alert ({date})**\n- **Account:** [Company] | **Renewal:** [date] | **ARR:** $[amount]\n- **Risk Level:** Red / Amber\n- **Driver:** {cursor}\n- **Save Plan & Owner:** ",
+    "keyword": "/renrisk"
+  },
+  {
+    "name": "Weekly forecast commit update",
+    "text": "Weekly Forecast ({date})\n- **Closed Won:** $[amount]\n- **Commit:** $[amount]\n- **Best Case:** $[amount]\n- **Top Slip Risks:** {cursor}\n- **Help Needed:** ",
+    "keyword": "/fcast"
+  },
+  {
+    "name": "CRM hygiene nudge for stale opps",
+    "text": "Hi [rep name], quick pipeline hygiene check ahead of [day]'s forecast call: [count] open opps have a past close date or empty Next Step ({clipboard}). Could you update those before [time]?",
+    "keyword": "/crmclean"
+  },
+  {
+    "name": "Procurement & vendor onboarding packet",
+    "text": "Hi [first name],\n\nHere is everything your procurement team needs to set us up as a vendor:\n- Signed W-9 & banking details: [link]\n- Standard MSA & DPA: [link]\n- Certificate of Insurance / Security overview: [link]\n\nLet us know your PO number once issued.\n\nBest,\n[Your name]",
+    "keyword": "/procure"
+  },
+  {
+    "name": "Multi-year expansion quote note",
+    "text": "Hi [first name],\n\nAttached is the expansion order form adding [count] seats/units co-termed through [end date] (prorated total: $[amount]). Once signed, provisioning activates immediately.\n\nBest,\n[Your name]",
+    "keyword": "/expquote"
+  },
+  {
+    "name": "Lead routing SLA reminder",
+    "text": "Inbound hand-raiser assigned ({date} {time}): {clipboard}\n- **SLA:** First personalized touch within 15 minutes\n- **Notes:** {cursor}",
+    "keyword": "/leadsla"
+  },
+  {
+    "name": "Territory / account transfer request",
+    "text": "**Account Transfer Request ({date})**\n- **Account:** [Company] ({clipboard})\n- **From:** @[old owner] -> **To:** @[new owner]\n- **Reason:** {cursor}",
+    "keyword": "/acctxfer"
+  },
+  {
+    "name": "QBR executive summary note",
+    "text": "**QBR Summary ({date})**\n- **Usage / Adoption:** {cursor}\n- **ROI Delivered:** \n- **Open Requests:** \n- **Next Quarter Goals:** ",
+    "keyword": "/qbrsum"
+  }
+]

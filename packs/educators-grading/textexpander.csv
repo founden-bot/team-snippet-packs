@@ -1,0 +1,54 @@
+abbreviation,snippet,label
+"/fbthesis","Your central claim is clear and focused. To push this to the top rubric band, anchor each paragraph with a specific primary quote or data point and explain how it supports your argument.","Strong thesis, deepen evidence"
+"/fbcite","Remember to include an in-text citation and matching reference entry in [APA / MLA / Chicago] format for every external statistic, paraphrase, or direct quotation.","Citation & attribution reminder"
+"/fbstruct","Good ideas throughout, though several paragraphs combine multiple points. Try one main idea per paragraph with a clear topic sentence and a brief transition linking back to your thesis.","Structure & transitions feedback"
+"/fbgreat","Strong submission. Your analysis of {cursor} is thorough, well-structured, and supported by clear evidence throughout.","Excellent work commendation"
+"/offhrs","Hi [student name],
+
+Good question. It will be easier to walk through this together live. Drop by office hours ([days and times], [room / Zoom link]) or reply with two times that fit your schedule.
+
+Best,
+[Your name]","Office hours invitation"
+"/extok","Hi [student name],
+
+Thanks for letting me know ahead of time. You have an approved extension on [assignment] until [new date and time]. Submit through [LMS] as usual and let me know if you need anything else.
+
+Best,
+[Your name]","Extension approval"
+"/recltr","Hi [student name],
+
+I would be glad to write a letter for [program / role]. Please send me one email at least [2 weeks] before the first deadline with:
+1. Your current CV / resume
+2. Program list and exact deadlines
+3. 3 bullet points on projects or moments from class you want highlighted
+
+Best,
+[Your name]","Recommendation letter requirements"
+"/fbdraft","Promising draft! Focus your revision on two priorities:
+1. {cursor}
+2. 
+Feel free to bring the revised version to office hours before the final deadline.","Draft revision feedback"
+"/syllq","Hi [student name],
+
+That policy is covered in the course syllabus under [section] (posted in [LMS]). Summary: {cursor}. Let me know if anything there is still unclear.
+
+Best,
+[Your name]","Syllabus policy pointer"
+"/misschk","Hi [student name],
+
+I noticed [assignment] has not been submitted yet. Checking in to make sure everything is okay and see how we can get you back on track before [date].
+
+Best,
+[Your name]","Missing work check-in"
+"/regrade","Hi [student name],
+
+Happy to review this. Please send a short written note within [7 days] pointing to the specific rubric criterion and section of your submission you want reconsidered, and I will take a fresh look.
+
+Best,
+[Your name]","Regrade request process"
+"/grpchk","Hi team,
+
+Quick midpoint check on [project]: please reply with each member's current deliverable and any blockers so we can resolve them well before [due date].
+
+Best,
+[Your name]","Group project check-in"

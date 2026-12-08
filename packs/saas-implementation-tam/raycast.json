@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Implementation kickoff agenda",
+    "text": "Hi [first name],\n\nExcited to kick off your [Company] rollout on [date and time zone]. Proposed 45-minute agenda:\n1. Success goals & target go-live ([target date])\n2. Technical prerequisites (SSO, data import, permissions)\n3. Weekly milestone plan and owners\n\nPre-work checklist: [URL]\n\nBest,\n[Your name]",
+    "keyword": "/impkick"
+  },
+  {
+    "name": "Weekly implementation status pulse",
+    "text": "**Weekly Rollout Update ({date})**\n- **Overall Status:** On Track / At Risk (Target Go-Live: [date])\n- **Completed this week:** {cursor}\n- **Up next:** \n- **Items needed from your team:** ",
+    "keyword": "/impstat"
+  },
+  {
+    "name": "Data migration CSV/API validation checklist",
+    "text": "Hi [first name],\n\nBefore we run the production import on [date], please confirm:\n- Sample export uploaded to [secure link]\n- Required IDs & date formats (ISO-8601) checked\n- Owner assigned to spot-check 20 imported records in staging\n\nBest,\n[Your name]",
+    "keyword": "/impmig"
+  },
+  {
+    "name": "SSO & SCIM setup instructions",
+    "text": "Hi [first name],\n\nHere are the coordinates to connect SAML SSO and SCIM user provisioning:\n- Setup guide: [docs URL]\n- Test user email: [email]\n- Once configured in your IdP, reply with your metadata XML (or URL) and we will enable it in staging first.\n\nBest,\n[Your name]",
+    "keyword": "/impscim"
+  },
+  {
+    "name": "Sandbox / UAT test script handoff",
+    "text": "Hi [first name],\n\nYour staging environment is ready for UAT ({clipboard}). Please run through these core flows by [date]:\n1. Admin SSO login & role permissions\n2. Primary daily workflow ({cursor})\n3. Reporting / export check\n\nLog any edge cases directly in our shared Slack channel.",
+    "keyword": "/impuat"
+  },
+  {
+    "name": "Admin training session recap",
+    "text": "Hi team,\n\nThanks for joining today's ({date}) admin training! Recording & resources:\n- Recording: {clipboard}\n- Quick-start guide for end users: [URL]\n- Support escalation path: [email / Slack]\n\nLet us know any questions ahead of launch!",
+    "keyword": "/imptrain"
+  },
+  {
+    "name": "Go-live readiness sign-off",
+    "text": "**Go-Live Readiness Check ({date})**\n- [ ] Data migration validated\n- [ ] SSO / roles tested\n- [ ] End-user launch email scheduled\n- [ ] Hypercare support window confirmed ([dates])\n\nReply with a quick thumbs-up to green-light launch!",
+    "keyword": "/impgo"
+  },
+  {
+    "name": "Scope change / phase-2 parking lot",
+    "text": "Great suggestion, [first name]. To protect your [date] go-live date, let us keep Phase 1 focused on the core launch items and log [requested item] into our Phase-2 backlog right after launch.",
+    "keyword": "/impscope"
+  },
+  {
+    "name": "Blocked prerequisite gentle escalation",
+    "text": "Hi [first name],\n\nFlagging that [prerequisite item] is now our critical path for hitting the [target date] go-live. Could we loop in [IT / Security owner] today so we keep launch on schedule?\n\nBest,\n[Your name]",
+    "keyword": "/impblk"
+  },
+  {
+    "name": "Slack Connect channel welcome",
+    "text": "Welcome to our shared rollout channel! Use this space for quick implementation questions, screenshots, and milestone updates. For urgent production outages after launch, always tag [support email / portal].",
+    "keyword": "/impslack"
+  },
+  {
+    "name": "Post-launch hypercare check-in",
+    "text": "Hi [first name],\n\nNow that your team has been live for [5] days, how is adoption looking? Sharing quick usage highlights ({cursor}) and happy to tune any workflows on our check-in this [day].",
+    "keyword": "/imphyper"
+  },
+  {
+    "name": "Graduation handoff to ongoing CSM",
+    "text": "Hi [first name],\n\nCongratulations on a smooth rollout! With [Company] live and running cleanly as of {date}, I am formally handing day-to-day partnership over to [CSM name] (cc'd), who already has full context on your setup and Phase-2 goals.\n\nBest,\n[Your name]",
+    "keyword": "/impgrad"
+  }
+]

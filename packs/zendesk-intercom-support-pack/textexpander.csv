@@ -1,0 +1,78 @@
+abbreviation,snippet,label
+"/zhello","Hi [first name], thanks for reaching out! I am checking your workspace ([workspace name]) right now and will follow up here within [10] minutes.","Intercom live-chat warm greeting"
+"/zsla","Hi [first name],
+
+We received your Priority [P1/P2] ticket (#[ticket ID]) on {date} at {time}. Our on-call support engineer is investigating now, and you will get our next update within [30] minutes.
+
+Best,
+[Your name]","Zendesk priority SLA acknowledgment"
+"/zhar","Hi [first name],
+
+To trace this quickly, could you capture a browser HAR file while reproducing the issue?
+1. Open DevTools (Cmd+Option+I) > Network tab
+2. Check Preserve log, then reproduce the action
+3. Click Export HAR and attach it here (redact any auth tokens first)
+
+Thanks,
+[Your name]","Request HAR file and console logs"
+"/zsso","Hi [first name],
+
+Most SSO sign-in errors come from a mismatched ACS URL or NameID format. Please confirm in your IdP ([Okta / Entra ID / Google Workspace]):
+- ACS URL: [ACS URL]
+- Entity ID: [Entity ID]
+- NameID Format: EmailAddress
+
+Send a screenshot of the exact SAML error if it persists.
+
+Best,
+[Your name]","SSO / SAML login troubleshooting"
+"/zseats","Hi [first name],
+
+Adding [count] seats takes effect immediately and is prorated for the remainder of your current billing cycle (ending [date]). Updated invoices appear automatically in Settings > Billing.
+
+Best,
+[Your name]","Seat upgrade or pro-rated invoice explanation"
+"/zeng","**Customer Impact:** [Company] ([plan], [seats] users)
+**Ticket:** {clipboard}
+**Observed ({date}):** {cursor}
+**Expected:** 
+**Workaround shared:** [Yes / No]","Linear / Jira engineering handoff summary"
+"/zwork","Hi [first name],
+
+We confirmed this is a known issue our engineers are actively fixing (ref #[bug ID]). In the meantime, you can work around it by:
+1. {cursor}
+
+I have linked your ticket so you get an update the moment the fix ships.
+
+Best,
+[Your name]","Known issue workaround share"
+"/zrate","Hi [first name],
+
+Your workspace hit the API rate limit ([limit] requests/minute) on {date}. Add exponential backoff honoring the `Retry-After` header, or batch requests where supported. Docs: [docs link].
+
+Best,
+[Your name]","API rate-limit guidance"
+"/zhook","Hi [first name],
+
+Webhook signature checks fail if the JSON body is parsed and re-serialized before verification. Verify the HMAC against the raw request bytes using the current signing secret from Settings > Webhooks.
+
+Best,
+[Your name]","Webhook signature mismatch fix"
+"/zgdpr","Hi [first name],
+
+Confirming we have permanently erased all personal data associated with [email / workspace] on {date} per your request, including active records and scheduled backups rotation.
+
+Best,
+[Your name]","GDPR / data deletion confirmation"
+"/zsave","Hi [first name],
+
+Before we cancel your plan, would pausing for [1 to 3] months or stepping down to our [lower tier] keep your workspace history intact while cutting spend? Happy to set whichever option fits best.
+
+Best,
+[Your name]","Pause or downgrade retention offer"
+"/zcsat","Hi [first name],
+
+Glad we got that sorted! I am closing ticket #[ticket ID] for now. Reply anytime to reopen it, and if you have 10 seconds, let us know how we did on the quick rating link below.
+
+Best,
+[Your name]","CSAT closing check-in"

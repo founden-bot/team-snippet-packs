@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Kubernetes pods sorted by restarts",
+    "text": "kubectl get pods -n {cursor}default -o wide --sort-by='.status.containerStatuses[0].restartCount'",
+    "keyword": "/kpods"
+  },
+  {
+    "name": "Tail Kubernetes pod logs with timestamps",
+    "text": "kubectl logs -f --tail=200 --timestamps -n [namespace] {cursor}",
+    "keyword": "/klogs"
+  },
+  {
+    "name": "Interactive shell inside Kubernetes pod",
+    "text": "kubectl exec -it -n [namespace] {cursor} -- /bin/sh",
+    "keyword": "/kexec"
+  },
+  {
+    "name": "Prune stopped Docker containers and dangling images",
+    "text": "docker container prune -f && docker image prune -f && docker system df",
+    "keyword": "/dclean"
+  },
+  {
+    "name": "Rebuild and tail Docker Compose stack",
+    "text": "docker compose up -d --build {cursor} && docker compose logs -f --tail=100",
+    "keyword": "/dcomp"
+  },
+  {
+    "name": "SSH local port-forward tunnel",
+    "text": "ssh -N -L {cursor}5432:127.0.0.1:5432 [user]@[bastion-host]",
+    "keyword": "/sshfwd"
+  },
+  {
+    "name": "Find process listening on macOS port",
+    "text": "lsof -nP -iTCP:{cursor}3000 -sTCP:LISTEN",
+    "keyword": "/ports"
+  },
+  {
+    "name": "Terraform plan out to review file",
+    "text": "terraform fmt -check && terraform validate && terraform plan -out=tfplan.binary",
+    "keyword": "/tfplan"
+  },
+  {
+    "name": "Verify active AWS CLI identity",
+    "text": "aws sts get-caller-identity --output table",
+    "keyword": "/awswho"
+  },
+  {
+    "name": "Inspect live TLS certificate expiry",
+    "text": "echo | openssl s_client -servername {cursor}example.com -connect example.com:443 2>/dev/null | openssl x509 -noout -subject -issuer -dates",
+    "keyword": "/sslcheck"
+  },
+  {
+    "name": "cURL JSON POST with timing summary",
+    "text": "curl -sS -w '\\nHTTP %{http_code} in %{time_total}s\\n' -X POST '{cursor}' -H 'Content-Type: application/json' -d '{}'",
+    "keyword": "/curljson"
+  },
+  {
+    "name": "Tail systemd service errors over SSH",
+    "text": "journalctl -u {cursor}[service] -n 200 -f --no-pager",
+    "keyword": "/journal"
+  },
+  {
+    "name": "Check GitHub PR checks via gh CLI",
+    "text": "gh pr checks --watch",
+    "keyword": "/ghpr"
+  }
+]
