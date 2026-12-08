@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Prospective client intake & conflict check",
+    "text": "Dear [Client name],\n\nThank you for contacting [Firm Name] on {date}. Before we discuss confidential details, please reply with the full legal names of all involved parties and opposing entities so we can complete our mandatory conflict check.\n\nIntake form: {clipboard}",
+    "keyword": "/legintk"
+  },
+  {
+    "name": "Engagement letter & retainer transmittal",
+    "text": "Dear [Client name],\n\nOur conflict check cleared. Attached is our Engagement Agreement and retainer invoice for [Matter Name]. Please sign and return via {clipboard} so we can formally open your file and begin work.\n\nBest regards,\n[Your name]",
+    "keyword": "/legeng"
+  },
+  {
+    "name": "Court filing confirmation to client",
+    "text": "Dear [Client name],\n\nConfirming that [Document Title] was electronically filed with [Court Name] on {date} at {time} (Case No. [Number]). A file-stamped copy is saved to your client portal: {clipboard}\n\nNext calendar deadline: {cursor}",
+    "keyword": "/legfile"
+  },
+  {
+    "name": "Discovery document collection checklist",
+    "text": "Dear [Client name],\n\nTo prepare our responses due [Deadline Date], please upload the following materials to your secure folder ({clipboard}) by [Internal Due Date]:\n1. {cursor}\n2. Relevant correspondence (native email/PDF format)\n3. Executed agreements and amendments",
+    "keyword": "/legdisc"
+  },
+  {
+    "name": "Litigation hold preservation reminder",
+    "text": "CONFIDENTIAL - ATTORNEY-CLIENT PRIVILEGED\n\nEffective {date}, please preserve all emails, Slack/Teams messages, documents, and backups related to [Matter]. Suspend automatic deletion policies for relevant custodians until written release from counsel.",
+    "keyword": "/leghold"
+  },
+  {
+    "name": "Opposing counsel meet-and-confer request",
+    "text": "Counsel,\n\nPursuant to [Rule], please advise of your availability on [Day 1] or [Day 2] for a brief meet-and-confer regarding [Issue] in [Case Name, Case No.].\n\nBest regards,\n[Your name]",
+    "keyword": "/legmc"
+  },
+  {
+    "name": "Extension of time stipulation request",
+    "text": "Counsel,\n\nWould your client stipulate to a [14]-day extension, through [New Date], for [Party] to respond to [Pleading/Discovery]? If agreeable, I will circulate a short stipulation for signature today ({date}).",
+    "keyword": "/legext"
+  },
+  {
+    "name": "Bates production transmittal cover",
+    "text": "Counsel,\n\nEnclosed via secure link ({clipboard}) is [Party]'s [First] Supplemental Production, Bates-stamped [PREFIX000001] through [PREFIX000500], produced on {date} pursuant to the Protective Order.\n\nPassword sent separately.",
+    "keyword": "/legbates"
+  },
+  {
+    "name": "Deposition scheduling confirmation",
+    "text": "Confirming the deposition of [Witness Name] is calendared for [Date] at [Time] [Zone] via [Location / Zoom link: {clipboard}]. Court reporter and exhibit share details have been confirmed.",
+    "keyword": "/legdepo"
+  },
+  {
+    "name": "Privilege & no-attorney-client-relationship footer",
+    "text": "CONFIDENTIALITY NOTICE: This message and any attachments may contain attorney-client privileged or work-product information intended solely for the named recipient. Receipt of this message does not create an attorney-client relationship absent a signed engagement letter.",
+    "keyword": "/legpriv"
+  },
+  {
+    "name": "Closing / file archival letter",
+    "text": "Dear [Client name],\n\nWith [Matter Name] concluded as of {date}, we are closing our active file. Your final closing binder is available at {clipboard}. Per our retention policy, firm copies are archived for [7] years.\n\nThank you for trusting [Firm Name].",
+    "keyword": "/legclose"
+  },
+  {
+    "name": "Monthly matter status digest",
+    "text": "**Matter Status Update ({date})**\n- **Matter:** [Case / Deal Name]\n- **Completed this period:** {cursor}\n- **Upcoming deadlines:** [Date - Milestone]\n- **Action needed from client:** [None / Item]",
+    "keyword": "/legstat"
+  }
+]

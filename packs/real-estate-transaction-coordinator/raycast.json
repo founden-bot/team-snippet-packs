@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Escrow opening & timeline introduction",
+    "text": "Hi all,\n\nExcited to open escrow on [Property Address] ({date}). Key contract dates:\n- **Earnest money due:** [Date]\n- **Inspection contingency:** [Date]\n- **Appraisal / Loan contingency:** [Date]\n- **Target close:** [Date]\n\nExecuted contract & timeline folder: {clipboard}",
+    "keyword": "/tcopen"
+  },
+  {
+    "name": "Earnest money deposit reminder + wire warning",
+    "text": "Hi [Buyer name],\n\nReminder that your earnest money deposit ($[Amount]) is due to [Title/Escrow Co] by [Date].\n\nWIRE FRAUD WARNING: Always verify wiring instructions by calling the escrow officer directly at a known phone number before sending funds. Never trust emailed changes.",
+    "keyword": "/tcemd"
+  },
+  {
+    "name": "Home inspection scheduled confirmation",
+    "text": "Hi [Client name],\n\nYour general home inspection for [Property Address] is confirmed for [Day, Date] at [Time] with [Inspector Name]. Plan on joining for the final 30 minutes for the live walkthrough.\n\nDetails: {clipboard}",
+    "keyword": "/tcinsp"
+  },
+  {
+    "name": "Inspection repair request / credit transmittal",
+    "text": "Hi [Co-op Agent],\n\nAttached is Buyer's Request for Repairs / Seller Credit for [Property Address] along with the supporting inspection pages ({clipboard}). Please confirm receipt and advise of Seller's response by [Deadline].",
+    "keyword": "/tcrep"
+  },
+  {
+    "name": "Lender weekly file status check",
+    "text": "Hi [Loan Officer],\n\nChecking in on [Buyer]'s file for [Property Address] ({date}):\n1. Has appraisal been ordered / received?\n2. Any outstanding underwriting conditions?\n3. Are we still on track for CD issuance 3+ business days before [Close Date]?",
+    "keyword": "/tclend"
+  },
+  {
+    "name": "Appraisal received update",
+    "text": "Great news, [Client name]!\n\nThe appraisal for [Property Address] came back at value ($[Amount]) on {date}. We are moving straight into final underwriting toward Clear to Close.\n\nNext step: {cursor}",
+    "keyword": "/tcappr"
+  },
+  {
+    "name": "Seller disclosure packet delivery",
+    "text": "Hi [Buyer / Agent],\n\nSharing the complete Seller Disclosure packet and HOA documents for [Property Address]: {clipboard}\n\nPlease sign and return acknowledgement by [Date] per contract timelines.",
+    "keyword": "/tcdisc"
+  },
+  {
+    "name": "Clear to Close celebration & signing details",
+    "text": "Hi [Client name],\n\nWe are officially CLEAR TO CLOSE on [Property Address] as of {date}!\n- **Signing appointment:** [Date & Time]\n- **Location / Mobile Notary:** [Details]\n- **Bring:** Two valid government IDs\n- **Final Closing Disclosure:** {clipboard}",
+    "keyword": "/tcctc"
+  },
+  {
+    "name": "Final walkthrough & utility transfer checklist",
+    "text": "Hi [Client name],\n\nYour final walkthrough for [Property Address] is set for [Date/Time]. Please schedule electric, gas, water, and internet transfers effective [Closing Date] so there is zero interruption on move-in day.\n\nUtility contacts: {clipboard}",
+    "keyword": "/tcwalk"
+  },
+  {
+    "name": "Recorded & keys handoff email",
+    "text": "Congratulations, [Client name]!\n\nThe deed for [Property Address] officially recorded on {date} at {time}. You are officially the owner! Let us coordinate key handoff at [Time/Location].\n\n{cursor}",
+    "keyword": "/tckeys"
+  },
+  {
+    "name": "Post-closing review & referral ask",
+    "text": "Hi [Client name],\n\nHope you are settling into [Property Address]! If our team made closing smooth, a 2-sentence review here means the world to our small brokerage: {clipboard}\n\nReach out anytime you need a trusted contractor or vendor.",
+    "keyword": "/tcrev"
+  },
+  {
+    "name": "Weekly Friday transaction digest",
+    "text": "**Friday Escrow Update ({date}) - [Property Address]**\n- **Completed this week:** {cursor}\n- **Coming up next week:** [Milestone]\n- **Action items for you:** [None / Item]\n- **Closing date:** Still on track for [Date]",
+    "keyword": "/tcfri"
+  }
+]

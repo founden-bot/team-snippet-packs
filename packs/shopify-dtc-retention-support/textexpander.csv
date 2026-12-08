@@ -1,0 +1,53 @@
+abbreviation,snippet,label
+"/shpexch","Hi [first name],
+
+Happy to get the right [size/shade] out to you right away! If you prefer an instant exchange or store credit (plus a $[10] bonus credit), I can ship the replacement today ({date}): {clipboard}
+
+Otherwise I can process a standard refund right back to your original payment method.","Instant exchange vs refund retention offer"
+"/shplost","Hi [first name],
+
+Since your tracking ({clipboard}) has not scanned in over [5] business days, I have already submitted a free replacement order for you on {date}. Please confirm your shipping address is still:
+{cursor}","Lost-in-transit carrier replacement"
+"/shpdnr","Hi [first name],
+
+Carriers sometimes mark packages delivered up to 24 hours early or leave them with a neighbor/front desk. If it does not turn up by tomorrow ({date}), reply here and we will send out a replacement immediately.
+
+Tracking: {clipboard}","Delivered-not-received (porch check + claim)"
+"/shpsub","Hi [first name],
+
+Before cancelling your subscription, would you like me to skip your next shipment by 30 or 60 days, or swap to a different flavor/product instead? You can also adjust anytime in 1 click here: {clipboard}","Subscription skip / swap save (Recharge/Skio)"
+"/shppre","Hi [first name],
+
+Thanks so much for your patience! Your pre-order #[Order] is currently slated to leave our warehouse during the week of [Date]. You will get live tracking the moment the label scans.
+
+{cursor}","Pre-order shipping window update"
+"/shpaddr","Hi [first name],
+
+Caught your order before it packed! I updated the shipping address on Order #[Order] to:
+{cursor}
+
+Let me know if anything else needs tweaking.","Address change before fulfillment"
+"/shpdmg","Hi [first name],
+
+So sorry that arrived damaged! No need to ship the broken item back. Reply with one quick photo of the item and outer box so we can file with our carrier, and I will rush a replacement out today ({date}).","Damaged item express replacement"
+"/shppromo","Hi [first name],
+
+Happy to honor code [CODE] on your recent Order #[Order]! I just issued a $[Amount] partial refund back to your original card ({date}), which posts within 3 to 5 business days.","Retroactive promo / discount code courtesy"
+"/shpvip","Hi [first name],
+
+As one of our repeat customers, you deserve a flawless experience and we missed the mark here. I have upgraded your replacement to express shipping and added a $[20] store credit to your account ({date}).
+
+{cursor}","VIP repeat-buyer apology & gift credit"
+"/shpb2b","Hi [first name],
+
+Thanks for your interest in carrying [Brand]! You can review our wholesale terms and line sheet here: {clipboard}
+
+I have also looped in our wholesale lead to share opening order minimums.","Wholesale / B2B stockist inquiry routing"
+"/shpdisp","**Chargeback Evidence Summary ({date})**
+- **Order:** #[Number] | **AVS/CVV:** Matched
+- **Carrier delivery proof:** Delivered [Date] to billing address ({clipboard})
+- **Customer contact log:** {cursor}
+- **Return policy accepted at checkout:** Yes","Chargeback / dispute evidence summary"
+"/shpintl","Hi [first name],
+
+International orders shipped outside the US may be subject to local VAT or import duties collected by your country's carrier upon arrival. Full international shipping details: {clipboard}","International duties & customs explanation"

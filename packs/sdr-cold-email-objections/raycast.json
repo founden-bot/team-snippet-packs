@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Trigger-based cold opener",
+    "text": "Hi [first name],\n\nNoticed [Company] just [specific trigger: hired 3 support reps / launched X]. Teams at that stage usually hit [specific bottleneck].\n\nWorth a 10-minute look at how we cut that down without adding per-seat licenses?\n\nBest,\n[Your name]",
+    "keyword": "/sdopen"
+  },
+  {
+    "name": "3-day value bump",
+    "text": "Hi [first name],\n\nBumping this up in case it got buried. Happy to send over a 60-second walkthrough tailored to [Company] instead of booking a call if that is easier: {clipboard}\n\nBest,\n[Your name]",
+    "keyword": "/sdbump"
+  },
+  {
+    "name": "Objection: already using competitor",
+    "text": "Totally fair, [Competitor] is solid. Most teams who switched to us kept their exact workflows and just eliminated the per-seat renewal bill (moving to flat team pricing with 1-click CSV import).\n\nWhen is your current renewal up? Happy to stay in touch until 60 days before.\n\n{cursor}",
+    "keyword": "/sdcomp"
+  },
+  {
+    "name": "Objection: no budget right now",
+    "text": "Understood on budget timing. Because our team tier is flat-rate (under $250/yr for the whole team instead of per-seat), most managers put it on a departmental card to replace an existing subscription.\n\nWant me to send a 1-page cost comparison you can keep for next quarter?",
+    "keyword": "/sdbudg"
+  },
+  {
+    "name": "Objection: send me info first",
+    "text": "Gladly. Here is the 2-minute overview with transparent pricing and a live zero-login demo: {clipboard}\n\nIf [key outcome] stands out, reply with a good time next week and I will tailor a 15-minute walkthrough.",
+    "keyword": "/sdinfo"
+  },
+  {
+    "name": "Objection: not the right person",
+    "text": "Appreciate the quick reply, [first name]. Who on your side owns [workflow/budget] so I do not keep cluttering your inbox?\n\n{cursor}",
+    "keyword": "/sdref"
+  },
+  {
+    "name": "Objection: circle back next quarter",
+    "text": "Sounds good, I will pencil a quick check-in for [Month]. Between now and then, feel free to grab our free starter pack here anytime: {clipboard}\n\nHave a great rest of the quarter.",
+    "keyword": "/sdqtr"
+  },
+  {
+    "name": "Polite breakup email",
+    "text": "Hi [first name],\n\nAssuming [priority] is not on the front burner this quarter, so I will close the loop here. If per-seat tool sprawl ever comes up for review, you know where to find me.\n\nBest,\n[Your name]",
+    "keyword": "/sdbreak"
+  },
+  {
+    "name": "Multi-thread to VP / CFO",
+    "text": "Hi [Exec name],\n\nI have been chatting with [Champion] on your team about [initiative]. Sharing a 3-line ROI breakdown (projected $[amount]/yr saved across [N] seats) ahead of your review: {clipboard}\n\n{cursor}",
+    "keyword": "/sdexec"
+  },
+  {
+    "name": "Calendar booking with two concrete slots",
+    "text": "Does [Day 1] at [Time] or [Day 2] at [Time] your time work for a quick 15-minute walkthrough? You can also pick any open slot here: {clipboard}",
+    "keyword": "/sdslot"
+  },
+  {
+    "name": "Pre-call agenda confirmation",
+    "text": "Looking forward to speaking on [Day] ({date}). Planned 15-minute agenda:\n1. Current workflow and bottlenecks\n2. Live 5-minute walkthrough tailored to [Company]\n3. Pricing & rollout fit\n\nAnything specific you want to make sure we cover? {cursor}",
+    "keyword": "/sdagend"
+  },
+  {
+    "name": "Post-demo recap & mutual action plan",
+    "text": "Thanks for the time today, [first name]. Quick recap ({date}):\n- **Goal:** {cursor}\n- **Resources:** {clipboard}\n- **Next step:** [Trial / Security review / Team rollout] by [Date]\n\nLet me know if I missed anything.",
+    "keyword": "/sdrecap"
+  }
+]

@@ -1,0 +1,52 @@
+abbreviation,snippet,label
+"/legintk","Dear [Client name],
+
+Thank you for contacting [Firm Name] on {date}. Before we discuss confidential details, please reply with the full legal names of all involved parties and opposing entities so we can complete our mandatory conflict check.
+
+Intake form: {clipboard}","Prospective client intake & conflict check"
+"/legeng","Dear [Client name],
+
+Our conflict check cleared. Attached is our Engagement Agreement and retainer invoice for [Matter Name]. Please sign and return via {clipboard} so we can formally open your file and begin work.
+
+Best regards,
+[Your name]","Engagement letter & retainer transmittal"
+"/legfile","Dear [Client name],
+
+Confirming that [Document Title] was electronically filed with [Court Name] on {date} at {time} (Case No. [Number]). A file-stamped copy is saved to your client portal: {clipboard}
+
+Next calendar deadline: {cursor}","Court filing confirmation to client"
+"/legdisc","Dear [Client name],
+
+To prepare our responses due [Deadline Date], please upload the following materials to your secure folder ({clipboard}) by [Internal Due Date]:
+1. {cursor}
+2. Relevant correspondence (native email/PDF format)
+3. Executed agreements and amendments","Discovery document collection checklist"
+"/leghold","CONFIDENTIAL - ATTORNEY-CLIENT PRIVILEGED
+
+Effective {date}, please preserve all emails, Slack/Teams messages, documents, and backups related to [Matter]. Suspend automatic deletion policies for relevant custodians until written release from counsel.","Litigation hold preservation reminder"
+"/legmc","Counsel,
+
+Pursuant to [Rule], please advise of your availability on [Day 1] or [Day 2] for a brief meet-and-confer regarding [Issue] in [Case Name, Case No.].
+
+Best regards,
+[Your name]","Opposing counsel meet-and-confer request"
+"/legext","Counsel,
+
+Would your client stipulate to a [14]-day extension, through [New Date], for [Party] to respond to [Pleading/Discovery]? If agreeable, I will circulate a short stipulation for signature today ({date}).","Extension of time stipulation request"
+"/legbates","Counsel,
+
+Enclosed via secure link ({clipboard}) is [Party]'s [First] Supplemental Production, Bates-stamped [PREFIX000001] through [PREFIX000500], produced on {date} pursuant to the Protective Order.
+
+Password sent separately.","Bates production transmittal cover"
+"/legdepo","Confirming the deposition of [Witness Name] is calendared for [Date] at [Time] [Zone] via [Location / Zoom link: {clipboard}]. Court reporter and exhibit share details have been confirmed.","Deposition scheduling confirmation"
+"/legpriv","CONFIDENTIALITY NOTICE: This message and any attachments may contain attorney-client privileged or work-product information intended solely for the named recipient. Receipt of this message does not create an attorney-client relationship absent a signed engagement letter.","Privilege & no-attorney-client-relationship footer"
+"/legclose","Dear [Client name],
+
+With [Matter Name] concluded as of {date}, we are closing our active file. Your final closing binder is available at {clipboard}. Per our retention policy, firm copies are archived for [7] years.
+
+Thank you for trusting [Firm Name].","Closing / file archival letter"
+"/legstat","**Matter Status Update ({date})**
+- **Matter:** [Case / Deal Name]
+- **Completed this period:** {cursor}
+- **Upcoming deadlines:** [Date - Milestone]
+- **Action needed from client:** [None / Item]","Monthly matter status digest"

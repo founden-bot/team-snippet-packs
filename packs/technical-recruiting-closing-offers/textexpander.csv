@@ -1,0 +1,71 @@
+abbreviation,snippet,label
+"/trsrc","Hi [first name],
+
+Saw your work on [specific repo/system] at [Company]. I am partnering directly with the CTO at [Client] ([Stage], [Location/Remote]) on a [Role] opening ($[Base]k + equity).
+
+Worth a quiet 10-minute chat this week? Full role brief: {clipboard}
+
+Best,
+[Your name]","Passive senior engineer outreach"
+"/trintk","**Role Calibration Brief ({date})**
+- **Role & Level:** [Title]
+- **Must-have 3 signals:** {cursor}
+- **Target comp band:** $[Min]k to $[Max]k + equity
+- **Interview loop & SLA:** 48h feedback turnaround
+- **Target start date:** [Month]","Hiring manager intake calibration brief"
+"/trsub","Hi [Client name],
+
+Sharing [Candidate name] for [Role] (profile & resume: {clipboard}):
+- **Why they stand out:** {cursor}
+- **Comp expectation:** $[Amount]k
+- **Notice / availability:** [2 weeks / Immediate]
+- **Interview slots:** [Slot 1] or [Slot 2]
+
+Let me know if you want to book the intro call.","Candidate shortlist submittal to client"
+"/trprep","Hi [first name],
+
+Quick prep ahead of your [45-min] technical screen with [Interviewer] on [Day]:
+- **Format:** Practical debugging & architecture discussion (no trick leetcode)
+- **Focus areas:** {cursor}
+- **Meeting link:** {clipboard}
+
+Reply anytime if you want a 5-minute dry run before the call.","Technical screen prep note"
+"/trdeb","Hi [first name],
+
+How did the conversation with [Interviewer] feel on your side? Would love your candid read (1 to 10 on role scope, team, and technical bar) before I sync with the hiring manager tomorrow.
+
+{cursor}","Post-interview candidate debrief check-in"
+"/trref","Hi [Reference name],
+
+[Candidate name] is in final stages for a [Role] and shared your name as someone who worked closely with them at [Company]. Would you have 10 minutes on [Day] for a quick confidential reference call? Booking link: {clipboard}","Back-channel / formal reference request"
+"/trcomp","Hi [first name],
+
+Before we put formal numbers on paper, I want to make sure we are aligned: if the offer comes in at $[Base]k base + [Equity/Bonus] with a [Start Date] start, are you ready to sign?
+
+{cursor}","Comp alignment pre-offer check"
+"/troff","Hi [first name],
+
+Thrilled to share your formal offer for [Role] at [Company] ({date}):
+- **Base:** $[Base]k
+- **Equity:** [Shares / %] (4-yr vest, 1-yr cliff)
+- **Start date:** [Date]
+- **Offer packet:** {clipboard}
+
+Let us hop on for 10 minutes today to walk through every detail.","Written offer summary & close"
+"/trcnt","Hi [first name],
+
+Totally normal for your current company to counter once you resign. Before deciding, revisit the two reasons you started looking ([Reason 1] and [Reason 2]) and ask whether a pay bump actually changes those day-to-day. Happy to talk it through tonight with zero pressure.","Counter-offer guidance note"
+"/trpass","Hi [first name],
+
+Thank you for investing time with the [Company] team. After debriefing, they decided to move forward with another candidate whose background aligned more closely on [specific skill]. Happy to share concrete feedback on a quick call and keep you top of mind for [next role].","Respectful post-interview pass"
+"/trnudge","Hi [Client name],
+
+Quick nudge on [Candidate name] from [Day]'s interview. They are active in two other loops and could move quickly, so sharing a go/no-go today ({date}) keeps us in the driver's seat.
+
+Scorecard link: {clipboard}","Client feedback nudge (48h SLA)"
+"/trday1","Hi [first name],
+
+Congrats on Day 1 at [Company]! Hope laptop setup and onboarding are smooth. Let me know how week one goes and shout anytime if anything needs smoothing out.
+
+Best,
+[Your name]","Day-1 placement check-in"

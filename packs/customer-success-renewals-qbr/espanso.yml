@@ -1,0 +1,98 @@
+matches:
+  - trigger: /csren90
+    replace: |-
+      Hi [first name],
+
+      With [Company]'s renewal coming up on [Renewal Date] (90 days out), I pulled a quick usage & ROI snapshot ({clipboard}). Could we grab 20 minutes next week to review goals for next year and confirm seat/tier needs?
+
+      {cursor}
+    label: 90-day proactive renewal kickoff
+  - trigger: /csqbr
+    replace: |-
+      Hi [first name],
+
+      Looking forward to our QBR on [Date]. Pre-read deck is here ({clipboard}):
+      1. Adoption & value delivered this quarter
+      2. Workflow gaps & roadmap preview
+      3. Next-quarter success metrics
+
+      Anyone else from leadership you want to invite?
+    label: Executive QBR agenda & pre-read
+  - trigger: /cschamp
+    replace: |-
+      Hi [New Contact],
+
+      Saw you stepped in to lead [Team] at [Company] after [Former Champion]'s move. I am your dedicated CSM and put together a 3-minute briefing on how your team currently uses us: {clipboard}
+
+      Open to a quick 15-minute intro next week?
+    label: Champion departure warm re-engagement
+  - trigger: /csdrop
+    replace: |-
+      Hi [first name],
+
+      Noticed weekly active usage on [Company]'s workspace dipped over the last 3 weeks. Often that means a workflow changed or new teammates need a 15-minute refresher. Want me to run a quick live training session for the team?
+
+      {cursor}
+    label: Usage drop / red-health check-in
+  - trigger: /cssave
+    replace: |-
+      Hi [first name],
+
+      Thanks for being candid about evaluating your renewal. Before we process cancellation, would a 10-minute call make sense to see if right-sizing your plan or fixing [top friction point] gets you the ROI you need?
+
+      Booking link: {clipboard}
+    label: Churn-save discovery & pause/right-size option
+  - trigger: /csexp
+    replace: |-
+      Hi [first name],
+
+      Awesome seeing [Company] hit [90%+ seat utilization / new team adoption] as of {date}. If [Adjacent Team] is onboarding next month, we can co-term their seats cleanly at your current rate.
+
+      Quick quote: {clipboard}
+    label: Seat expansion / upsell trigger note
+  - trigger: /cs2yr
+    replace: |-
+      Hi [first name],
+
+      Since your team has standardized on us, we can lock in your current rate with a [10-15]% multi-year discount if you renew on a 2-year term by [Date]. Updated order form: {clipboard}
+    label: Multi-year renewal incentive
+  - trigger: /csesum
+    replace: |-
+      Hi [Exec name],
+
+      Quick 3-bullet quarterly summary for [Company] ({date}):
+      - **Adoption:** [X]% active weekly users
+      - **Measured impact:** {cursor}
+      - **Next quarter focus:** [Goal]
+
+      Full dashboard: {clipboard}
+    label: Executive sponsor quarterly value email
+  - trigger: /csfeat
+    replace: |-
+      Hi [first name],
+
+      Remember when you asked for [Feature] back in [Month]? It just shipped live today ({date})! Walkthrough here: {clipboard}
+
+      Let me know what you think once you try it.
+    label: Feature request shipped loop-close
+  - trigger: /csren30
+    replace: |-
+      Hi [first name],
+
+      Quick check-in 30 days ahead of [Renewal Date]: does your finance team need a PO number, W-9, or updated billing contact on the renewal invoice? Order form link: {clipboard}
+    label: 30-day renewal paperwork reminder
+  - trigger: /csadv
+    replace: |-
+      Hi [first name],
+
+      Really appreciate the 10/10 feedback this week! Would you be open to a 10-minute quote or short review sharing how [Company] uses us? Direct link: {clipboard}
+    label: Case study / G2 review invite for promoter
+  - trigger: /csrecap
+    replace: |-
+      Thanks for a great QBR today ({date})! Agreed action items:
+      - **[Our team]:** {cursor}
+      - **[Company]:** [Owner & Date]
+      - **Recording & deck:** {clipboard}
+
+      Next check-in: [Date].
+    label: Post-QBR action items recap

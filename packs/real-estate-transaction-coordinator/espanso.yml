@@ -1,0 +1,102 @@
+matches:
+  - trigger: /tcopen
+    replace: |-
+      Hi all,
+
+      Excited to open escrow on [Property Address] ({date}). Key contract dates:
+      - **Earnest money due:** [Date]
+      - **Inspection contingency:** [Date]
+      - **Appraisal / Loan contingency:** [Date]
+      - **Target close:** [Date]
+
+      Executed contract & timeline folder: {clipboard}
+    label: Escrow opening & timeline introduction
+  - trigger: /tcemd
+    replace: |-
+      Hi [Buyer name],
+
+      Reminder that your earnest money deposit ($[Amount]) is due to [Title/Escrow Co] by [Date].
+
+      WIRE FRAUD WARNING: Always verify wiring instructions by calling the escrow officer directly at a known phone number before sending funds. Never trust emailed changes.
+    label: Earnest money deposit reminder + wire warning
+  - trigger: /tcinsp
+    replace: |-
+      Hi [Client name],
+
+      Your general home inspection for [Property Address] is confirmed for [Day, Date] at [Time] with [Inspector Name]. Plan on joining for the final 30 minutes for the live walkthrough.
+
+      Details: {clipboard}
+    label: Home inspection scheduled confirmation
+  - trigger: /tcrep
+    replace: |-
+      Hi [Co-op Agent],
+
+      Attached is Buyer's Request for Repairs / Seller Credit for [Property Address] along with the supporting inspection pages ({clipboard}). Please confirm receipt and advise of Seller's response by [Deadline].
+    label: Inspection repair request / credit transmittal
+  - trigger: /tclend
+    replace: |-
+      Hi [Loan Officer],
+
+      Checking in on [Buyer]'s file for [Property Address] ({date}):
+      1. Has appraisal been ordered / received?
+      2. Any outstanding underwriting conditions?
+      3. Are we still on track for CD issuance 3+ business days before [Close Date]?
+    label: Lender weekly file status check
+  - trigger: /tcappr
+    replace: |-
+      Great news, [Client name]!
+
+      The appraisal for [Property Address] came back at value ($[Amount]) on {date}. We are moving straight into final underwriting toward Clear to Close.
+
+      Next step: {cursor}
+    label: Appraisal received update
+  - trigger: /tcdisc
+    replace: |-
+      Hi [Buyer / Agent],
+
+      Sharing the complete Seller Disclosure packet and HOA documents for [Property Address]: {clipboard}
+
+      Please sign and return acknowledgement by [Date] per contract timelines.
+    label: Seller disclosure packet delivery
+  - trigger: /tcctc
+    replace: |-
+      Hi [Client name],
+
+      We are officially CLEAR TO CLOSE on [Property Address] as of {date}!
+      - **Signing appointment:** [Date & Time]
+      - **Location / Mobile Notary:** [Details]
+      - **Bring:** Two valid government IDs
+      - **Final Closing Disclosure:** {clipboard}
+    label: Clear to Close celebration & signing details
+  - trigger: /tcwalk
+    replace: |-
+      Hi [Client name],
+
+      Your final walkthrough for [Property Address] is set for [Date/Time]. Please schedule electric, gas, water, and internet transfers effective [Closing Date] so there is zero interruption on move-in day.
+
+      Utility contacts: {clipboard}
+    label: Final walkthrough & utility transfer checklist
+  - trigger: /tckeys
+    replace: |-
+      Congratulations, [Client name]!
+
+      The deed for [Property Address] officially recorded on {date} at {time}. You are officially the owner! Let us coordinate key handoff at [Time/Location].
+
+      {cursor}
+    label: Recorded & keys handoff email
+  - trigger: /tcrev
+    replace: |-
+      Hi [Client name],
+
+      Hope you are settling into [Property Address]! If our team made closing smooth, a 2-sentence review here means the world to our small brokerage: {clipboard}
+
+      Reach out anytime you need a trusted contractor or vendor.
+    label: Post-closing review & referral ask
+  - trigger: /tcfri
+    replace: |-
+      **Friday Escrow Update ({date}) - [Property Address]**
+      - **Completed this week:** {cursor}
+      - **Coming up next week:** [Milestone]
+      - **Action items for you:** [None / Item]
+      - **Closing date:** Still on track for [Date]
+    label: Weekly Friday transaction digest

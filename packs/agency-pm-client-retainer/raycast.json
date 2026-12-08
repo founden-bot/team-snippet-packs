@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Friday client sprint status update",
+    "text": "**Weekly Status Update ({date}) - [Project]**\n- **Shipped this week:** {cursor}\n- **Planned next week:** [Deliverables]\n- **Needs your sign-off by [Day]:** [Link: {clipboard}]\n- **Budget / Hours:** On track ([X]/[Y] hrs used)",
+    "keyword": "/agfri"
+  },
+  {
+    "name": "Polite scope-creep & change order response",
+    "text": "Hi [Client name],\n\nLove this addition! Because [requested item] sits outside our current SOW, we can handle it cleanly in one of two ways:\n1. Add it as a $[Amount] change order (+[N] business days)\n2. Swap it in place of [lower-priority item] to keep timeline and budget unchanged\n\nWhich do you prefer?",
+    "keyword": "/agscope"
+  },
+  {
+    "name": "Design / deliverable feedback consolidation request",
+    "text": "Hi [Client name],\n\n[Deliverable] is ready for review here: {clipboard}\n\nTo keep us on schedule for [Launch Date], please leave consolidated team comments directly in the link by [Day] at [Time] (this covers Round [1/2] of revisions).",
+    "keyword": "/agfb"
+  },
+  {
+    "name": "Blocked-on-client timeline shift notice",
+    "text": "Hi [Client name],\n\nFlagging that we are currently waiting on [assets / copy / staging access] to start [Milestone]. Every day past [Date] shifts our target launch date day-for-day. Let me know how we can help unblock this today ({date}).",
+    "keyword": "/agblock"
+  },
+  {
+    "name": "Project kickoff agenda & onboarding pack",
+    "text": "Excited to kick off [Project] on [Date]! Here is your shared workspace ({clipboard}):\n1. Goals, KPIs & launch deadline\n2. Communication rhythm (Slack + Friday status digests)\n3. Access checklist (Figma, GitHub/CMS, analytics)\n\n{cursor}",
+    "keyword": "/agkick"
+  },
+  {
+    "name": "Pre-launch QA & UAT sign-off request",
+    "text": "Hi [Client name],\n\nStaging is live for final UAT review: {clipboard}\n\nPlease test key flows and reply 'Approved for launch' by [Date/Time] so we can push to production cleanly during our [Day] window.",
+    "keyword": "/aguat"
+  },
+  {
+    "name": "Launch complete & hypercare summary",
+    "text": "[Project] is officially LIVE as of {date} ({time}): {clipboard}\n\nWe verified SSL, forms, analytics tracking, and mobile layouts post-deploy. We are in active monitoring through [Date] for any rapid tweaks.",
+    "keyword": "/aglive"
+  },
+  {
+    "name": "Monthly retainer hours utilization alert (80%)",
+    "text": "Hi [Client name],\n\nQuick heads-up as of {date}: we have used [80]% of this month's retainer allocation ([X]/[Y] hours). Remaining hours will cover [Priority 1 & 2]. Let me know if you want to approve an overage block or hold new tasks until the 1st.",
+    "keyword": "/aghrs"
+  },
+  {
+    "name": "Retainer renewal & next-quarter roadmap",
+    "text": "Hi [Client name],\n\nWith our current retainer wrapping on [Date], I put together a proposed roadmap for next quarter focusing on {cursor} ({clipboard}). Want to review on our call this [Day] so we lock in team capacity?",
+    "keyword": "/agren"
+  },
+  {
+    "name": "Milestone invoice & payment link",
+    "text": "Hi [Client name],\n\nWith [Milestone] approved on {date}, sharing Invoice #[Number] ($[Amount], Net [15]): {clipboard}\n\nThank you as always for the great partnership!",
+    "keyword": "/aginv"
+  },
+  {
+    "name": "Meeting notes & decisions recap",
+    "text": "**Call Recap ({date})**\n- **Decisions:** {cursor}\n- **Our action items:** [Item - Owner - Date]\n- **Client action items:** [Item - Owner - Date]\n- **Recording:** {clipboard}",
+    "keyword": "/agnotes"
+  },
+  {
+    "name": "Project wrap-up & testimonial request",
+    "text": "Hi [Client name],\n\nIt was a blast shipping [Project] with your team! All final source files, credentials, and Loom walkthroughs are archived here: {clipboard}\n\nIf you have 2 minutes to share a quick quote for our portfolio, we would be grateful.",
+    "keyword": "/agwrap"
+  }
+]

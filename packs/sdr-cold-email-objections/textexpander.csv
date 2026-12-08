@@ -1,0 +1,56 @@
+abbreviation,snippet,label
+"/sdopen","Hi [first name],
+
+Noticed [Company] just [specific trigger: hired 3 support reps / launched X]. Teams at that stage usually hit [specific bottleneck].
+
+Worth a 10-minute look at how we cut that down without adding per-seat licenses?
+
+Best,
+[Your name]","Trigger-based cold opener"
+"/sdbump","Hi [first name],
+
+Bumping this up in case it got buried. Happy to send over a 60-second walkthrough tailored to [Company] instead of booking a call if that is easier: {clipboard}
+
+Best,
+[Your name]","3-day value bump"
+"/sdcomp","Totally fair, [Competitor] is solid. Most teams who switched to us kept their exact workflows and just eliminated the per-seat renewal bill (moving to flat team pricing with 1-click CSV import).
+
+When is your current renewal up? Happy to stay in touch until 60 days before.
+
+{cursor}","Objection: already using competitor"
+"/sdbudg","Understood on budget timing. Because our team tier is flat-rate (under $250/yr for the whole team instead of per-seat), most managers put it on a departmental card to replace an existing subscription.
+
+Want me to send a 1-page cost comparison you can keep for next quarter?","Objection: no budget right now"
+"/sdinfo","Gladly. Here is the 2-minute overview with transparent pricing and a live zero-login demo: {clipboard}
+
+If [key outcome] stands out, reply with a good time next week and I will tailor a 15-minute walkthrough.","Objection: send me info first"
+"/sdref","Appreciate the quick reply, [first name]. Who on your side owns [workflow/budget] so I do not keep cluttering your inbox?
+
+{cursor}","Objection: not the right person"
+"/sdqtr","Sounds good, I will pencil a quick check-in for [Month]. Between now and then, feel free to grab our free starter pack here anytime: {clipboard}
+
+Have a great rest of the quarter.","Objection: circle back next quarter"
+"/sdbreak","Hi [first name],
+
+Assuming [priority] is not on the front burner this quarter, so I will close the loop here. If per-seat tool sprawl ever comes up for review, you know where to find me.
+
+Best,
+[Your name]","Polite breakup email"
+"/sdexec","Hi [Exec name],
+
+I have been chatting with [Champion] on your team about [initiative]. Sharing a 3-line ROI breakdown (projected $[amount]/yr saved across [N] seats) ahead of your review: {clipboard}
+
+{cursor}","Multi-thread to VP / CFO"
+"/sdslot","Does [Day 1] at [Time] or [Day 2] at [Time] your time work for a quick 15-minute walkthrough? You can also pick any open slot here: {clipboard}","Calendar booking with two concrete slots"
+"/sdagend","Looking forward to speaking on [Day] ({date}). Planned 15-minute agenda:
+1. Current workflow and bottlenecks
+2. Live 5-minute walkthrough tailored to [Company]
+3. Pricing & rollout fit
+
+Anything specific you want to make sure we cover? {cursor}","Pre-call agenda confirmation"
+"/sdrecap","Thanks for the time today, [first name]. Quick recap ({date}):
+- **Goal:** {cursor}
+- **Resources:** {clipboard}
+- **Next step:** [Trial / Security review / Team rollout] by [Date]
+
+Let me know if I missed anything.","Post-demo recap & mutual action plan"

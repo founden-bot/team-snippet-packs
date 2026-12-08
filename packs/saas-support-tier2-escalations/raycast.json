@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Tier-2 engineering escalation handoff",
+    "text": "Escalating to Engineering ({date}):\n- **Customer / Plan:** [Account] ([Tier])\n- **Impact:** [Blocker / Degraded / Workaround available]\n- **Ticket:** {clipboard}\n- **Repro steps:**\n  1. {cursor}\n- **Logs / HAR attached:** Yes",
+    "keyword": "/t2esc"
+  },
+  {
+    "name": "Request browser HAR & console logs",
+    "text": "Hi [first name],\n\nTo pinpoint what happened in your browser, could you capture a quick HAR file?\n1. Open DevTools (Cmd+Option+I) and click the Network tab.\n2. Check Preserve log, then reproduce the issue.\n3. Right-click any request -> Save all as HAR with content and reply with the file.\n\nReference: {clipboard}",
+    "keyword": "/t2har"
+  },
+  {
+    "name": "API rate limit 429 explanation",
+    "text": "Hi [first name],\n\nYour integration hit our API rate limit (HTTP 429) around {time} on {date}. Add exponential backoff honoring the `Retry-After` header, or reply with your target req/sec so we can review a workspace limit bump.\n\nDocs: {clipboard}",
+    "keyword": "/t2429"
+  },
+  {
+    "name": "SAML SSO & SCIM onboarding checklist",
+    "text": "Hi [first name],\n\nTo enable SAML 2.0 SSO (Okta, Entra ID, or Google Workspace), reply with:\n1. Your IdP Metadata XML URL\n2. Verified email domain(s)\n3. One test admin email for live verification\n\nSetup guide: {clipboard}\n\n{cursor}",
+    "keyword": "/t2sso"
+  },
+  {
+    "name": "Webhook delivery failure debug",
+    "text": "Hi [first name],\n\nWe checked our webhook delivery logs for your endpoint on {date}. Requests are timing out after 5 seconds or returning non-2xx status codes. Please return HTTP 200 immediately and process payloads asynchronously.\n\nRecent trace: {clipboard}",
+    "keyword": "/t2hook"
+  },
+  {
+    "name": "Confirmed bug linked to Linear/Jira",
+    "text": "Hi [first name],\n\nI reproduced this on our side and linked your ticket to engineering issue [ENG-###]. I will follow up directly as soon as the fix ships to production.\n\nWorkaround in the meantime: {cursor}",
+    "keyword": "/t2bug"
+  },
+  {
+    "name": "Fix deployed verification ping",
+    "text": "Hi [first name],\n\nThe fix for [issue summary] is live in production as of {date} ({time}). Could you do a quick hard refresh (Cmd+Shift+R) and confirm everything looks clean on your end?\n\n{cursor}",
+    "keyword": "/t2fix"
+  },
+  {
+    "name": "Security packet & SOC 2 request",
+    "text": "Hi [first name],\n\nHere is our security overview, DPA, and subprocessor list for your procurement review: {clipboard}\n\nLet me know if your InfoSec team needs our latest penetration test summary or completed SIG Lite.",
+    "keyword": "/t2soc2"
+  },
+  {
+    "name": "Temporary impersonation / support access consent",
+    "text": "Hi [first name],\n\nTo inspect your workspace configuration directly, please reply 'Approved' to grant read-only support access for the next 24 hours (logged and automatically revoked after {date}).\n\n{cursor}",
+    "keyword": "/t2access"
+  },
+  {
+    "name": "Data export / GDPR deletion acknowledgement",
+    "text": "Hi [first name],\n\nWe received your data request on {date}. Once our workspace owner check completes, we will process the export/erasure within 5 business days and send written confirmation.\n\nTracking ID: {clipboard}",
+    "keyword": "/t2gdpr"
+  },
+  {
+    "name": "Screen-share troubleshooting invite",
+    "text": "Hi [first name],\n\nThis will be fastest to resolve live over a 15-minute screen share. Grab any slot that works for you here: {clipboard}\n\nBefore we hop on, please keep your browser DevTools ready.",
+    "keyword": "/t2call"
+  },
+  {
+    "name": "Root-cause summary for enterprise account",
+    "text": "**Incident Summary ({date})**\n- **Duration:** [Start] to [End] UTC\n- **Root cause:** {cursor}\n- **Resolution:** Deployed and verified across all clusters\n- **Preventive action:** Added automated regression test + alert threshold",
+    "keyword": "/t2rca"
+  }
+]

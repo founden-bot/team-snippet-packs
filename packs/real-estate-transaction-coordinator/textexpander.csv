@@ -1,0 +1,66 @@
+abbreviation,snippet,label
+"/tcopen","Hi all,
+
+Excited to open escrow on [Property Address] ({date}). Key contract dates:
+- **Earnest money due:** [Date]
+- **Inspection contingency:** [Date]
+- **Appraisal / Loan contingency:** [Date]
+- **Target close:** [Date]
+
+Executed contract & timeline folder: {clipboard}","Escrow opening & timeline introduction"
+"/tcemd","Hi [Buyer name],
+
+Reminder that your earnest money deposit ($[Amount]) is due to [Title/Escrow Co] by [Date].
+
+WIRE FRAUD WARNING: Always verify wiring instructions by calling the escrow officer directly at a known phone number before sending funds. Never trust emailed changes.","Earnest money deposit reminder + wire warning"
+"/tcinsp","Hi [Client name],
+
+Your general home inspection for [Property Address] is confirmed for [Day, Date] at [Time] with [Inspector Name]. Plan on joining for the final 30 minutes for the live walkthrough.
+
+Details: {clipboard}","Home inspection scheduled confirmation"
+"/tcrep","Hi [Co-op Agent],
+
+Attached is Buyer's Request for Repairs / Seller Credit for [Property Address] along with the supporting inspection pages ({clipboard}). Please confirm receipt and advise of Seller's response by [Deadline].","Inspection repair request / credit transmittal"
+"/tclend","Hi [Loan Officer],
+
+Checking in on [Buyer]'s file for [Property Address] ({date}):
+1. Has appraisal been ordered / received?
+2. Any outstanding underwriting conditions?
+3. Are we still on track for CD issuance 3+ business days before [Close Date]?","Lender weekly file status check"
+"/tcappr","Great news, [Client name]!
+
+The appraisal for [Property Address] came back at value ($[Amount]) on {date}. We are moving straight into final underwriting toward Clear to Close.
+
+Next step: {cursor}","Appraisal received update"
+"/tcdisc","Hi [Buyer / Agent],
+
+Sharing the complete Seller Disclosure packet and HOA documents for [Property Address]: {clipboard}
+
+Please sign and return acknowledgement by [Date] per contract timelines.","Seller disclosure packet delivery"
+"/tcctc","Hi [Client name],
+
+We are officially CLEAR TO CLOSE on [Property Address] as of {date}!
+- **Signing appointment:** [Date & Time]
+- **Location / Mobile Notary:** [Details]
+- **Bring:** Two valid government IDs
+- **Final Closing Disclosure:** {clipboard}","Clear to Close celebration & signing details"
+"/tcwalk","Hi [Client name],
+
+Your final walkthrough for [Property Address] is set for [Date/Time]. Please schedule electric, gas, water, and internet transfers effective [Closing Date] so there is zero interruption on move-in day.
+
+Utility contacts: {clipboard}","Final walkthrough & utility transfer checklist"
+"/tckeys","Congratulations, [Client name]!
+
+The deed for [Property Address] officially recorded on {date} at {time}. You are officially the owner! Let us coordinate key handoff at [Time/Location].
+
+{cursor}","Recorded & keys handoff email"
+"/tcrev","Hi [Client name],
+
+Hope you are settling into [Property Address]! If our team made closing smooth, a 2-sentence review here means the world to our small brokerage: {clipboard}
+
+Reach out anytime you need a trusted contractor or vendor.","Post-closing review & referral ask"
+"/tcfri","**Friday Escrow Update ({date}) - [Property Address]**
+- **Completed this week:** {cursor}
+- **Coming up next week:** [Milestone]
+- **Action items for you:** [None / Item]
+- **Closing date:** Still on track for [Date]","Weekly Friday transaction digest"

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "CBT progress note structure",
+    "text": "**CBT Session Note ({date})**\n- **Modality / Length:** Individual psychotherapy, 53 min (90837)\n- **Presenting focus:** {cursor}\n- **Cognitive / behavioral interventions:** Identified automatic thoughts, examined evidence, practiced reframing.\n- **Client response:** Engaged, demonstrated insight.\n- **Homework / Plan:** Continue thought log; return in 1 week.",
+    "keyword": "/thcbt"
+  },
+  {
+    "name": "DBT skills session note",
+    "text": "**DBT Session Note ({date})**\n- **Diary card review:** {cursor}\n- **Skill module practiced:** [Mindfulness / Distress Tolerance / Emotion Regulation / Interpersonal Effectiveness]\n- **Behavioral chain analysis:** Completed for target behavior.\n- **Plan:** Practice assigned skill daily; review diary card next session.",
+    "keyword": "/thdbt"
+  },
+  {
+    "name": "Telehealth verification & consent block",
+    "text": "**Telehealth Verification ({date}, {time}):** Session conducted via HIPAA-compliant synchronous video. Client identity and physical location verified at start of session; emergency contact on file confirmed. Client verbally consented to telehealth format and confirmed private setting.",
+    "keyword": "/thtele"
+  },
+  {
+    "name": "Suicide & safety risk assessment (negative)",
+    "text": "**Risk Assessment ({date}):** Client denies suicidal ideation, plan, or intent; denies homicidal ideation; denies self-harm urges. Protective factors reviewed ({cursor}). Crisis resources (988) confirmed; overall acute risk assessed as low.",
+    "keyword": "/thrisk"
+  },
+  {
+    "name": "Mental status exam (within normal limits)",
+    "text": "**MSE:** Oriented x4; neat appearance; cooperative behavior; normal speech rate/tone; euthymic/appropriate affect; linear, goal-directed thought process; denies AVH/delusions; intact memory and attention; fair-to-good insight and judgment. Notes: {cursor}",
+    "keyword": "/thmse"
+  },
+  {
+    "name": "EMDR reprocessing session template",
+    "text": "**EMDR Session ({date})**\n- **Phase:** [3-7 Reprocessing / 8 Re-evaluation]\n- **Target memory / NC / PC:** {cursor}\n- **SUDs:** Start [ ] -> End [ ] | **VoC:** Start [ ] -> End [ ]\n- **Closure:** Container / safe-calm place exercise completed; client grounded prior to ending.",
+    "keyword": "/themdr"
+  },
+  {
+    "name": "Biopsychosocial intake header",
+    "text": "**Diagnostic Intake ({date}, CPT 90791)**\n- **Chief complaint:** {cursor}\n- **History of present illness:** \n- **Prior treatment / meds:** \n- **Medical & substance history:** \n- **Strengths & supports:** \n- **Clinical formulation & treatment goals:** ",
+    "keyword": "/thintk"
+  },
+  {
+    "name": "Treatment plan 90-day review",
+    "text": "**Treatment Plan Review ({date})**\n- **Primary goal:** {cursor}\n- **Measurable objective:** \n- **Progress rating:** [Steady progress / Partial / Modified]\n- **Medical necessity:** Continued weekly psychotherapy warranted to sustain symptom reduction and functional gains.",
+    "keyword": "/thtx"
+  },
+  {
+    "name": "Couples / family therapy note (90847)",
+    "text": "**Conjoint Session Note ({date}, 90847)**\n- **Participants present:** [Client + Partner/Family]\n- **Relational focus:** {cursor}\n- **Interventions:** Facilitated structured communication, de-escalation, and reflective listening.\n- **Plan:** Practice daily 10-minute check-in; next session [Date].",
+    "keyword": "/thcoup"
+  },
+  {
+    "name": "No-show / late cancellation documentation",
+    "text": "**Missed Appointment Note ({date}, {time}):** Client did not attend scheduled session (waited 15 minutes; outreach attempted via secure portal/phone). Late cancellation/no-show policy applied per signed intake agreement. Next appointment: {cursor}",
+    "keyword": "/thns"
+  },
+  {
+    "name": "Care coordination / ROI contact log",
+    "text": "**Care Coordination ({date}):** Valid signed Release of Information on file. Communicated with [PCP / Psychiatrist / School] regarding treatment progress and coordination of care. Summary: {cursor}",
+    "keyword": "/throi"
+  },
+  {
+    "name": "Discharge & termination summary",
+    "text": "**Discharge Summary ({date})**\n- **Reason for discharge:** [Goals met / Mutual termination / Referral]\n- **Summary of progress:** {cursor}\n- **Relapse prevention & aftercare plan:** Reviewed warning signs, coping tools, and crisis numbers.\n- **Status:** Closed in good standing; welcome to return as needed.",
+    "keyword": "/thdc"
+  }
+]

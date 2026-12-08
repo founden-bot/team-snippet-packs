@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Passive senior engineer outreach",
+    "text": "Hi [first name],\n\nSaw your work on [specific repo/system] at [Company]. I am partnering directly with the CTO at [Client] ([Stage], [Location/Remote]) on a [Role] opening ($[Base]k + equity).\n\nWorth a quiet 10-minute chat this week? Full role brief: {clipboard}\n\nBest,\n[Your name]",
+    "keyword": "/trsrc"
+  },
+  {
+    "name": "Hiring manager intake calibration brief",
+    "text": "**Role Calibration Brief ({date})**\n- **Role & Level:** [Title]\n- **Must-have 3 signals:** {cursor}\n- **Target comp band:** $[Min]k to $[Max]k + equity\n- **Interview loop & SLA:** 48h feedback turnaround\n- **Target start date:** [Month]",
+    "keyword": "/trintk"
+  },
+  {
+    "name": "Candidate shortlist submittal to client",
+    "text": "Hi [Client name],\n\nSharing [Candidate name] for [Role] (profile & resume: {clipboard}):\n- **Why they stand out:** {cursor}\n- **Comp expectation:** $[Amount]k\n- **Notice / availability:** [2 weeks / Immediate]\n- **Interview slots:** [Slot 1] or [Slot 2]\n\nLet me know if you want to book the intro call.",
+    "keyword": "/trsub"
+  },
+  {
+    "name": "Technical screen prep note",
+    "text": "Hi [first name],\n\nQuick prep ahead of your [45-min] technical screen with [Interviewer] on [Day]:\n- **Format:** Practical debugging & architecture discussion (no trick leetcode)\n- **Focus areas:** {cursor}\n- **Meeting link:** {clipboard}\n\nReply anytime if you want a 5-minute dry run before the call.",
+    "keyword": "/trprep"
+  },
+  {
+    "name": "Post-interview candidate debrief check-in",
+    "text": "Hi [first name],\n\nHow did the conversation with [Interviewer] feel on your side? Would love your candid read (1 to 10 on role scope, team, and technical bar) before I sync with the hiring manager tomorrow.\n\n{cursor}",
+    "keyword": "/trdeb"
+  },
+  {
+    "name": "Back-channel / formal reference request",
+    "text": "Hi [Reference name],\n\n[Candidate name] is in final stages for a [Role] and shared your name as someone who worked closely with them at [Company]. Would you have 10 minutes on [Day] for a quick confidential reference call? Booking link: {clipboard}",
+    "keyword": "/trref"
+  },
+  {
+    "name": "Comp alignment pre-offer check",
+    "text": "Hi [first name],\n\nBefore we put formal numbers on paper, I want to make sure we are aligned: if the offer comes in at $[Base]k base + [Equity/Bonus] with a [Start Date] start, are you ready to sign?\n\n{cursor}",
+    "keyword": "/trcomp"
+  },
+  {
+    "name": "Written offer summary & close",
+    "text": "Hi [first name],\n\nThrilled to share your formal offer for [Role] at [Company] ({date}):\n- **Base:** $[Base]k\n- **Equity:** [Shares / %] (4-yr vest, 1-yr cliff)\n- **Start date:** [Date]\n- **Offer packet:** {clipboard}\n\nLet us hop on for 10 minutes today to walk through every detail.",
+    "keyword": "/troff"
+  },
+  {
+    "name": "Counter-offer guidance note",
+    "text": "Hi [first name],\n\nTotally normal for your current company to counter once you resign. Before deciding, revisit the two reasons you started looking ([Reason 1] and [Reason 2]) and ask whether a pay bump actually changes those day-to-day. Happy to talk it through tonight with zero pressure.",
+    "keyword": "/trcnt"
+  },
+  {
+    "name": "Respectful post-interview pass",
+    "text": "Hi [first name],\n\nThank you for investing time with the [Company] team. After debriefing, they decided to move forward with another candidate whose background aligned more closely on [specific skill]. Happy to share concrete feedback on a quick call and keep you top of mind for [next role].",
+    "keyword": "/trpass"
+  },
+  {
+    "name": "Client feedback nudge (48h SLA)",
+    "text": "Hi [Client name],\n\nQuick nudge on [Candidate name] from [Day]'s interview. They are active in two other loops and could move quickly, so sharing a go/no-go today ({date}) keeps us in the driver's seat.\n\nScorecard link: {clipboard}",
+    "keyword": "/trnudge"
+  },
+  {
+    "name": "Day-1 placement check-in",
+    "text": "Hi [first name],\n\nCongrats on Day 1 at [Company]! Hope laptop setup and onboarding are smooth. Let me know how week one goes and shout anytime if anything needs smoothing out.\n\nBest,\n[Your name]",
+    "keyword": "/trday1"
+  }
+]

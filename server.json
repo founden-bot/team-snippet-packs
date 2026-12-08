@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.slashtype/slashtype",
   "title": "Slashtype Mac & Team Snippet Packs",
-  "description": "25 Mac & team snippet packs (316 shortcuts), format converter, and Mac text-expander comparisons.",
+  "description": "35 Mac & team snippet packs (436 shortcuts), CSV importer, and text-expander comparisons.",
   "websiteUrl": "https://slashtype.co",
   "repository": {
     "url": "https://github.com/founden-bot/team-snippet-packs",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",

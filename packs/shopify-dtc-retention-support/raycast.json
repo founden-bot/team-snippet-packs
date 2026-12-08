@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Instant exchange vs refund retention offer",
+    "text": "Hi [first name],\n\nHappy to get the right [size/shade] out to you right away! If you prefer an instant exchange or store credit (plus a $[10] bonus credit), I can ship the replacement today ({date}): {clipboard}\n\nOtherwise I can process a standard refund right back to your original payment method.",
+    "keyword": "/shpexch"
+  },
+  {
+    "name": "Lost-in-transit carrier replacement",
+    "text": "Hi [first name],\n\nSince your tracking ({clipboard}) has not scanned in over [5] business days, I have already submitted a free replacement order for you on {date}. Please confirm your shipping address is still:\n{cursor}",
+    "keyword": "/shplost"
+  },
+  {
+    "name": "Delivered-not-received (porch check + claim)",
+    "text": "Hi [first name],\n\nCarriers sometimes mark packages delivered up to 24 hours early or leave them with a neighbor/front desk. If it does not turn up by tomorrow ({date}), reply here and we will send out a replacement immediately.\n\nTracking: {clipboard}",
+    "keyword": "/shpdnr"
+  },
+  {
+    "name": "Subscription skip / swap save (Recharge/Skio)",
+    "text": "Hi [first name],\n\nBefore cancelling your subscription, would you like me to skip your next shipment by 30 or 60 days, or swap to a different flavor/product instead? You can also adjust anytime in 1 click here: {clipboard}",
+    "keyword": "/shpsub"
+  },
+  {
+    "name": "Pre-order shipping window update",
+    "text": "Hi [first name],\n\nThanks so much for your patience! Your pre-order #[Order] is currently slated to leave our warehouse during the week of [Date]. You will get live tracking the moment the label scans.\n\n{cursor}",
+    "keyword": "/shppre"
+  },
+  {
+    "name": "Address change before fulfillment",
+    "text": "Hi [first name],\n\nCaught your order before it packed! I updated the shipping address on Order #[Order] to:\n{cursor}\n\nLet me know if anything else needs tweaking.",
+    "keyword": "/shpaddr"
+  },
+  {
+    "name": "Damaged item express replacement",
+    "text": "Hi [first name],\n\nSo sorry that arrived damaged! No need to ship the broken item back. Reply with one quick photo of the item and outer box so we can file with our carrier, and I will rush a replacement out today ({date}).",
+    "keyword": "/shpdmg"
+  },
+  {
+    "name": "Retroactive promo / discount code courtesy",
+    "text": "Hi [first name],\n\nHappy to honor code [CODE] on your recent Order #[Order]! I just issued a $[Amount] partial refund back to your original card ({date}), which posts within 3 to 5 business days.",
+    "keyword": "/shppromo"
+  },
+  {
+    "name": "VIP repeat-buyer apology & gift credit",
+    "text": "Hi [first name],\n\nAs one of our repeat customers, you deserve a flawless experience and we missed the mark here. I have upgraded your replacement to express shipping and added a $[20] store credit to your account ({date}).\n\n{cursor}",
+    "keyword": "/shpvip"
+  },
+  {
+    "name": "Wholesale / B2B stockist inquiry routing",
+    "text": "Hi [first name],\n\nThanks for your interest in carrying [Brand]! You can review our wholesale terms and line sheet here: {clipboard}\n\nI have also looped in our wholesale lead to share opening order minimums.",
+    "keyword": "/shpb2b"
+  },
+  {
+    "name": "Chargeback / dispute evidence summary",
+    "text": "**Chargeback Evidence Summary ({date})**\n- **Order:** #[Number] | **AVS/CVV:** Matched\n- **Carrier delivery proof:** Delivered [Date] to billing address ({clipboard})\n- **Customer contact log:** {cursor}\n- **Return policy accepted at checkout:** Yes",
+    "keyword": "/shpdisp"
+  },
+  {
+    "name": "International duties & customs explanation",
+    "text": "Hi [first name],\n\nInternational orders shipped outside the US may be subject to local VAT or import duties collected by your country's carrier upon arrival. Full international shipping details: {clipboard}",
+    "keyword": "/shpintl"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Incident commander declaration (Slack)",
+    "text": ":rotating_light: **INCIDENT DECLARED ({date} {time} UTC)**\n- **Severity:** SEV-[1/2]\n- **Incident Commander:** @[handle]\n- **Customer impact:** {cursor}\n- **Bridge / War room:** {clipboard}\n- **Next update in:** 15 minutes",
+    "keyword": "/sreic"
+  },
+  {
+    "name": "External Statuspage investigating notice",
+    "text": "**Investigating ({date} {time} UTC):** We are investigating elevated error rates / latency affecting [Component]. Engineering is actively diagnosing the root cause and will post the next update within 30 minutes.",
+    "keyword": "/srestat"
+  },
+  {
+    "name": "External Statuspage identified & mitigating",
+    "text": "**Identified ({date} {time} UTC):** We identified the root cause in [Component] and have deployed a mitigation / rollback. Error rates are recovering and we are monitoring stability before marking resolved.",
+    "keyword": "/sremit"
+  },
+  {
+    "name": "External Statuspage resolved notice",
+    "text": "**Resolved ({date} {time} UTC):** Service for [Component] has been fully restored and metrics remain healthy. A full root-cause analysis will follow for affected customers.",
+    "keyword": "/sreres"
+  },
+  {
+    "name": "On-call shift handoff summary",
+    "text": "**On-Call Shift Handoff ({date})**\n- **Outgoing -> Incoming:** @[me] -> @[next]\n- **Active alerts / muted monitors:** {cursor}\n- **Incidents this shift:** [None / Link: {clipboard}]\n- **Upcoming deploys or migrations:** [List]",
+    "keyword": "/srehand"
+  },
+  {
+    "name": "Kubernetes crashloop & recent events triage",
+    "text": "kubectl get pods -A --field-selector=status.phase!=Running && kubectl get events -A --sort-by='.lastTimestamp' | tail -n 25",
+    "keyword": "/srek8s"
+  },
+  {
+    "name": "Kubernetes rollout undo safety command",
+    "text": "kubectl rollout status deployment/{cursor} -n prod && kubectl rollout undo deployment/ -n prod",
+    "keyword": "/sreroll"
+  },
+  {
+    "name": "Postgres active & blocked queries diagnostic",
+    "text": "SELECT pid, now() - query_start AS duration, state, wait_event_type, left(query, 120) FROM pg_stat_activity WHERE state != 'idle' ORDER BY duration DESC LIMIT 20;",
+    "keyword": "/srepg"
+  },
+  {
+    "name": "TLS certificate expiry quick check",
+    "text": "echo | openssl s_client -servername {cursor} -connect :443 2>/dev/null | openssl x509 -noout -dates -subject",
+    "keyword": "/sretls"
+  },
+  {
+    "name": "Change freeze / maintenance window notice",
+    "text": "**Planned Maintenance ({date}):** Production deploys are frozen from [Start] to [End] UTC for [Migration/Upgrade]. Rollback plan verified: {clipboard}. Ping @[owner] for emergency overrides.",
+    "keyword": "/sremaint"
+  },
+  {
+    "name": "Blameless postmortem skeleton",
+    "text": "# Blameless Postmortem: [Incident Title] ({date})\n\n## Impact & Duration\n{cursor}\n\n## Timeline (UTC)\n- HH:MM Alert fired\n- HH:MM Mitigated\n\n## Contributing Factors\n- \n\n## Action Items (Owner + Due Date)\n- [ ] ",
+    "keyword": "/srepm"
+  },
+  {
+    "name": "Terraform plan review checklist",
+    "text": "**Terraform Plan Check ({date})**\n- **Resources:** +[add] / ~[change] / -[destroy]\n- **Zero unintended stateful destroys verified:** [Yes]\n- **Run link:** {clipboard}\n- **Notes:** {cursor}",
+    "keyword": "/sretf"
+  }
+]

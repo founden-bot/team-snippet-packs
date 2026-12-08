@@ -1,0 +1,92 @@
+matches:
+  - trigger: /agfri
+    replace: |-
+      **Weekly Status Update ({date}) - [Project]**
+      - **Shipped this week:** {cursor}
+      - **Planned next week:** [Deliverables]
+      - **Needs your sign-off by [Day]:** [Link: {clipboard}]
+      - **Budget / Hours:** On track ([X]/[Y] hrs used)
+    label: Friday client sprint status update
+  - trigger: /agscope
+    replace: |-
+      Hi [Client name],
+
+      Love this addition! Because [requested item] sits outside our current SOW, we can handle it cleanly in one of two ways:
+      1. Add it as a $[Amount] change order (+[N] business days)
+      2. Swap it in place of [lower-priority item] to keep timeline and budget unchanged
+
+      Which do you prefer?
+    label: Polite scope-creep & change order response
+  - trigger: /agfb
+    replace: |-
+      Hi [Client name],
+
+      [Deliverable] is ready for review here: {clipboard}
+
+      To keep us on schedule for [Launch Date], please leave consolidated team comments directly in the link by [Day] at [Time] (this covers Round [1/2] of revisions).
+    label: Design / deliverable feedback consolidation request
+  - trigger: /agblock
+    replace: |-
+      Hi [Client name],
+
+      Flagging that we are currently waiting on [assets / copy / staging access] to start [Milestone]. Every day past [Date] shifts our target launch date day-for-day. Let me know how we can help unblock this today ({date}).
+    label: Blocked-on-client timeline shift notice
+  - trigger: /agkick
+    replace: |-
+      Excited to kick off [Project] on [Date]! Here is your shared workspace ({clipboard}):
+      1. Goals, KPIs & launch deadline
+      2. Communication rhythm (Slack + Friday status digests)
+      3. Access checklist (Figma, GitHub/CMS, analytics)
+
+      {cursor}
+    label: Project kickoff agenda & onboarding pack
+  - trigger: /aguat
+    replace: |-
+      Hi [Client name],
+
+      Staging is live for final UAT review: {clipboard}
+
+      Please test key flows and reply 'Approved for launch' by [Date/Time] so we can push to production cleanly during our [Day] window.
+    label: Pre-launch QA & UAT sign-off request
+  - trigger: /aglive
+    replace: |-
+      [Project] is officially LIVE as of {date} ({time}): {clipboard}
+
+      We verified SSL, forms, analytics tracking, and mobile layouts post-deploy. We are in active monitoring through [Date] for any rapid tweaks.
+    label: Launch complete & hypercare summary
+  - trigger: /aghrs
+    replace: |-
+      Hi [Client name],
+
+      Quick heads-up as of {date}: we have used [80]% of this month's retainer allocation ([X]/[Y] hours). Remaining hours will cover [Priority 1 & 2]. Let me know if you want to approve an overage block or hold new tasks until the 1st.
+    label: Monthly retainer hours utilization alert (80%)
+  - trigger: /agren
+    replace: |-
+      Hi [Client name],
+
+      With our current retainer wrapping on [Date], I put together a proposed roadmap for next quarter focusing on {cursor} ({clipboard}). Want to review on our call this [Day] so we lock in team capacity?
+    label: Retainer renewal & next-quarter roadmap
+  - trigger: /aginv
+    replace: |-
+      Hi [Client name],
+
+      With [Milestone] approved on {date}, sharing Invoice #[Number] ($[Amount], Net [15]): {clipboard}
+
+      Thank you as always for the great partnership!
+    label: Milestone invoice & payment link
+  - trigger: /agnotes
+    replace: |-
+      **Call Recap ({date})**
+      - **Decisions:** {cursor}
+      - **Our action items:** [Item - Owner - Date]
+      - **Client action items:** [Item - Owner - Date]
+      - **Recording:** {clipboard}
+    label: Meeting notes & decisions recap
+  - trigger: /agwrap
+    replace: |-
+      Hi [Client name],
+
+      It was a blast shipping [Project] with your team! All final source files, credentials, and Loom walkthroughs are archived here: {clipboard}
+
+      If you have 2 minutes to share a quick quote for our portfolio, we would be grateful.
+    label: Project wrap-up & testimonial request
