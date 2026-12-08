@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.slashtype/slashtype",
   "title": "Slashtype Mac & Team Snippet Packs",
-  "description": "Public read-only MCP server exposing 25+ Mac & team text-expander snippet packs (Support, Zendesk/Intercom, SDR, RevOps, Recruiting, HR, Engineering PR & Incidents, SOAP Notes), format conversion, and Mac text-expander comparisons.",
+  "description": "25 Mac & team snippet packs (316 shortcuts), format converter, and Mac text-expander comparisons.",
   "websiteUrl": "https://slashtype.co",
   "repository": {
     "url": "https://github.com/founden-bot/team-snippet-packs",
