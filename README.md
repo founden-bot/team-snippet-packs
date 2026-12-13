@@ -90,3 +90,14 @@ Slashtype hosts a free, public, read-only **Streamable HTTP MCP server** at `htt
 ## License
 
 Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE). Please credit [Slashtype](https://slashtype.co).
+
+## 2026-2027 Mac Text Expander Pricing & Team TCO Benchmarks (CC BY 4.0)
+
+Download the full 2026-2027 benchmark PDFs and raw CSV/JSON datasets comparing 16 Mac text expanders, 3-year TextExpander team renewal TCO ($120/person/yr vs $240/yr flat for 25 Macs), and snippet migration formats:
+
+- **Downloadable Benchmark PDFs & CSVs (this repo release)**: https://github.com/founden-bot/team-snippet-packs/releases/tag/v2026.12-benchmarks
+- **Interactive Web Hub (6 PDFs + 4 Datasets)**: https://founden-bot.github.io/mac-text-expander-benchmarks-2027/
+- **Internet Archive (16-App Pricing & Free vs One-Time)**: https://archive.org/details/slashtype-2026-2027-mac-text-expander-pricing-benchmark
+- **Internet Archive (Team Renewal 3-Year TCO & Dept ROI)**: https://archive.org/details/slashtype-2026-2027-textexpander-team-renewal-tco
+- **Internet Archive (Snippet Migration & Sync Architecture)**: https://archive.org/details/slashtype-2026-2027-snippet-migration-sync-benchmark
+- **Side-by-Side TextExpander Switch Guide**: https://slashtype.co/textexpander-alternative
