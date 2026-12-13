@@ -71,6 +71,22 @@ Slashtype hosts a free, public, read-only **Streamable HTTP MCP server** at `htt
 - A2A Agent Card: `https://slashtype.co/.well-known/agent-card.json`
 - Full AI Documentation: `https://slashtype.co/llms-full.txt`
 
+## Mac Text Expanders Compared (Prices Checked Dec 2026)
+
+| App | Price (checked on each app's own page) | Multi-Mac Sync | Direct Import into Slashtype |
+| --- | --- | --- | --- |
+| **Slashtype** | Free (20 snippets, 1 Mac); **$39 once for life** (5 Macs); **$240/yr flat Team** (25 Macs) | Built-in cloud sync (any Apple ID) + local offline cache | Native |
+| **TextExpander** | Free (5 snippets); Pro **$60/yr**; Business **$120/user/yr** (checked 12 Dec 2026) | Account sync | CSV & `.textexpander` ([TextExpander alternative guide](https://slashtype.co/textexpander-alternative)) |
+| **Typinator** | **$59.99 once** (current major version, 2 Macs) or $39.99/yr | Your own iCloud / Dropbox / OneDrive / NAS folder | CSV / TSV ([Typinator alternative](https://slashtype.co/typinator-alternative)) |
+| **aText** | **$29.99 once** (5 computers) or $4.99/yr | Your own iCloud / Dropbox / Google Drive folder | CSV ([aText alternative](https://slashtype.co/atext-alternative)) |
+| **Espanso** | Free & open source (GPL-3.0) | None built in (sync YAML folder via cloud drive or Git) | YAML ([Espanso alternative](https://slashtype.co/espanso-alternative)) |
+| **Raycast Snippets** | Free on 1 Mac; Cloud Sync requires **Raycast Pro ($96/yr)** | Raycast Pro Cloud Sync | Export Snippets JSON ([Raycast snippets sync](https://slashtype.co/raycast-snippets)) |
+| **Alfred Snippets** | Powerpack £40 once (Mega Supporter £70) | Synced preferences folder in Dropbox / iCloud | `.alfredsnippets` ([Alfred snippets sync](https://slashtype.co/alfred-snippets)) |
+
+- **Leaving TextExpander?** [Full TextExpander alternative for Mac guide (3-year cost math + CSV import)](https://slashtype.co/textexpander-alternative)
+- **Comparing all 16 Mac apps?** [Best text expanders for Mac (2026): Free & one-time options](https://slashtype.co/text-expanders-for-mac)
+- **Using a work Mac and personal Mac?** [Sync text snippets across multiple Macs for $39 once](https://slashtype.co/sync-snippets-across-macs)
+
 ## License
 
 Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE). Please credit [Slashtype](https://slashtype.co).
