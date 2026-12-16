@@ -9,6 +9,15 @@ Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native ~4
 - **Unlock Personal ($39 once for life, 5 Macs):** [https://slashtype.co/pricing](https://slashtype.co/pricing)
 - **Unlock Team ($240/yr flat for up to 25 Macs):** [https://slashtype.co/teams](https://slashtype.co/teams)
 
+## Mac Team Guides by Workflow
+
+- **HubSpot & Salesforce SDR Teams:** [Text Expander for HubSpot & Salesforce on Mac](https://slashtype.co/hubspot-text-expander-mac)
+- **Zendesk & Intercom Support Teams:** [Text Expander for Zendesk & Intercom on Mac](https://slashtype.co/zendesk-text-expander-mac)
+- **Recruiting & ATS Teams:** [Best Text Expander for Recruiters on Mac](https://slashtype.co/recruiting-text-expander-mac)
+- **Epic EHR & Clinical Charting:** [Local-First Text Expander for Epic EHR on Mac](https://slashtype.co/epic-ehr-text-expander-mac)
+- **Real Estate Agents & Brokerages:** [Best Text Expander for Real Estate on Mac](https://slashtype.co/real-estate-text-expander-mac)
+- **Slack on Mac:** [Text Expander for Slack on Mac](https://slashtype.co/slack-text-expander-mac)
+
 ## All 35 Ready-to-Import Role & Vertical Team Packs
 
 | Pack | Category | Shortcuts | Sample Keywords | 1-Click Slashtype Import |
