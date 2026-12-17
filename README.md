@@ -2,12 +2,23 @@
 
 Open-source, ready-to-import text-expander snippet packs for **SaaS Support & Zendesk/Intercom**, **SDR Cold Email & Objections**, **RevOps**, **Technical Recruiting & HR**, **Legal & Paralegal**, **Clinical SOAP & Therapy Charting**, **Real Estate Transactions**, **Customer Success Renewals**, **DevOps & SRE On-Call**, **Shopify & DTC Support**, **Agency PM**, **Git/Terminal**, **SQL**, **QA**, and **Founders**.
 
-Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native ~470 KB Swift Mac text expander that syncs one cloud library across Macs ($0 free for 20 snippets, [$39 once for life on 5 Macs](https://slashtype.co/pricing), or [$240/yr flat for up to 25 team Macs](https://slashtype.co/teams)).
+Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native under 600 KB Swift Mac text expander that syncs one cloud library across Macs ($0 free for 20 snippets, [$39 once for life on 5 Macs](https://slashtype.co/pricing), or [$240/yr flat for up to 25 team Macs](https://slashtype.co/teams)).
 
 - **Try live `/snippet` expansion in your browser (zero login):** [https://slashtype.co](https://slashtype.co)
 - **Import your TextExpander, Alfred, Raycast, or Espanso file + calculate annual seat-cost savings:** [https://slashtype.co/import-snippets](https://slashtype.co/import-snippets)
 - **Unlock Personal ($39 once for life, 5 Macs):** [https://slashtype.co/pricing](https://slashtype.co/pricing)
 - **Unlock Team ($240/yr flat for up to 25 Macs):** [https://slashtype.co/teams](https://slashtype.co/teams)
+
+## Canonical Switcher & Team Guides (Dec 2026)
+
+- **Leaving TextExpander (Pro $60/yr · Business $120/user/yr):** https://slashtype.co/textexpander-alternative
+- **Leaving Magical (Chrome-only -> Native Mac + Edge/Firefox):** https://slashtype.co/magical-alternative-mac
+- **Leaving PhraseExpress (Built-in cloud sync, no SQL/folder setup):** https://slashtype.co/phraseexpress-alternative
+- **Developers (Cursor, VS Code, Xcode, Terminal, SSH & Screen Sharing):** https://slashtype.co/cursor-vscode-xcode-snippets-mac
+- **Support Teams (Zendesk, Intercom, Help Scout, Front, Slack — $240/yr flat for 25 Macs):** https://slashtype.co/zendesk-text-expander-mac
+- **Sales & SDR Teams (HubSpot, Salesforce, Gmail, LinkedIn — $240/yr flat for 25 Macs):** https://slashtype.co/hubspot-text-expander-mac
+- **Recruiting Teams (LinkedIn Recruiter, Greenhouse, Lever, Ashby):** https://slashtype.co/recruiting-text-expander-mac
+- **Free Browser Snippet Converter (100% local, zero upload):** https://slashtype.co/snippet-converter
 
 ## Mac Team Guides by Workflow
 
