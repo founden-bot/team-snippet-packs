@@ -1,5 +1,7 @@
 # Team Snippet Packs for Mac (35 Packs, 436 Shortcuts)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-founden-bot-team-snippet-packs-58b7b25d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-founden-bot-team-snippet-packs-58b7b25d)
+
 Open-source, ready-to-import text-expander snippet packs for **SaaS Support & Zendesk/Intercom**, **SDR Cold Email & Objections**, **RevOps**, **Technical Recruiting & HR**, **Legal & Paralegal**, **Clinical SOAP & Therapy Charting**, **Real Estate Transactions**, **Customer Success Renewals**, **DevOps & SRE On-Call**, **Shopify & DTC Support**, **Agency PM**, **Git/Terminal**, **SQL**, **QA**, and **Founders**.
 
 Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native under 600 KB Swift Mac text expander that syncs one cloud library across Macs ($0 free for 20 snippets, [$39 once for life on 5 Macs](https://slashtype.co/pricing), or [$240/yr flat for up to 25 team Macs](https://slashtype.co/teams)).
