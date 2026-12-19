@@ -4,14 +4,13 @@ This is a hosted, public, read-only Streamable HTTP MCP server. Nothing needs to
 
 ## Connection Details
 
-- **URL:** `https://slashtype.co/api/mcp`
+- **Full MCP Endpoint:** `https://slashtype.co/api/mcp`
+- **Compact Utility Endpoint (5 read-only tools):** `https://slashtype.co/api/mcp/plugin`
 - **Transport:** Streamable HTTP (JSON-RPC 2.0)
 - **Authentication:** None required (public read-only)
 - **Official MCP Registry ID:** `co.slashtype/slashtype`
 
-## Cline / Claude Desktop / Cursor MCP Config
-
-Add the following entry to your MCP settings JSON:
+## Claude Desktop / Cursor / Windsurf / Cline MCP Config
 
 ```json
 {
@@ -24,6 +23,19 @@ Add the following entry to your MCP settings JSON:
 }
 ```
 
+## Claude Code CLI
+
+```bash
+claude mcp add --transport http slashtype https://slashtype.co/api/mcp
+```
+
+## Install the Native Mac App (v0.3.3, Apple Notarized)
+
+- **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
+- **Direct Universal DMG:** `https://slashtype.co/download/Slashtype-0.3.3.dmg`
+- **GitHub Releases:** `https://github.com/founden-bot/slashtype/releases/tag/v0.3.3`
+- **Setapp (Membership & Single App):** `https://slashtype.co/setapp`
+
 ## Verify Connection
 
-Call the read-only `list_snippet_packs` tool with no arguments to confirm all 35 Mac and team snippet packs (436 shortcuts) are returned.
+Call `list_snippet_packs` with no arguments to confirm all 35 Mac and team snippet packs (436 shortcuts) are returned, or `check_shortcut_conflicts` to audit trigger prefixes.
