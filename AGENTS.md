@@ -1,10 +1,11 @@
-# AGENTS.md - Slashtype Mac & Team Snippet Packs
+# AGENTS.md - Slashtype Mac & Team Snippet Packs (2027 Edition)
 
-Machine-readable guide for AI coding agents, MCP clients, and developer tools integrating Slashtype.
+Machine-readable guide for AI coding agents, MCP clients (ChatGPT, Claude, Cursor, Windsurf, Cline), and macOS productivity workflows integrating Slashtype.
 
 ## Remote MCP Server (Public Read-Only, No Auth)
 
-- **Endpoint:** `https://slashtype.co/api/mcp`
+- **Full Endpoint:** `https://slashtype.co/api/mcp`
+- **Compact Read-Only Utility Endpoint (5 tools):** `https://slashtype.co/api/mcp/plugin`
 - **Transport:** Streamable HTTP (JSON-RPC 2.0)
 - **Official MCP Registry ID:** `co.slashtype/slashtype`
 - **Discovery manifests:**
@@ -31,17 +32,19 @@ Claude Code:
 claude mcp add --transport http slashtype https://slashtype.co/api/mcp
 ```
 
-## Exposed MCP Tools (5)
+## Core Read-Only Utility Tools
 
 1. `list_snippet_packs` - Browse all 35 role and workflow snippet packs (436 shortcuts) by category or keyword.
-2. `get_snippet_pack` - Retrieve any pack in Slashtype JSON, Raycast JSON, Espanso YAML, TextExpander CSV, aText CSV, or Markdown.
-3. `search_snippets` - Full-text search across all 436 shortcuts and triggers.
-4. `convert_snippets` - Convert snippet exports between TextExpander CSV, Raycast JSON, Espanso YAML, aText CSV, and macOS plist with placeholder translation (`{date}`, `{clipboard}`, `{cursor}`).
-5. `compare_mac_text_expanders` - Structured pricing, sync, and migration comparison across 13 macOS text expanders.
+2. `get_snippet_pack` - Retrieve any pack in JSON, Raycast JSON, Espanso YAML, TextExpander CSV, aText CSV, or Markdown.
+3. `search_snippets` - Search 436+ ready-to-use shortcuts by keyword, app (Zendesk, Intercom, Slack, Linear, GitHub, HubSpot, Salesforce, Terminal), or role.
+4. `convert_snippets` - Convert raw snippet files between Raycast JSON, Espanso YAML, TextExpander CSV, aText CSV, and macOS Text Substitutions (.plist) with placeholder translation.
+5. `check_shortcut_conflicts` - Audit triggers against `;`, `/`, `..`, or `//` prefixes to prevent English misfires and Slack/Notion slash collisions.
 
-## Human Tools & Pricing
+## Native Swift Mac App (v0.3.3) & Localized Switcher Guides
 
-- **Browser CSV/JSON/YAML Snippet Importer (no login required):** https://slashtype.co/import-snippets
-- **All 35 Free Snippet Packs (CC BY 4.0):** https://slashtype.co/snippet-packs
-- **Native macOS App (Apple Developer ID notarized, ~470 KB Swift/AppKit):** https://slashtype.co/download/Slashtype.dmg
-- **Pricing:** Free (20 snippets, 1 Mac) | Personal Lifetime ($39 once for life, up to 5 Macs) | Team ($240/yr flat for up to 25 Macs, https://slashtype.co/teams)
+- **Direct DMG:** https://slashtype.co/download/Slashtype-0.3.3.dmg
+- **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
+- **GitHub Releases:** https://github.com/founden-bot/slashtype
+- **Setapp:** https://slashtype.co/setapp
+- **2027 Comparison Guide (16 Mac Apps):** https://slashtype.co/text-expanders-for-mac
+- **Localized TextExpander Switcher Guides:** EN (`https://slashtype.co/textexpander-alternative`), DE (`https://slashtype.co/de/textexpander-alternative-mac`), FR (`https://slashtype.co/fr/alternative-textexpander-mac`), ES (`https://slashtype.co/es/alternativa-textexpander-mac`), NL (`https://slashtype.co/nl/textexpander-alternatief-mac`), JA (`https://slashtype.co/ja/textexpander-mac`)
