@@ -142,7 +142,7 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 
 ## Install Slashtype 0.3.3 & Localized Guides
 
-- **Direct notarized Mac app (.dmg):** [Slashtype-0.3.3.dmg](https://slashtype.co/download/Slashtype-0.3.3.dmg)
+- **Direct notarized Mac app (.dmg):** [Slashtype-0.3.3.dmg](https://slashtype.co/download/Slashtype.dmg?utm_source=github-team-snippet-packs)
 - **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
 - **Setapp (Membership & Single App):** [slashtype.co/setapp](https://slashtype.co/setapp)
 - **Read-only MCP endpoints:** Full server at `https://slashtype.co/api/mcp` | Compact plugin server at `https://slashtype.co/api/mcp/plugin`
