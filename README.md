@@ -2,7 +2,7 @@
 
 Open-source, ready-to-import text-expander snippet packs for **SaaS Support & Zendesk/Intercom**, **SDR Cold Email & Objections**, **RevOps**, **Technical Recruiting & HR**, **Legal & Paralegal**, **Clinical SOAP & Therapy Charting**, **Real Estate Transactions**, **Customer Success Renewals**, **DevOps & SRE On-Call**, **Shopify & DTC Support**, **Agency PM**, **Git/Terminal**, **SQL**, **QA**, and **Founders**.
 
-Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native under 600 KB Swift Mac text expander that syncs one cloud library across Macs ($0 free for 20 snippets, [$39 once for life on 5 Macs](https://slashtype.co/pricing), or [$240/yr flat for up to 25 team Macs](https://slashtype.co/teams)).
+Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native Swift Mac desktop app and menu bar text expander (v0.3.3, Apple notarized, also on Setapp and Homebrew Cask `brew install --cask founden-bot/slashtype/slashtype`) that syncs one cloud library across Macs ($0 free for 20 snippets, [$39 once for life on 5 Macs](https://slashtype.co/pricing), or [$240/yr flat for up to 25 team Macs](https://slashtype.co/teams)).
 
 - **Try live `/snippet` expansion in your browser (zero login):** [https://slashtype.co](https://slashtype.co)
 - **Import your TextExpander, Alfred, Raycast, or Espanso file + calculate annual seat-cost savings:** [https://slashtype.co/import-snippets](https://slashtype.co/import-snippets)
@@ -139,3 +139,11 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 - **Setapp (Membership & Single App):** [Slashtype on Setapp](https://go.setapp.com/stp1703?refAppID=2256)
 - **Browser Extension (Windows / Linux / Edge / Firefox / Chromium):** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lpmliicfbpblhgjpckomlainmdkkcbbp) · [Firefox Add-ons](https://addons.mozilla.org/addon/slashtype-text-expander/) · [Open-source extension repo](https://github.com/founden-bot/slashtype-browser-extension)
 - **Raycast Store:** [Slashtype on Raycast Store](https://www.raycast.com/slashtype/slashtype)
+
+## Install Slashtype 0.3.3 & Localized Guides
+
+- **Direct notarized Mac app (.dmg):** [Slashtype-0.3.3.dmg](https://slashtype.co/download/Slashtype-0.3.3.dmg)
+- **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
+- **Setapp (Membership & Single App):** [slashtype.co/setapp](https://slashtype.co/setapp)
+- **Read-only MCP endpoints:** Full server at `https://slashtype.co/api/mcp` | Compact plugin server at `https://slashtype.co/api/mcp/plugin`
+- **TextExpander Alternative Guides:** [English](https://slashtype.co/textexpander-alternative) | [Deutsch](https://slashtype.co/de/textexpander-alternative-mac) | [Français](https://slashtype.co/fr/alternative-textexpander-mac) | [Español](https://slashtype.co/es/alternativa-textexpander-mac) | [Nederlands](https://slashtype.co/nl/textexpander-alternatief-mac) | [日本語](https://slashtype.co/ja/textexpander-mac)
