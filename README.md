@@ -140,9 +140,9 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 - **Browser Extension (Windows / Linux / Edge / Firefox / Chromium):** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lpmliicfbpblhgjpckomlainmdkkcbbp) · [Firefox Add-ons](https://addons.mozilla.org/addon/slashtype-text-expander/) · [Open-source extension repo](https://github.com/founden-bot/slashtype-browser-extension)
 - **Raycast Store:** [Slashtype on Raycast Store](https://www.raycast.com/slashtype/slashtype)
 
-## Install Slashtype 0.3.4 & Localized Guides
+## Install Slashtype & Localized Guides
 
-- **Direct notarized Mac app (.dmg):** [Slashtype-0.3.4.dmg](https://slashtype.co/download/Slashtype.dmg?utm_source=github-team-snippet-packs)
+- **Direct notarized Mac app (.dmg):** [Slashtype.dmg](https://slashtype.co/download/Slashtype.dmg?utm_source=github-team-snippet-packs)
 - **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
 - **Setapp (Membership & Single App):** [slashtype.co/setapp](https://slashtype.co/setapp)
 - **Read-only MCP endpoints:** Full server at `https://slashtype.co/api/mcp` | Compact plugin server at `https://slashtype.co/api/mcp/plugin`
