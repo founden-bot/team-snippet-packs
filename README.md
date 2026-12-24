@@ -155,4 +155,4 @@ Every pack below syncs across one flat-rate Slashtype Team library (**$240/year 
 - **Desktop & Browsers:** [Mac](https://slashtype.co) | [Windows](https://slashtype.co/windows) | [Edge & Firefox](https://slashtype.co/browser-extension)
 - **Helpdesk & Shared Inboxes:** [Zendesk](https://slashtype.co/zendesk) | [Crisp](https://slashtype.co/crisp) | [Intercom](https://slashtype.co/intercom) | [LiveChat](https://slashtype.co/livechat) | [Front](https://slashtype.co/front) | [Help Scout](https://slashtype.co/helpscout) | [Missive](https://slashtype.co/missive)
 - **Team Chat, CRM, Email & Boards:** [Slack](https://slashtype.co/slack) | [Pipedrive](https://slashtype.co/pipedrive) | [Trello](https://slashtype.co/trello) | [Gmail](https://slashtype.co/gmail) | [Outlook](https://slashtype.co/outlook) | [Thunderbird](https://slashtype.co/thunderbird)
-- **Developer Editors:** [VS Code, Cursor & Windsurf (.vsix)](https://github.com/founden-bot/slashtype-vscode)
+- **Developer Editors:** [VS Code, Cursor & Windsurf (.vsix)](https://github.com/founden-bot/slashtype-vscode) | [JetBrains IDEs (.zip)](https://github.com/founden-bot/slashtype-jetbrains)
