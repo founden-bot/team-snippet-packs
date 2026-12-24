@@ -147,3 +147,12 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 - **Setapp standalone app (up to 3 Macs):** [slashtype.co/setapp](https://slashtype.co/setapp?utm_source=github-team-snippet-packs&utm_medium=readme&utm_campaign=mac-editions)
 - **Read-only MCP endpoints:** Full server at `https://slashtype.co/api/mcp` | Compact plugin server at `https://slashtype.co/api/mcp/plugin`
 - **TextExpander Alternative Guides:** [English](https://slashtype.co/textexpander-alternative) | [Deutsch](https://slashtype.co/de/textexpander-alternative-mac) | [Français](https://slashtype.co/fr/alternative-textexpander-mac) | [Español](https://slashtype.co/es/alternativa-textexpander-mac) | [Nederlands](https://slashtype.co/nl/textexpander-alternatief-mac) | [日本語](https://slashtype.co/ja/textexpander-mac)
+
+## Use These Packs Directly Inside Your Team Tools
+
+Every pack below syncs across one flat-rate Slashtype Team library (**$240/year flat for up to 25 computers**, or **20 snippets free offline without an account**):
+
+- **Desktop & Browsers:** [Mac](https://slashtype.co) | [Windows](https://slashtype.co/windows) | [Edge & Firefox](https://slashtype.co/browser-extension)
+- **Helpdesk & Shared Inboxes:** [Zendesk](https://slashtype.co/zendesk) | [Crisp](https://slashtype.co/crisp) | [Intercom](https://slashtype.co/intercom) | [LiveChat](https://slashtype.co/livechat) | [Front](https://slashtype.co/front) | [Help Scout](https://slashtype.co/helpscout) | [Missive](https://slashtype.co/missive)
+- **Team Chat, CRM, Email & Boards:** [Slack](https://slashtype.co/slack) | [Pipedrive](https://slashtype.co/pipedrive) | [Trello](https://slashtype.co/trello) | [Gmail](https://slashtype.co/gmail) | [Outlook](https://slashtype.co/outlook) | [Thunderbird](https://slashtype.co/thunderbird)
+- **Developer Editors:** [VS Code, Cursor & Windsurf (.vsix)](https://github.com/founden-bot/slashtype-vscode)
