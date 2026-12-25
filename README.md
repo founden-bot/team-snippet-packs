@@ -19,7 +19,10 @@ Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native Sw
 - **Front Shared-Inbox Sidebar Plugin + 20 Support Replies:** https://slashtype.co/front
 - **Pipedrive CRM Panel + 20 Sales-Ops & RevOps Snippets:** https://slashtype.co/pipedrive
 - **Agency & Client-Ops 20-Template Pack (Slack, Gmail, Front, Confluence, Jira, Pipedrive):** https://slashtype.co/agency-text-expander-mac
+- **TextExpander vs Raycast Pro vs Slashtype (2027 Renewal Comparison):** https://slashtype.co/textexpander-vs-raycast-snippets
 - **Recruiter & Hiring 20-Message Pack (LinkedIn Recruiter, Greenhouse, Lever, Ashby, iPhone):** https://slashtype.co/recruiting-text-expander-mac
+- **Executive Assistant & Chief-of-Staff 20-Template Pack (Apple Mail, Outlook, Gmail, Slack, zero mailbox OAuth):** https://slashtype.co/executive-assistant-text-expander-mac
+- **Multilingual Customer Success 20-Template Pack (EN/DE/FR/ES/NL/JA, 29 languages, CJK IME safe):** https://slashtype.co/multilingual-customer-success-text-expander-mac
 - **Confluence Cloud Reusable Snippets & Boilerplate Macros (Runs on Atlassian):** https://slashtype.co/confluence
 - **Jira Cloud Issue Templates & Checklists + Jira Service Management Canned Responses:** https://slashtype.co/jira-issue-templates and https://slashtype.co/jira
 - **Developers (Cursor, VS Code, Xcode, Terminal, SSH & Screen Sharing):** https://slashtype.co/cursor-vscode-xcode-snippets-mac
@@ -36,7 +39,7 @@ Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native Sw
 - **Real Estate Agents & Brokerages:** [Best Text Expander for Real Estate on Mac](https://slashtype.co/real-estate-text-expander-mac)
 - **Slack on Mac:** [Text Expander for Slack on Mac](https://slashtype.co/slack-text-expander-mac)
 
-## All 35 Ready-to-Import Role & Vertical Team Packs
+## All 36 Ready-to-Import Role & Vertical Team Packs
 
 | Pack | Category | Shortcuts | Sample Keywords | 1-Click Slashtype Import |
 | --- | --- | ---: | --- | --- |
@@ -52,7 +55,7 @@ Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native Sw
 | [Legal & Contracts](./packs/legal-contracts/README.md) | Clinical & Legal | 12 | `/ndacover`, `/redline`, `/dpareq`, `/noauto` | [Import Pack](https://slashtype.co/app/import?pack=legal-contracts) |
 | [Freelancers & Agencies](./packs/freelancers-agencies/README.md) | Product, Agency & Education | 12 | `/kickoff`, `/wkupd`, `/scope`, `/inv7` | [Import Pack](https://slashtype.co/app/import?pack=freelancers-agencies) |
 | [Product Managers](./packs/product-managers/README.md) | Product, Agency & Education | 12 | `/prd`, `/uxinv`, `/custsyn`, `/chlog` | [Import Pack](https://slashtype.co/app/import?pack=product-managers) |
-| [Customer Success](./packs/customer-success/README.md) | Support & Success | 12 | `/cswel`, `/cs30`, `/qbr`, `/ren60` | [Import Pack](https://slashtype.co/app/import?pack=customer-success) |
+| [Multilingual Customer Success (EN/DE/FR/ES/NL/JA)](./packs/customer-success/README.md) | Support & Success | 20 | `/cswel`, `/ren60`, `/csde`, `/csja` | [Customize live](https://slashtype.co/multilingual-customer-success-text-expander-mac) / [Import Pack](https://slashtype.co/app/import?pack=customer-success) |
 | [Educators & Grading](./packs/educators-grading/README.md) | Product, Agency & Education | 12 | `/fbthesis`, `/fbcite`, `/fbstruct`, `/fbgreat` | [Import Pack](https://slashtype.co/app/import?pack=educators-grading) |
 | [E-commerce & Shopify](./packs/ecommerce-support/README.md) | Support & Success | 12 | `/wismo`, `/shipdel`, `/return`, `/damaged` | [Import Pack](https://slashtype.co/app/import?pack=ecommerce-support) |
 | [AI Prompts & Code Review](./packs/ai-prompts-claude-chatgpt/README.md) | Engineering & Data | 13 | `/review`, `/bugfix`, `/refactor`, `/tests` | [Import Pack](https://slashtype.co/app/import?pack=ai-prompts-claude-chatgpt) |
@@ -63,7 +66,7 @@ Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native Sw
 | [HR & People Ops](./packs/hr-people-ops-onboarding/README.md) | Recruiting & Sales | 12 | `/hrday1`, `/hrship`, `/hrscore`, `/hrben` | [Import Pack](https://slashtype.co/app/import?pack=hr-people-ops-onboarding) |
 | [Engineering PR & Incidents](./packs/engineering-pr-incident-runbooks/README.md) | Engineering & Data | 12 | `/sev1`, `/sevmit`, `/postm`, `/prlgtm` | [Import Pack](https://slashtype.co/app/import?pack=engineering-pr-incident-runbooks) |
 | [RevOps & Sales Ops](./packs/revops-sales-ops-crm/README.md) | Recruiting & Sales | 12 | `/meddpicc`, `/dealdesk`, `/wonhand`, `/lostnote` | [Import Pack](https://slashtype.co/app/import?pack=revops-sales-ops-crm) |
-| [Executive Assistants](./packs/executive-assistant-scheduling/README.md) | Operations & Real Estate | 12 | `/eatz`, `/earesch`, `/eadecl`, `/eabrief` | [Import Pack](https://slashtype.co/app/import?pack=executive-assistant-scheduling) |
+| [Executive Assistants & Chiefs of Staff](./packs/executive-assistant-scheduling/README.md) | Operations & Real Estate | 20 | `/eatz`, `/eabrief`, `/eadecl`, `/eaboard` | [Customize live](https://slashtype.co/executive-assistant-text-expander-mac) / [Import Pack](https://slashtype.co/app/import?pack=executive-assistant-scheduling) |
 | [QA & Bug Triage](./packs/qa-bug-triage-testing/README.md) | Engineering & Data | 12 | `/qabug`, `/qago`, `/qahold`, `/qamatrix` | [Import Pack](https://slashtype.co/app/import?pack=qa-bug-triage-testing) |
 | [SaaS Implementation & TAM](./packs/saas-implementation-tam/README.md) | Support & Success | 12 | `/impkick`, `/impstat`, `/impmig`, `/impscim` | [Import Pack](https://slashtype.co/app/import?pack=saas-implementation-tam) |
 | [SaaS Support Escalations](./packs/saas-support-tier2-escalations/README.md) | Support & Success | 12 | `/t2esc`, `/t2har`, `/t2429`, `/t2sso` | [Import Pack](https://slashtype.co/app/import?pack=saas-support-tier2-escalations) |
@@ -81,7 +84,7 @@ Every pack folder includes `raycast.json`, `espanso.yml`, `textexpander.csv`, an
 
 ## Connect via Remote MCP Server (Claude, Cursor, AI Agents)
 
-Slashtype hosts a free, public, read-only **Streamable HTTP MCP server** at `https://slashtype.co/api/mcp` exposing all 35 packs (436 shortcuts), cross-pack snippet search, multi-format conversion, and Mac text-expander comparisons:
+Slashtype hosts a free, public, read-only **Streamable HTTP MCP server** at `https://slashtype.co/api/mcp` exposing all 36 packs (499 shortcuts), cross-pack snippet search, multi-format conversion, and Mac text-expander comparisons:
 
 ```json
 {
