@@ -1,4 +1,4 @@
-# Team Snippet Packs for Mac (35 Packs, 436 Shortcuts)
+# Team Snippet Packs for Mac (36 Packs, 448 Shortcuts)
 
 Open-source, ready-to-import text-expander snippet packs for **SaaS Support & Zendesk/Intercom**, **SDR Cold Email & Objections**, **RevOps**, **Technical Recruiting & HR**, **Legal & Paralegal**, **Clinical SOAP & Therapy Charting**, **Real Estate Transactions**, **Customer Success Renewals**, **DevOps & SRE On-Call**, **Shopify & DTC Support**, **Agency PM**, **Git/Terminal**, **SQL**, **QA**, and **Founders**.
 
@@ -39,6 +39,7 @@ Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native Sw
 | [Developers, Git & Terminal](./packs/developer-git-terminal/README.md) | Engineering & Data | 15 | `/gfeat`, `/gfix`, `/grebase`, `/gundo` | [Import Pack](https://slashtype.co/app/import?pack=developer-git-terminal) |
 | [SQL & Data Analytics](./packs/sql-data-analytics/README.md) | Engineering & Data | 12 | `/sqldedup`, `/sqldaily`, `/sqlroll`, `/sqlwow` | [Import Pack](https://slashtype.co/app/import?pack=sql-data-analytics) |
 | [Clinicians & SOAP Notes](./packs/clinicians-soap-notes/README.md) | Clinical & Legal | 12 | `/soap`, `/dap`, `/birp`, `/mse` | [Import Pack](https://slashtype.co/app/import?pack=clinicians-soap-notes) |
+| [Short-Term Rental Host Replies (Airbnb, Vrbo, Booking.com)](packs/airbnb-vrbo-booking-host-replies/README.md) | Operations & Real Estate | 12 | [Customize live](https://slashtype.co/airbnb-host-replies) / [1-click import](https://slashtype.co/app/import?pack=airbnb-vrbo-booking-host-replies) |
 | [Real Estate Agents](./packs/real-estate/README.md) | Operations & Real Estate | 12 | `/buyerlead`, `/showing`, `/offerpack`, `/inspect` | [Import Pack](https://slashtype.co/app/import?pack=real-estate) |
 | [Founders & Exec Ops](./packs/founders-exec-ops/README.md) | Operations & Real Estate | 14 | `/dblopt`, `/wintro`, `/tobCC`, `/pno` | [Import Pack](https://slashtype.co/app/import?pack=founders-exec-ops) |
 | [Legal & Contracts](./packs/legal-contracts/README.md) | Clinical & Legal | 12 | `/ndacover`, `/redline`, `/dpareq`, `/noauto` | [Import Pack](https://slashtype.co/app/import?pack=legal-contracts) |
