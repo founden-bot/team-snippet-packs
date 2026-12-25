@@ -1,126 +1,213 @@
 matches:
+  - trigger: /leadq
+    replace: |-
+      Hi [first name],
+
+      Thanks for reaching out to [agency]. To make our first call productive, could you share a quick line on:
+      1. What you want to build or improve
+      2. Your target launch date
+      3. Rough budget range
+
+      Once I have those, feel free to grab a slot here: [calendar link].
+
+      Best,
+      [your name]
+    label: Discovery lead intake questions
+  - trigger: /propfol
+    replace: |-
+      Hi [first name],
+
+      Checking in on the proposal [agency] sent on [day] for [project]. Happy to clarify timeline, deliverables, or trim phase one to fit an earlier start date. Book 15 minutes anytime: [calendar link].
+
+      Best,
+      [your name]
+    label: Proposal follow-up
+  - trigger: /deposit
+    replace: |-
+      Hi [first name],
+
+      Attached is the signed scope and the [50%] kickoff deposit invoice ([invoice link]). As soon as the deposit clears, [agency] locks [start date] on the production schedule and starts onboarding.
+
+      Billing questions can always go to [billing email].
+
+      Best,
+      [your name]
+    label: Deposit invoice before locking dates
   - trigger: /kickoff
     replace: |-
       Hi [first name],
 
-      Excited to get started on [project]. Here is everything we need for week one:
-      - Shared folder / workspace: [link]
+      Excited to kick off [project] with you. Here is everything for week one:
+      - Shared workspace & docs: [workspace link]
       - Kickoff call: [date and time zone]
-      - Assets needed from your side: {cursor}
+      - Access & assets needed from your side: [items needed]
 
-      I will send a brief progress update every [Friday] so you always know where things stand.
+      You will receive a concise status update every [update day] so you always know where milestones stand.
 
       Best,
-      [Your name]
+      [your name] ([agency])
     label: Project kickoff welcome
+  - trigger: /assets
+    replace: |-
+      Hi [first name],
+
+      Quick reminder on the remaining items needed to stay on schedule for [milestone date]:
+      - [item 1]
+      - [item 2]
+
+      Drop them into [workspace link] when ready. If anything takes longer than [day], let me know so we can adjust the timeline cleanly.
+
+      Best,
+      [your name]
+    label: Asset and access checklist nudge
   - trigger: /wkupd
     replace: |-
       Hi [first name],
 
-      Weekly update for [project] ({date}):
-      - Completed this week: {cursor}
-      - Up next week:
-      - Needed from your side:
-      - Timeline status: On track for [milestone date]
+      Weekly update for [project] ([date]):
+      - Completed this week: [completed items]
+      - Up next week: [next items]
+      - Decisions or feedback needed from you: [client items]
+      - Timeline: [On track / Adjusted] for [milestone date]
 
       Best,
-      [Your name]
+      [your name]
     label: Weekly client status update
+  - trigger: /revreq
+    replace: |-
+      Hi [first name],
+
+      [deliverable] is ready for your review here: [review link]
+
+      To keep us on track for [milestone date], please consolidate all stakeholder comments in one pass by [feedback deadline]. Let me know if a 15-minute walkthrough helps: [calendar link].
+
+      Best,
+      [your name]
+    label: Request structured client feedback
+  - trigger: /mtgsum
+    replace: |-
+      Hi [first name],
+
+      Quick summary from today's [project] sync:
+      - Decisions confirmed: [decisions]
+      - [agency] next actions: [our actions] (by [date])
+      - Your team's actions: [client actions] (by [date])
+
+      Reply if I missed any detail.
+
+      Best,
+      [your name]
+    label: Meeting notes and action items recap
+  - trigger: /slipnote
+    replace: |-
+      Hi [first name],
+
+      Flagging a quick schedule note for [project]: since [pending approval or asset] is still open, our target delivery for [milestone] shifts by [days] days to [new date]. Once we receive it, we resume immediately.
+
+      Best,
+      [your name]
+    label: Timeline shift heads-up due to delayed input
+  - trigger: /ooonote
+    replace: "Quick heads-up: I will be out of office from [start date] through [end date]. All deliverables due before then will be sent by [date]. For anything urgent while I am away, [backup name] at [agency] has full context on [project]."
+    label: Out-of-office and backup contact notice
   - trigger: /scope
     replace: |-
       Hi [first name],
 
-      Happy to add [new request] to the project. Because it sits outside our original [SOW / milestone] scope, here are two clean options:
-      1. Add it as a separate change order for [amount] (+[days] to the timeline)
-      2. Swap it in place of [existing deliverable] to keep budget and dates unchanged
+      Happy to add [new request] to [project]. Because it sits outside our signed [SOW / retainer] scope, here are two clean options:
+      1. Add it as a change order for [amount] (+[days] days to the timeline)
+      2. Swap it in place of [existing deliverable] to keep budget and launch date unchanged
 
-      Let me know which you prefer and I will adjust the plan.
+      Let me know which option you prefer and I will update the plan.
 
       Best,
-      [Your name]
+      [your name]
     label: Polite scope change order
+  - trigger: /hours80
+    replace: |-
+      Hi [first name],
+
+      Quick retainer check for [month]: we have used [used hours] of your [total hours] monthly hours ([remaining hours] remaining). Here is how we recommend spending the remaining time before month-end: [priority list].
+
+      Let me know if you want to keep to the cap or approve extra hours at [hourly rate].
+
+      Best,
+      [your name]
+    label: Retainer hours utilization alert (80%)
   - trigger: /inv7
     replace: |-
       Hi [first name],
 
-      Quick nudge on invoice #[number] ([amount], due [due date]). Resending the link here in case it got buried: [invoice link]. Let me know if AP needs anything else from my side.
+      Quick nudge on invoice #[number] ([amount], due [due date]). Resending the link here in case it got buried: [invoice link]. Let [billing email] know if AP needs anything else from [agency].
 
       Best,
-      [Your name]
+      [your name]
     label: Gentle invoice reminder (7 days)
   - trigger: /inv14
     replace: |-
       Hi [first name],
 
-      Following up on invoice #[number] for [amount], which is now [days] days past due (original due date [due date]). Could you confirm the scheduled payment date with your billing team? Invoice link: [invoice link].
+      Following up on invoice #[number] for [amount], which is now [days] days past due (original due date [due date]). Could you confirm the scheduled payment date with your finance team and copy [billing email]? Invoice link: [invoice link].
 
       Thanks,
-      [Your name]
+      [your name]
     label: Firm invoice follow-up (14+ days)
-  - trigger: /deposit
+  - trigger: /invpause
     replace: |-
       Hi [first name],
 
-      Attached is the signed scope and the [50%] deposit invoice ([invoice link]). As soon as the deposit clears, I will lock [start date] on my calendar and kick off.
+      Invoice #[number] ([amount]) is now [days] days past due. Per our agreement, [agency] pauses active work on [project] until payment clears ([invoice link]). Reply to [billing email] with confirmation and we will restart right away.
 
       Best,
-      [Your name]
-    label: Deposit invoice before starting
-  - trigger: /testim
+      [your name]
+    label: Pause work notice on overdue balance
+  - trigger: /launchok
     replace: |-
       Hi [first name],
 
-      It was a pleasure shipping [project] with you. If you are happy with how it turned out, would you be open to sharing 2 or 3 sentences I can quote on my site (what problem we solved and the result)?
+      [project] passed our internal QA checklist on staging ([staging link]). Reply with a quick 'approved to launch' and we will push live on [launch date and time zone].
 
-      Thank you!
-      [Your name]
-    label: Testimonial request
+      Best,
+      [your name]
+    label: Pre-launch QA and sign-off request
   - trigger: /handoff
     replace: |-
       Hi [first name],
 
       Everything for [project] is now live and handed over:
-      - Final deliverables / repo: [link]
-      - Admin logins / documentation: [link]
-      - Bug-fix warranty window: [30 days through date]
+      - Final deliverables & repository: [deliverables link]
+      - Admin credentials & runbook: [docs link]
+      - Included bug-fix support window: [warranty window]
 
       Thanks again for a great collaboration.
 
       Best,
-      [Your name]
+      [your name] ([agency])
     label: Project handoff summary
   - trigger: /retainer
     replace: |-
       Hi [first name],
 
-      Our current retainer runs through [date]. Here is what we shipped over the last cycle: {cursor}. Would you like to roll into [next month / quarter] under the same terms?
+      Our current [agency] retainer runs through [end date]. Over this cycle we shipped [key outcomes]. Would you like to roll into [next quarter / month] on the same terms, or hop on a 15-minute planning call? [calendar link]
 
       Best,
-      [Your name]
+      [your name]
     label: Retainer renewal check-in
-  - trigger: /propfol
+  - trigger: /testim
     replace: |-
       Hi [first name],
 
-      Checking in on the proposal I sent over on [day] for [project]. Happy to clarify timeline, deliverables, or trim scope to fit a smaller first phase if helpful.
+      It was a pleasure shipping [project] with you. If you are happy with the result, would you be open to sharing 2 or 3 sentences [agency] can quote (what problem we solved and the outcome)?
 
-      Best,
-      [Your name]
-    label: Proposal follow-up
-  - trigger: /ooonote
-    replace: "Quick heads-up: I will be out of office from [start date] through [end date] with limited email access. Any deliverables due before then will be sent by [date], and I will pick back up on [return date]."
-    label: Out-of-office heads-up
-  - trigger: /leadq
+      Thank you,
+      [your name]
+    label: Client testimonial request
+  - trigger: /refask
     replace: |-
       Hi [first name],
 
-      Thanks for reaching out! To make our first call productive, could you share a quick line on:
-      1. What you want to build or improve
-      2. Target launch window
-      3. Rough budget range
-
-      Once I see those, I will send a few times to talk.
+      Really appreciate the kind words on [project]. [agency] has room for one new [service type] engagement starting [month]. If another founder or team lead in your circle needs help with [problem], an intro would mean a lot.
 
       Best,
-      [Your name]
-    label: Discovery lead intake questions
+      [your name]
+    label: Warm referral ask
