@@ -3,131 +3,218 @@ matches:
     replace: |-
       Hi [first name],
 
-      Welcome to [Company]! I am [Your name], your Customer Success lead. To get your team seeing value quickly:
-      1. Book our 30-minute kickoff call here: [link]
-      2. Invite your core admins using this guide: [link]
+      Welcome to [product]. I am [your name], your Customer Success lead. To get [customer company] live quickly:
+      1. Book our 30-minute kickoff call: [calendar link]
+      2. Share the quick-start guide with your core admins: [docs link]
       3. Reply with your top goal for the first 30 days
 
       Looking forward to working together.
 
       Best,
-      [Your name]
-    label: New customer welcome & kickoff
+      [your name]
+    label: New customer welcome and kickoff
   - trigger: /cs30
     replace: |-
       Hi [first name],
 
-      You are about 30 days in with [Company]. Looking at your workspace, your team has already [positive milestone].
+      You are about 30 days in with [product]. Looking at [customer company]'s workspace, your team has already reached [positive milestone].
 
-      How is adoption feeling on the ground? Happy to run a quick 15-minute tune-up if anything still feels clunky.
+      How is day-to-day adoption feeling for the team? Happy to run a 15-minute tune-up here: [calendar link]
 
       Best,
-      [Your name]
+      [your name]
     label: 30-day adoption check-in
-  - trigger: /qbr
-    replace: |-
-      Hi [first name],
-
-      Proposed agenda for our Quarterly Review on [date and time zone]:
-      1. Outcomes and usage highlights from the last quarter
-      2. Open friction points and support themes
-      3. Upcoming roadmap items relevant to [Company]
-      4. Priorities for next quarter
-
-      Let me know what else you want to put on the list.
-
-      Best,
-      [Your name]
-    label: QBR / EBR agenda
-  - trigger: /ren60
-    replace: |-
-      Hi [first name],
-
-      Quick heads-up that your [Company] subscription renews on [renewal date] ([plan + seat count]). Everything looks healthy on our end; let me know if you need an updated quote, PO number added, or want to review your tier ahead of renewal.
-
-      Best,
-      [Your name]
-    label: 60-day renewal heads-up
-  - trigger: /atrisk
-    replace: |-
-      Hi [first name],
-
-      I noticed activity in your [Company] workspace dipped over the last few weeks. Usually that means a workflow changed or a blocker got in the way.
-
-      Want to grab 15 minutes this week to get it unstuck? [calendar link]
-
-      Best,
-      [Your name]
-    label: Low-usage recovery check-in
   - trigger: /trrecap
     replace: |-
       Hi team,
 
-      Thanks for joining today's walkthrough ({date}). Here are the resources we covered:
-      - Recording: [link]
-      - Quick-start guide: [link]
-      - Next step for this week: {cursor}
+      Thanks for joining today's [product] walkthrough ([date]). Here are the resources we covered:
+      - Session recording: [recording link]
+      - Setup guide: [docs link]
+      - Next milestone for this week: [next step]
 
-      Reply anytime if questions come up as you try it.
+      Reply anytime if questions come up as your team tries it.
 
       Best,
-      [Your name]
+      [your name]
     label: Training session recap
   - trigger: /champ
     replace: |-
       Hi [new contact],
 
-      [Outgoing champion] mentioned you are taking over [Company] administration. Welcome! I would love to spend 20 minutes walking you through your current setup and answering any questions: [calendar link].
+      [outgoing champion] mentioned you are taking over [product] administration for [customer company]. Welcome. I would love to spend 20 minutes walking you through your current setup and open goals: [calendar link]
 
       Best,
-      [Your name]
+      [your name]
     label: New champion introduction
+  - trigger: /qbr
+    replace: |-
+      Hi [first name],
+
+      Proposed agenda for our [product] Quarterly Review on [date and time zone]:
+      1. Outcomes and adoption highlights from last quarter
+      2. Open friction points and support themes
+      3. Upcoming roadmap items relevant to [customer company]
+      4. Priorities for next quarter
+
+      Let me know what else you want to put on the list.
+
+      Best,
+      [your name]
+    label: QBR / EBR agenda
+  - trigger: /atrisk
+    replace: |-
+      Hi [first name],
+
+      I noticed activity in [customer company]'s [product] workspace dipped over the last few weeks. Usually that means a workflow changed or a blocker got in the way.
+
+      Want to grab 15 minutes this week to get it unstuck? [calendar link]
+
+      Best,
+      [your name]
+    label: Low-usage recovery check-in
   - trigger: /npshi
     replace: |-
       Hi [first name],
 
-      Thank you for the kind feedback on our recent survey! Glad [specific highlight] has been working well for your team. If there is anything we can make even sharper this quarter, let me know.
+      Thank you for the kind feedback on our recent survey. Glad [specific highlight] has been working well for [customer company]. If there is anything we can make even sharper this quarter, reply anytime.
 
       Best,
-      [Your name]
+      [your name]
     label: NPS / CSAT promoter follow-up
   - trigger: /npslo
     replace: |-
       Hi [first name],
 
-      Thank you for your candid feedback on our survey regarding [issue]. I want to fix this properly rather than brush past it. Do you have 15 minutes this week so I can hear the full context and put an action plan together?
+      Thank you for your candid feedback regarding [issue]. I want to fix this properly rather than brush past it. Do you have 15 minutes this week so I can hear the full context and put an action plan together? [calendar link]
 
       Best,
-      [Your name]
-    label: NPS detractor follow-up
+      [your name]
+    label: NPS detractor recovery outreach
   - trigger: /execsum
     replace: |-
       Hi [exec name],
 
-      Quick 3-line summary of [Customer]'s progress with [Company] this quarter:
-      - Adoption: [metric]
-      - Impact: [outcome]
-      - Next quarter focus: {cursor}
+      Quick 3-line summary of [customer company]'s progress with [product] this quarter:
+      - Adoption: [adoption metric]
+      - Impact: [measured outcome]
+      - Next quarter focus: [top priority]
 
       Happy to share the full deck anytime.
 
       Best,
-      [Your name]
-    label: Executive summary email
+      [your name]
+    label: Executive sponsor 3-line summary
+  - trigger: /cslog
+    replace: |-
+      Health Check ([date]): [Green / Yellow / Red]
+      Account: [customer company]
+      Champion: [champion name]
+      Usage trend: [trend summary]
+      Open risks: [risks or none]
+      Next touchpoint: [next date]
+    label: Account health log entry
+  - trigger: /ren60
+    replace: |-
+      Hi [first name],
+
+      Quick heads-up that [customer company]'s [product] subscription renews on [renewal date] ([plan and seats]). Everything looks healthy on our end; please let me or [billing email] know at least [notice window] if you need an updated quote, PO number added, or tier review.
+
+      Best,
+      [your name]
+    label: 60-day renewal heads-up
   - trigger: /csexp
     replace: |-
       Hi [first name],
 
-      Your team is approaching [usage / seat threshold] on your current plan. Want me to put together a quick comparison showing what moving to [next tier] looks like so there are no surprises?
+      [customer company] is approaching [usage or seat threshold] on your current [product] plan. Want me to send a quick side-by-side comparison for [next tier] or co-termed seats so there are no surprises for finance?
 
       Best,
-      [Your name]
-    label: Expansion / tier upgrade note
-  - trigger: /cslog
+      [your name]
+    label: Seat expansion or tier upgrade note
+  - trigger: /csde
     replace: |-
-      Health Check ({date}): [Green / Yellow / Red]
-      Champion: [Name]
-      Usage trend: {cursor}
-      Open risks:
-      Next touchpoint: [Date]
-    label: Account health log
+      Hallo [Vorname],
+
+      herzlich willkommen bei [product]. Ich bin [your name] und begleite [customer company] im Customer Success. Für einen schnellen Start:
+      1. Kickoff-Termin buchen (30 Min.): [calendar link]
+      2. Kurzanleitung für Ihre Admins: [docs link]
+      3. Schreiben Sie mir gern Ihr wichtigstes Ziel für die ersten 30 Tage.
+
+      Viele Grüße
+      [your name]
+    label: "German: Onboarding & Kickoff (DE)"
+  - trigger: /ren-de
+    replace: |-
+      Hallo [Vorname],
+
+      ein kurzer Hinweis vorab: Das [product]-Abonnement von [customer company] verlängert sich am [Verlängerungsdatum] ([Tarif und Plätze]). Falls Sie vorab ein aktualisiertes Angebot, eine Bestellnummer (PO) oder einen kurzen Termin zur Planung brauchen, melden Sie sich gern bei mir oder unter [billing email] ([notice window]).
+
+      Viele Grüße
+      [your name]
+    label: "German: 60-Tage Verlängerungshinweis (DE)"
+  - trigger: /csfr
+    replace: |-
+      Bonjour [prénom],
+
+      bienvenue chez [product]. Je suis [your name], votre contact Customer Success pour [customer company]. Pour démarrer efficacement :
+      1. Réserver notre appel de lancement (30 min) : [calendar link]
+      2. Guide de démarrage pour vos administrateurs : [docs link]
+      3. Répondez-moi avec votre priorité numéro un pour les 30 prochains jours.
+
+      Bien cordialement,
+      [your name]
+    label: "French: Bienvenue & Lancement (FR)"
+  - trigger: /ren-fr
+    replace: |-
+      Bonjour [prénom],
+
+      un petit rappel : l'abonnement [product] de [customer company] arrive à renouvellement le [date de renouvellement] ([formule et licences]). Si vous avez besoin d'un devis mis à jour, d'un bon de commande (PO) ou d'un point rapide, écrivez-moi ou à [billing email] ([notice window]).
+
+      Bien cordialement,
+      [your name]
+    label: "French: Rappel de renouvellement 60 jours (FR)"
+  - trigger: /cses
+    replace: |-
+      Hola [nombre],
+
+      te doy la bienvenida a [product]. Soy [your name], tu responsable de Customer Success para [customer company]. Para arrancar rápido:
+      1. Reserva nuestra llamada de inicio (30 min): [calendar link]
+      2. Guía rápida para tus administradores: [docs link]
+      3. Cuéntame cuál es vuestro objetivo principal para los primeros 30 días.
+
+      Un saludo,
+      [your name]
+    label: "Spanish: Bienvenida y Kickoff (ES)"
+  - trigger: /ren-es
+    replace: |-
+      Hola [nombre],
+
+      te aviso con antelación de que la suscripción de [customer company] en [product] se renueva el [fecha de renovación] ([plan y licencias]). Si necesitas una cotización actualizada, añadir una orden de compra (PO) o revisar el plan, escríbeme o contacta con [billing email] ([notice window]).
+
+      Un saludo,
+      [your name]
+    label: "Spanish: Aviso de renovación 60 días (ES)"
+  - trigger: /csnl
+    replace: |-
+      Hoi [voornaam],
+
+      leuk om met [customer company] aan de slag te gaan bij [product]. Via [calendar link] kun je direct een korte check-in van 20 minuten inplannen, en onze handleiding staat op [docs link]. Laat gerust weten waar we deze maand het meeste verschil kunnen maken.
+
+      Groet,
+      [your name]
+    label: "Dutch: Welkom & QBR check-in (NL)"
+  - trigger: /csja
+    replace: |-
+      [customer company] [担当者名]様
+
+      お世話になっております。[product]のカスタマーサクセス担当、[your name]です。
+      今後のスムーズな導入に向けて、下記をご案内いたします。
+      1. キックオフのお打ち合わせ予約（30分）：[calendar link]
+      2. 管理者様向けスタートガイド：[docs link]
+
+      ご不明点や最初の30日間で優先したい課題がございましたら、お気軽にご返信ください。
+
+      よろしくお願いいたします。
+      [your name]
+    label: "Japanese: Onboarding & Follow-up (JA)"
