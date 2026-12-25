@@ -1,62 +1,102 @@
 [
   {
     "name": "Multi-timezone availability offer",
-    "text": "Hi [first name],\n\n[Executive name] would love to connect for [30] minutes. Below are a few open windows (shown in [ET / PT / CET]):\n- [Day 1]: [Time 1] or [Time 2]\n- [Day 2]: [Time 3]\n\nLet me know what fits your clock best and I will send the invite right over.\n\nBest,\n[Your name]",
+    "text": "Hi [first name],\n\n[executive name] would love to connect for [30] minutes. Below are open windows shown in [guest time zone] ([home time zone] for our side):\n- [Day 1]: [Time 1] or [Time 2]\n- [Day 2]: [Time 3]\n\nLet me know what fits your clock best and I will send the invite right away, or grab any open slot here: [calendar link]\n\nBest,\n[your name]",
     "keyword": "/eatz"
   },
   {
     "name": "Polite calendar reschedule request",
-    "text": "Hi [first name],\n\nApologies for the shift, an urgent conflict came up during our [day/time] slot. Could we move [meeting name] to one of these times instead?\n- [Option 1]\n- [Option 2]\n\nThank you for the flexibility!\n\nBest,\n[Your name]",
+    "text": "Hi [first name],\n\nApologies for the shift. An urgent conflict came up during our [day and time] slot for [meeting name]. Could we move to one of these times ([guest time zone]) instead?\n- [Option 1]\n- [Option 2]\n\nYou can also pick any open time here: [calendar link]. Thank you for the flexibility.\n\nBest,\n[your name]",
     "keyword": "/earesch"
   },
   {
-    "name": "Graceful meeting decline",
-    "text": "Hi [first name],\n\nThank you for thinking of [Executive name]. Their schedule is fully committed over the next few weeks, so they will have to pass on this one. Wishing you every success with [topic].\n\nBest,\n[Your name]",
-    "keyword": "/eadecl"
-  },
-  {
-    "name": "Executive pre-meeting brief",
-    "text": "**Meeting Brief ({date})**\n- **Who:** [Name, Title, Company] ({clipboard})\n- **Goal:** {cursor}\n- **Context / Last Touch:** \n- **Key Questions / Asks:** ",
-    "keyword": "/eabrief"
-  },
-  {
-    "name": "Double-opt-in introduction request",
-    "text": "Hi [first name],\n\n[Executive name] thought it would be valuable to connect you with [Other person] regarding [specific topic]. Before I make the intro, would you like me to connect you two?\n\nBest,\n[Your name]",
-    "keyword": "/eaintro"
-  },
-  {
-    "name": "Board deck materials reminder",
-    "text": "Hi team,\n\nReminder that final slides for the [date] Board meeting are due in the shared folder ([folder URL]) by [Day at Time TZ] so we can circulate the pre-read 48 hours ahead.\n\nThanks,\n[Your name]",
-    "keyword": "/eaboard"
-  },
-  {
-    "name": "Travel itinerary card",
-    "text": "**Travel Summary ([City], [Dates])**\n- **Outbound:** [Airline #] | Departs [Time] -> Arrives [Time] | Conf: `[CODE]`\n- **Hotel:** [Name, Address] | Conf: `[CODE]`\n- **Return:** [Airline #] | Departs [Time] -> Arrives [Time]\n- **Notes:** {cursor}",
-    "keyword": "/eatrav"
-  },
-  {
     "name": "Day-before meeting confirmation",
-    "text": "Hi [first name],\n\nConfirming [meeting name] for tomorrow ([date]) at [time and time zone]. Video link / location: [link or address]. Let me know if anything changes on your end.\n\nBest,\n[Your name]",
+    "text": "Hi [first name],\n\nConfirming [meeting name] with [executive name] for tomorrow ([day]) at [time and time zone].\nLocation / video link: [link or address]\n\nLet me know if anything changes on your end.\n\nBest,\n[your name]",
     "keyword": "/eaconf"
   },
   {
-    "name": "Action items & owner recap",
-    "text": "Thanks all for joining today ({date}). Key decisions & action items:\n- [Owner]: {cursor} (by [date])\n- [Owner]: [task] (by [date])\n\nNext check-in: [date/time].",
-    "keyword": "/eaact"
+    "name": "Tentative hold notice",
+    "text": "Hi [first name],\n\nI placed a tentative calendar hold on [day] at [time and time zone] for [meeting name] while [other party] confirms their travel. I will finalize or release the hold by [deadline].\n\nBest,\n[your name]",
+    "keyword": "/eahold"
   },
   {
-    "name": "Conference speaker bio & headshot",
-    "text": "Hi [first name],\n\nHere are [Executive name]'s approved bio, title, and high-res headshot for the event page:\n- Name & Title: [Name, Title, Company]\n- Short Bio: [2-sentence bio]\n- Headshot link: [URL]\n\nBest,\n[Your name]",
+    "name": "Multi-party scheduling coordination",
+    "text": "Hi [first names],\n\nCoordinating a [45]-minute call for [meeting topic] with [executive name]. Across [home time zone], [executive name] has these windows open:\n- [Window 1]\n- [Window 2]\n- [Window 3]\n\nReply with whichever works for your principals and I will lock the invite and video link.\n\nBest,\n[your name]",
+    "keyword": "/eamulti"
+  },
+  {
+    "name": "Graceful meeting decline",
+    "text": "Hi [first name],\n\nThank you for thinking of [executive name]. Their schedule is fully committed over the next few weeks, so they will have to pass on [topic or event] this time. Wishing you every success with it.\n\nBest,\n[your name]",
+    "keyword": "/eadecl"
+  },
+  {
+    "name": "Double-opt-in introduction request",
+    "text": "Hi [first name],\n\n[executive name] thought it would be useful to connect you with [other person] ([other title]) regarding [specific topic]. Before I send the email intro, would you like me to connect you two?\n\nBest,\n[your name]",
+    "keyword": "/eaintro"
+  },
+  {
+    "name": "Conference speaker bio and headshot",
+    "text": "Hi [first name],\n\nHere are [executive name]'s approved bio, title, and headshot for [event name]:\n- Name and title: [executive name], [title], [company]\n- Short bio: [2-sentence bio]\n- High-res headshot: [headshot link]\n\nLet me know if your AV or press team needs anything else.\n\nBest,\n[your name]",
     "keyword": "/eabio"
   },
   {
+    "name": "Press or podcast inquiry triage",
+    "text": "Hi [first name],\n\nThanks for reaching out to [executive name] about [show or publication]. To help us review quickly, could you share:\n1. The main topic and angle\n2. Recording format, length, and deadline\n3. Expected publication date\n\nI will review with [executive name] and follow up by [day].\n\nBest,\n[your name]",
+    "keyword": "/eapress"
+  },
+  {
+    "name": "Vendor sales pitch polite redirect",
+    "text": "Hi [first name],\n\nThanks for the note for [executive name]. We are not evaluating new [category] vendors this quarter, so I will keep your details on file and reach out if our team opens a review.\n\nBest,\n[your name]",
+    "keyword": "/eavendor"
+  },
+  {
+    "name": "Executive pre-meeting brief",
+    "text": "Meeting Brief ([day])\n- Who: [name, title, company] ([profile link])\n- Goal: [desired outcome]\n- Context / last touch: [prior meeting or email]\n- Key questions or asks: [top 2 points]\n- Follow-up owner: [owner]",
+    "keyword": "/eabrief"
+  },
+  {
+    "name": "Travel itinerary card",
+    "text": "Travel Summary ([city], [dates])\n- Outbound: [airline and flight] | Departs [time] -> Arrives [time] | Conf: [code]\n- Hotel: [hotel name and address] | Conf: [code]\n- Ground transport: [car service or transit]\n- Return: [airline and flight] | Departs [time] -> Arrives [time]\n- Notes: [key contacts or reminders]",
+    "keyword": "/eatrav"
+  },
+  {
     "name": "Office visitor arrival details",
-    "text": "Hi [first name],\n\nLooking forward to hosting you at our office ([full address]). Check in with building security in the lobby with photo ID and ask for [Name] on floor [X]. Nearest transit/parking: [details].\n\nBest,\n[Your name]",
+    "text": "Hi [first name],\n\nLooking forward to hosting you at [company] ([office address]) on [day] at [time]. Please check in with lobby security with a photo ID and ask for [your name] on floor [floor]. Nearest transit / parking: [transit or garage].\n\nCall or text [phone or reception] if you need anything on arrival.\n\nBest,\n[your name]",
     "keyword": "/eavisit"
   },
   {
-    "name": "Expense & receipt batch cover note",
-    "text": "Hi Finance,\n\nAttached are receipts for [Executive name]'s [Month] corporate card statement (total: $[amount]). All travel and client meals are tagged with business purpose.\n\nBest,\n[Your name]",
+    "name": "Pre-meeting agenda request",
+    "text": "Hi [first name],\n\nAhead of [executive name]'s [meeting name] on [day], could you send a 3-bullet agenda and any pre-read links by [cutoff day and time]? That helps us make the most of the [length] slot.\n\nThanks,\n[your name]",
+    "keyword": "/eaagenda"
+  },
+  {
+    "name": "Executive dinner or hospitality reservation",
+    "text": "Hi [first name],\n\nConfirming dinner with [executive name] on [day] at [time].\n- Restaurant: [restaurant name]\n- Address: [restaurant address]\n- Reservation under: [name on table]\n\nPlease let me know if you have any dietary preferences or timing updates.\n\nBest,\n[your name]",
+    "keyword": "/eadinner"
+  },
+  {
+    "name": "Board deck materials reminder",
+    "text": "Hi team,\n\nReminder that final slides for the [board date] Board meeting are due in [folder link] by [deadline day and time] ([home time zone]) so we can circulate the full pre-read packet 48 hours ahead.\n\nLet me know if you need help formatting charts or metrics.\n\nThanks,\n[your name]",
+    "keyword": "/eaboard"
+  },
+  {
+    "name": "Action items and owner recap",
+    "text": "Thanks everyone for joining [meeting name] today ([day]). Key decisions and owners:\n- [owner 1]: [action 1] (by [date 1])\n- [owner 2]: [action 2] (by [date 2])\n- Open question: [open item]\n\nNext check-in: [next date and time].",
+    "keyword": "/eaact"
+  },
+  {
+    "name": "Expense and receipt batch cover note",
+    "text": "Hi Finance,\n\nAttached are the receipts for [executive name]'s [month] corporate card statement (total: [amount]). All travel, client meals, and subscriptions are tagged with business purpose and attendees.\n\nLet me know if any line item needs extra detail.\n\nBest,\n[your name]",
     "keyword": "/eaexp"
+  },
+  {
+    "name": "Team offsite logistics note",
+    "text": "Hi team,\n\nLogistics for the [company] offsite ([dates] in [city]):\n- Hotel: [hotel name and address]\n- Kickoff session: [day and time] in [room]\n- Flight booking deadline: [deadline]\n- Expense cap / policy: [policy link]\n\nReply with your arrival time and dietary preferences by [reply deadline].\n\nBest,\n[your name]",
+    "keyword": "/eaoffsite"
+  },
+  {
+    "name": "Client or speaker thank-you and gift note",
+    "text": "Hi [first name],\n\n[executive name] loved speaking with you at [event or meeting] and would like to send a small thank-you from [company]. What is the best shipping address for you this week?\n\nBest,\n[your name]",
+    "keyword": "/eagift"
   }
 ]
