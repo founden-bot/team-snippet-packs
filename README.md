@@ -24,7 +24,7 @@ Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native Sw
 
 - **HubSpot & Salesforce SDR Teams:** [Text Expander for HubSpot & Salesforce on Mac](https://slashtype.co/hubspot-text-expander-mac)
 - **Zendesk & Intercom Support Teams:** [Text Expander for Zendesk & Intercom on Mac](https://slashtype.co/zendesk-text-expander-mac)
-- **Recruiting & ATS Teams:** [Best Text Expander for Recruiters on Mac](https://slashtype.co/recruiting-text-expander-mac)
+- **Recruiters, Sourcers & Hiring Managers (Mac & iPhone):** [20-Message Recruiter Pack with Live Preview & Comparison](https://slashtype.co/recruiting-text-expander-mac)
 - **Epic EHR & Clinical Charting:** [Local-First Text Expander for Epic EHR on Mac](https://slashtype.co/epic-ehr-text-expander-mac)
 - **Real Estate Agents & Brokerages:** [Best Text Expander for Real Estate on Mac](https://slashtype.co/real-estate-text-expander-mac)
 - **Slack on Mac:** [Text Expander for Slack on Mac](https://slashtype.co/slack-text-expander-mac)
@@ -34,7 +34,7 @@ Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native Sw
 | Pack | Category | Shortcuts | Sample Keywords | 1-Click Slashtype Import |
 | --- | --- | ---: | --- | --- |
 | [Customer Support Macros](./packs/customer-support-macros/README.md) | Support & Success | 15 | `/ack`, `/repro`, `/upd`, `/fixed` | [Import Pack](https://slashtype.co/app/import?pack=customer-support-macros) |
-| [Technical Recruiters](./packs/technical-recruiter/README.md) | Recruiting & Sales | 14 | `/reach`, `/rping`, `/screen`, `/prep` | [Import Pack](https://slashtype.co/app/import?pack=technical-recruiter) |
+| [Recruiter & Hiring Messages (Mac & iPhone)](./packs/technical-recruiter/README.md) | Recruiting & Sales | 20 | [Customize live](https://slashtype.co/recruiting-text-expander-mac) / [1-click import](https://slashtype.co/app/import?pack=technical-recruiter) |
 | [Sales SDR & AE](./packs/sales-sdr/README.md) | Recruiting & Sales | 14 | `/sintro`, `/swarm`, `/sbump`, `/disco` | [Import Pack](https://slashtype.co/app/import?pack=sales-sdr) |
 | [Developers, Git & Terminal](./packs/developer-git-terminal/README.md) | Engineering & Data | 15 | `/gfeat`, `/gfix`, `/grebase`, `/gundo` | [Import Pack](https://slashtype.co/app/import?pack=developer-git-terminal) |
 | [SQL & Data Analytics](./packs/sql-data-analytics/README.md) | Engineering & Data | 12 | `/sqldedup`, `/sqldaily`, `/sqlroll`, `/sqlwow` | [Import Pack](https://slashtype.co/app/import?pack=sql-data-analytics) |
