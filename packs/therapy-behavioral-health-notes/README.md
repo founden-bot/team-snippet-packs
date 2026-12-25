@@ -1,31 +1,37 @@
-# Therapy & Behavioral Health Charting Snippet Pack for Mac
+# Therapy & Behavioral Health Charting Snippet Pack for Mac (12 Templates, Zero PHI)
 
 12 structured clinical charting templates for SimplePractice, TherapyNotes, Jane App, and EHR web portals on Mac. Keep empty templates (never PHI) synced across up to 5 Macs for $39 once or 25 clinic Macs for $240/yr flat.
 
-- **Audience:** Therapists, psychologists, LCSWs, psychiatrists, and group practices on Mac
-- **1-Click Import into Slashtype:** [Import all 12 shortcuts](https://slashtype.co/app/import?pack=therapy-behavioral-health-notes)
-- **Interactive Web Preview:** [slashtype.co/snippet-packs/therapy-behavioral-health-notes](https://slashtype.co/snippet-packs/therapy-behavioral-health-notes)
-- **Migrate from TextExpander / Alfred / Raycast / Espanso:** [Browser CSV Importer & Savings Calculator](https://slashtype.co/import-snippets)
-- **Plans:** Free for 20 snippets on 1 Mac | [$39 once for life (5 Macs)](https://slashtype.co/pricing) | [$240/yr flat Team (up to 25 Macs)](https://slashtype.co/teams)
+- **Interactive browser sandbox & local-only Mac guide:** [slashtype.co/clinical-notes-text-expander-mac](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github-team-snippet-packs)
+- **Static pack & 1-click import:** [slashtype.co/snippet-packs/therapy-behavioral-health-notes](https://slashtype.co/snippet-packs/therapy-behavioral-health-notes?utm_source=github-team-snippet-packs)
+- **Security & local-only architecture:** [slashtype.co/security](https://slashtype.co/security?utm_source=github-team-snippet-packs)
 
-## Included Files
-- `raycast.json` (Raycast & Slashtype JSON)
-- `espanso.yml` (Espanso YAML)
-- `textexpander.csv` (TextExpander & aText CSV)
+## Privacy & Clinical Boundaries (Read First)
+- **Zero PHI in snippets:** Never place client names, dates of birth, diagnoses, or Protected Health Information inside any snippet template. Every template here is a blank structural shell with zero pre-filled clinical findings.
+- **Local-only on Mac (no account required):** From Slashtype Mac v0.3.17+, up to 20 snippets stay strictly on your Mac in `own.json` with zero account and zero cloud sync. Unlimited local-only templates on one Mac are available via [Slashtype on Setapp](https://slashtype.co/setapp?utm_source=github-team-snippet-packs).
+- **Optional multi-Mac sync of blank shells:** Personal Lifetime is $39 once for up to 5 computers; Group Practice Team is $240/year flat for up to 25 computers (vs $60 to $120/clinician/year for TextExpander).
+- **HIPAA / BAA honesty:** Slashtype is a general-purpose text expander, not a HIPAA Business Associate, and does not sign BAAs. Type all patient details directly inside your HIPAA-covered EHR (SimplePractice, JaneApp, TherapyNotes, Practice Better, Elation, Athenahealth).
 
-## Shortcuts
+## Included Dot-Phrases
 
-| Keyword | Name | Preview |
-| --- | --- | --- |
-| `/thcbt` | CBT progress note structure | **CBT Session Note ({date})** - **Modality / Length:** Individual psychotherapy, 53 min (90837) - **Presenting focus:**  |
-| `/thdbt` | DBT skills session note | **DBT Session Note ({date})** - **Diary card review:** {cursor} - **Skill module practiced:** [Mindfulness / Distress To |
-| `/thtele` | Telehealth verification & consent block | **Telehealth Verification ({date}, {time}):** Session conducted via HIPAA-compliant synchronous video. Client identity a |
-| `/thrisk` | Suicide & safety risk assessment (negative) | **Risk Assessment ({date}):** Client denies suicidal ideation, plan, or intent; denies homicidal ideation; denies self-h |
-| `/thmse` | Mental status exam (within normal limits) | **MSE:** Oriented x4; neat appearance; cooperative behavior; normal speech rate/tone; euthymic/appropriate affect; linea |
-| `/themdr` | EMDR reprocessing session template | **EMDR Session ({date})** - **Phase:** [3-7 Reprocessing / 8 Re-evaluation] - **Target memory / NC / PC:** {cursor} - ** |
-| `/thintk` | Biopsychosocial intake header | **Diagnostic Intake ({date}, CPT 90791)** - **Chief complaint:** {cursor} - **History of present illness:**  - **Prior t |
-| `/thtx` | Treatment plan 90-day review | **Treatment Plan Review ({date})** - **Primary goal:** {cursor} - **Measurable objective:**  - **Progress rating:** [Ste |
-| `/thcoup` | Couples / family therapy note (90847) | **Conjoint Session Note ({date}, 90847)** - **Participants present:** [Client + Partner/Family] - **Relational focus:**  |
-| `/thns` | No-show / late cancellation documentation | **Missed Appointment Note ({date}, {time}):** Client did not attend scheduled session (waited 15 minutes; outreach attem |
-| `/throi` | Care coordination / ROI contact log | **Care Coordination ({date}):** Valid signed Release of Information on file. Communicated with [PCP / Psychiatrist / Sch |
-| `/thdc` | Discharge & termination summary | **Discharge Summary ({date})** - **Reason for discharge:** [Goals met / Mutual termination / Referral] - **Summary of pr |
+| Shortcut | Template |
+|---|---|
+| `/thcbt` | CBT progress note structure |
+| `/thdbt` | DBT skills session note |
+| `/thtele` | Telehealth verification & consent block |
+| `/thrisk` | Suicide & safety risk assessment |
+| `/thmse` | Mental status exam |
+| `/themdr` | EMDR reprocessing session template |
+| `/thintk` | Biopsychosocial intake header |
+| `/thtx` | Treatment plan 90-day review |
+| `/thcoup` | Couples / family therapy note (90847) |
+| `/thns` | No-show / late cancellation documentation |
+| `/throi` | Care coordination / ROI contact log |
+| `/thdc` | Discharge & termination summary |
+
+## Files in This Folder
+- `textexpander.csv`: Import into Slashtype, TextExpander, or aText
+- `raycast.json`: Import into Slashtype or Raycast
+- `espanso.yml`: Drop into your Espanso `match/` directory
+
+Licensed under CC BY 4.0 by [Slashtype](https://slashtype.co?utm_source=github-team-snippet-packs).
