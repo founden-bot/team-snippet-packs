@@ -164,3 +164,12 @@ Every pack below syncs across one flat-rate Slashtype Team library (**$240/year 
 - **Helpdesk & Shared Inboxes:** [Zendesk](https://slashtype.co/zendesk) | [Crisp](https://slashtype.co/crisp) | [Intercom](https://slashtype.co/intercom) | [LiveChat](https://slashtype.co/livechat) | [Front](https://slashtype.co/front) | [Help Scout](https://slashtype.co/helpscout) | [Missive](https://slashtype.co/missive)
 - **Team Chat, CRM, Email & Boards:** [Slack](https://slashtype.co/slack) | [Pipedrive](https://slashtype.co/pipedrive) | [Trello](https://slashtype.co/trello) | [Gmail](https://slashtype.co/gmail) | [Outlook](https://slashtype.co/outlook) | [Thunderbird](https://slashtype.co/thunderbird)
 - **Developer Editors:** [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=slashtype.slashtype) ([.vsix](https://slashtype.co/vscode)) | [JetBrains IDEs (.zip)](https://slashtype.co/jetbrains) | [Sublime Text (.zip)](https://slashtype.co/sublime) | [Neovim (slashtype.nvim)](https://slashtype.co/neovim) | [Emacs (slashtype.el)](https://slashtype.co/emacs)
+
+## Local-Only Clinical & Therapist Dot-Phrases (Mac, Zero PHI)
+
+Private-practice therapists, psychologists, nurse practitioners, and telehealth clinicians charting in **SimplePractice, JaneApp, TherapyNotes, Practice Better, Athenahealth, or Elation** can use the 20-template [Clinical & Therapist Dot-Phrases Pack](./packs/clinicians-soap-notes/) (SOAP, DAP, BIRP, GIRP, MSE, telehealth verification, intake, safety screening, PHQ-9/GAD-7 outcome log, after-visit summary, medication follow-up, care coordination, prior auth, and discharge) with zero pre-filled clinical findings and Tab-through `[blanks]`:
+
+- **Interactive browser sandbox & local-only Mac guide:** [slashtype.co/clinical-notes-text-expander-mac](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github-team-snippet-packs)
+- **No account required on 1 Mac:** All 20 templates fit locally in `own.json` on Slashtype for Mac (v0.3.17+) with zero cloud sync (or unlimited local-only templates via [Setapp](https://slashtype.co/setapp?utm_source=github-team-snippet-packs)).
+- **Optional multi-Mac sync of blank shells:** $39 once for life (up to 5 computers) or $240/year flat for group practices (up to 25 computers) vs $60 to $120/clinician/year for TextExpander.
+- **HIPAA / BAA honesty:** Slashtype is not a HIPAA Business Associate and does not sign BAAs. Keep zero patient names or PHI in snippets; type all client details directly inside your EHR.
