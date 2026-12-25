@@ -1,68 +1,159 @@
 abbreviation,snippet,label
-"/meddpicc","MEDDPICC Snapshot ({date}):
-- **Metrics:** {cursor}
-- **Economic Buyer:** 
-- **Decision Criteria:** 
-- **Decision Process:** 
-- **Paper Process:** 
-- **Identify Pain:** 
-- **Champion:** 
-- **Competition:** ","MEDDPICC opportunity update"
-"/dealdesk","**Deal Desk Approval Request ({date})**
-- **Account / Opp:** [Account] ({clipboard})
-- **ARR / Term:** $[amount] | [12/24/36] mo
-- **Requested discount / terms:** {cursor}
-- **Give-get:** [multi-year prepay / case study / sign by EOM]
-- **Close date:** [date]","Deal desk discount approval request"
-"/wonhand","**Closed-Won Handoff ({date})**
-- **Customer:** [Company] | **ARR:** $[amount]
-- **Primary Champion:** [Name, email]
-- **Success Criteria:** {cursor}
-- **Contract / Order Form:** {clipboard}
-- **Target Kickoff:** [date]","Closed-won handoff to CS & Billing"
-"/lostnote","**Closed-Lost Summary ({date})**
-- **Primary Reason:** [Price / Missing feature / No decision / Competitor]
-- **Competitor (if any):** {cursor}
-- **Key Learning:** 
-- **Re-engage Date:** [YYYY-MM]","Closed-lost structured postmortem"
-"/renrisk","**Renewal Risk Alert ({date})**
-- **Account:** [Company] | **Renewal:** [date] | **ARR:** $[amount]
-- **Risk Level:** Red / Amber
-- **Driver:** {cursor}
-- **Save Plan & Owner:** ","Renewal risk escalation brief"
-"/fcast","Weekly Forecast ({date})
-- **Closed Won:** $[amount]
-- **Commit:** $[amount]
-- **Best Case:** $[amount]
-- **Top Slip Risks:** {cursor}
-- **Help Needed:** ","Weekly forecast commit update"
-"/crmclean","Hi [rep name], quick pipeline hygiene check ahead of [day]'s forecast call: [count] open opps have a past close date or empty Next Step ({clipboard}). Could you update those before [time]?","CRM hygiene nudge for stale opps"
+"/intro","Hi [first name],
+
+Great connecting about [prospect company]. Based on [their goal], I would love to run a quick 15-minute walkthrough of how [our company] handles [workflow].
+
+Pick any slot here: [calendar link] (or reply with two times and your time zone).
+
+Best,
+[your name]","Quick intro and calendar invite"
+"/inbound","Hi [first name],
+
+Thanks for reaching out to [our company]. To make our call immediately useful for [prospect company], I will tailor the demo around [use case].
+
+Here is my calendar: [calendar link]
+Feel free to forward this to anyone else joining from your team.
+
+Best,
+[your name]","Inbound demo request fast reply"
+"/checkin","Hi [first name],
+
+Checking back in on [prospect company] to see if anything else would help your team decide this week. Happy to share security docs ([security link]) or jump on a quick 10-minute Q&A.
+
+Best,
+[your name]","Gentle deal check-in"
+"/mthread","Hi [first name],
+
+Since [stakeholder role] will likely sign off on [security / budget] ahead of [target date], would it help if I sent a short 3-bullet summary you can forward to them, or looped them into our next call?
+
+Best,
+[your name]","Multi-thread champion intro ask"
+"/breakup","Hi [first name],
+
+I will pause follow-ups here so I do not crowd your inbox. If replacing [current tool] moves back up the list for [prospect company] next quarter, reply to this thread anytime and we can pick right back up.
+
+All the best,
+[your name]","Clean breakup note to reopen later"
+"/followup","Hi [first name],
+
+Thanks for walking through [prospect company]'s workflow today. Quick recap:
+- Goal: [primary goal]
+- Pricing shared: [pricing summary]
+- Next step: [agreed next step] by [date]
+- Security & ROI summary: [roi link]
+
+Reply if I missed anything.
+
+Best,
+[your name]","Post-demo follow-up and next steps"
+"/mapplan","Hi [first name],
+
+Working backward from your [renewal date] renewal deadline at [prospect company]:
+1. Pilot & import check: [pilot date]
+2. Security / procurement review: [security date] ([security link])
+3. Team rollout & cancel old renewal: [go-live date]
+
+Does this schedule look realistic on your side?
+
+Best,
+[your name]","Mutual action plan before renewal date"
+"/pilotgo","Hi [first name],
+
+Everything is ready for [prospect company]'s pilot:
+- Starter workspace: [pilot link]
+- Success check-in: [date and time zone]
+- What we are verifying: [success metric 1] and [success metric 2]
+
+Message me here anytime as teammates try it out.
+
+Best,
+[your name]","Pilot kickoff instructions"
+"/recap","Hi [first name],
+
+Here is the short recap you can forward internally at [prospect company]:
+- Recording: [recording link]
+- Problem solved: [problem]
+- Cost vs current tool: [pricing summary] (details: [roi link])
+
+Happy to answer any questions from your team.
+
+Best,
+[your name]","Send recording and executive summary"
+"/movecall","Hi [first name],
+
+Something urgent came up during our [original time] slot. I am sorry for the shift. Feel free to grab a better time here: [calendar link], or send two options that suit you.
+
+Best,
+[your name]","Reschedule call cleanly"
+"/pricing","Hi [first name],
+
+Here is how [our company] is priced for [prospect company]: [pricing summary], with zero per-seat billing surprises and annual invoicing available. You can model exact savings against your current contract here: [roi link].
+
+Happy to walk through it live: [calendar link]
+
+Best,
+[your name]","Flat team pricing summary"
+"/secfaq","Hi [first name],
+
+Here is our security, privacy, and DPA overview for [prospect company]'s IT review: [security link].
+
+Key points: minimal scopes, encrypted sync over HTTPS, and full account deletion on request. Send over your vendor questionnaire if you need us to complete one.
+
+Best,
+[your name]","Security and privacy FAQ answer"
+"/budget","Hi [first name],
+
+Totally fair during a SaaS renewal audit. Most teams who switch to [our company] do it specifically to cut an existing line item: replacing [current tool] saves [estimated savings] in Year 1 ([roi link]).
+
+Want me to send a 1-paragraph CFO comparison you can include in your renewal review?
+
+Best,
+[your name]","Response to budget freeze or renewal audit"
+"/migrate","Hi [first name],
+
+Moving off [current tool] usually takes under 15 minutes: export your existing CSV or JSON, preview every imported item before saving, and invite teammates in one link without downtime.
+
+Happy to test your export live on a quick call: [calendar link]
+
+Best,
+[your name]","Migration effort reassurance"
 "/procure","Hi [first name],
 
-Here is everything your procurement team needs to set us up as a vendor:
-- Signed W-9 & banking details: [link]
-- Standard MSA & DPA: [link]
-- Certificate of Insurance / Security overview: [link]
+Here is everything [prospect company]'s procurement team needs:
+- Security & DPA: [security link]
+- Pricing & order summary: [pricing summary]
+- Signed W-9 & banking details: attached on request
 
-Let us know your PO number once issued.
-
-Best,
-[Your name]","Procurement & vendor onboarding packet"
-"/expquote","Hi [first name],
-
-Attached is the expansion order form adding [count] seats/units co-termed through [end date] (prorated total: $[amount]). Once signed, provisioning activates immediately.
+Reply with your PO number or billing contact and we will finalize right away.
 
 Best,
-[Your name]","Multi-year expansion quote note"
-"/leadsla","Inbound hand-raiser assigned ({date} {time}): {clipboard}
-- **SLA:** First personalized touch within 15 minutes
-- **Notes:** {cursor}","Lead routing SLA reminder"
-"/acctxfer","**Account Transfer Request ({date})**
-- **Account:** [Company] ({clipboard})
-- **From:** @[old owner] -> **To:** @[new owner]
-- **Reason:** {cursor}","Territory / account transfer request"
-"/qbrsum","**QBR Summary ({date})**
-- **Usage / Adoption:** {cursor}
-- **ROI Delivered:** 
-- **Open Requests:** 
-- **Next Quarter Goals:** ","QBR executive summary note"
+[your name]","Procurement and vendor onboarding packet"
+"/meddpicc","MEDDPICC Snapshot ([prospect company]):
+- Metrics: [quantified savings or target]
+- Economic Buyer: [name and title]
+- Decision Criteria: [criteria]
+- Decision & Paper Process: [steps and legal owner]
+- Champion: [name]
+- Current Tool / Renewal Date: [competitor and date]","MEDDPICC CRM opportunity note"
+"/dealdesk","Deal Desk Request ([prospect company])
+- Plan / Term: [plan] | [12/24] months | [amount]
+- Requested terms: [discount or payment terms]
+- Give-get: [annual prepay / sign by date]
+- Target close date: [close date]","Deal desk approval request"
+"/wonhand","Closed-Won Handoff ([prospect company])
+- Plan & ARR: [amount] ([plan])
+- Primary Champion: [first name], [email]
+- Top Goals: [goal 1], [goal 2]
+- Current Tool Replacing: [competitor]
+- Target Kickoff: [kickoff date]","Closed-won handoff to CS and Billing"
+"/lostnote","Closed-Lost Summary ([prospect company])
+- Primary Reason: [Price / Timing / Feature gap / Stayed on competitor]
+- Competitor: [competitor or none]
+- Key Learning: [what mattered most]
+- Re-engage Window: [month and year]","Closed-lost structured postmortem"
+"/rencheck","Hi [first name],
+
+Your [our company] subscription for [prospect company] comes up for renewal on [renewal date]. Everything stays at [pricing summary] with no surprise seat hikes. Want to schedule 15 minutes to review team usage or add new teammates? [calendar link]
+
+Best,
+[your name]","Renewal check-in 45 days out"
