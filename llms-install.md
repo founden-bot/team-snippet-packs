@@ -29,13 +29,13 @@ This is a hosted, public, read-only Streamable HTTP MCP server. Nothing needs to
 claude mcp add --transport http slashtype https://slashtype.co/api/mcp
 ```
 
-## Install the Native Mac App (v0.3.3, Apple Notarized)
+## Install the Native Mac App (v0.3.20, Apple Notarized, 29 languages)
 
 - **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
-- **Direct Universal DMG:** `https://slashtype.co/download/Slashtype-0.3.3.dmg`
-- **GitHub Releases:** `https://github.com/founden-bot/slashtype/releases/tag/v0.3.3`
+- **Direct Universal DMG:** `https://slashtype.co/download/Slashtype.dmg`
+- **GitHub Releases:** `https://github.com/founden-bot/slashtype/releases/latest`
 - **Setapp (Membership & Single App):** `https://slashtype.co/setapp`
 
 ## Verify Connection
 
-Call `list_snippet_packs` with no arguments to confirm all 35 Mac and team snippet packs (436 shortcuts) are returned, or `check_shortcut_conflicts` to audit trigger prefixes.
+Call `list_snippet_packs` with no arguments to confirm all 36 Mac and team snippet packs (499 shortcuts) are returned, or `check_shortcut_conflicts` to audit trigger prefixes.
