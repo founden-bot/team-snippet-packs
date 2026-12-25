@@ -3,115 +3,222 @@ matches:
     replace: |-
       Hi [first name],
 
-      [Executive name] would love to connect for [30] minutes. Below are a few open windows (shown in [ET / PT / CET]):
+      [executive name] would love to connect for [30] minutes. Below are open windows shown in [guest time zone] ([home time zone] for our side):
       - [Day 1]: [Time 1] or [Time 2]
       - [Day 2]: [Time 3]
 
-      Let me know what fits your clock best and I will send the invite right over.
+      Let me know what fits your clock best and I will send the invite right away, or grab any open slot here: [calendar link]
 
       Best,
-      [Your name]
+      [your name]
     label: Multi-timezone availability offer
   - trigger: /earesch
     replace: |-
       Hi [first name],
 
-      Apologies for the shift, an urgent conflict came up during our [day/time] slot. Could we move [meeting name] to one of these times instead?
+      Apologies for the shift. An urgent conflict came up during our [day and time] slot for [meeting name]. Could we move to one of these times ([guest time zone]) instead?
       - [Option 1]
       - [Option 2]
 
-      Thank you for the flexibility!
+      You can also pick any open time here: [calendar link]. Thank you for the flexibility.
 
       Best,
-      [Your name]
+      [your name]
     label: Polite calendar reschedule request
-  - trigger: /eadecl
-    replace: |-
-      Hi [first name],
-
-      Thank you for thinking of [Executive name]. Their schedule is fully committed over the next few weeks, so they will have to pass on this one. Wishing you every success with [topic].
-
-      Best,
-      [Your name]
-    label: Graceful meeting decline
-  - trigger: /eabrief
-    replace: |-
-      **Meeting Brief ({date})**
-      - **Who:** [Name, Title, Company] ({clipboard})
-      - **Goal:** {cursor}
-      - **Context / Last Touch:** 
-      - **Key Questions / Asks:** 
-    label: Executive pre-meeting brief
-  - trigger: /eaintro
-    replace: |-
-      Hi [first name],
-
-      [Executive name] thought it would be valuable to connect you with [Other person] regarding [specific topic]. Before I make the intro, would you like me to connect you two?
-
-      Best,
-      [Your name]
-    label: Double-opt-in introduction request
-  - trigger: /eaboard
-    replace: |-
-      Hi team,
-
-      Reminder that final slides for the [date] Board meeting are due in the shared folder ([folder URL]) by [Day at Time TZ] so we can circulate the pre-read 48 hours ahead.
-
-      Thanks,
-      [Your name]
-    label: Board deck materials reminder
-  - trigger: /eatrav
-    replace: |-
-      **Travel Summary ([City], [Dates])**
-      - **Outbound:** [Airline #] | Departs [Time] -> Arrives [Time] | Conf: `[CODE]`
-      - **Hotel:** [Name, Address] | Conf: `[CODE]`
-      - **Return:** [Airline #] | Departs [Time] -> Arrives [Time]
-      - **Notes:** {cursor}
-    label: Travel itinerary card
   - trigger: /eaconf
     replace: |-
       Hi [first name],
 
-      Confirming [meeting name] for tomorrow ([date]) at [time and time zone]. Video link / location: [link or address]. Let me know if anything changes on your end.
+      Confirming [meeting name] with [executive name] for tomorrow ([day]) at [time and time zone].
+      Location / video link: [link or address]
+
+      Let me know if anything changes on your end.
 
       Best,
-      [Your name]
+      [your name]
     label: Day-before meeting confirmation
-  - trigger: /eaact
+  - trigger: /eahold
     replace: |-
-      Thanks all for joining today ({date}). Key decisions & action items:
-      - [Owner]: {cursor} (by [date])
-      - [Owner]: [task] (by [date])
+      Hi [first name],
 
-      Next check-in: [date/time].
-    label: Action items & owner recap
+      I placed a tentative calendar hold on [day] at [time and time zone] for [meeting name] while [other party] confirms their travel. I will finalize or release the hold by [deadline].
+
+      Best,
+      [your name]
+    label: Tentative hold notice
+  - trigger: /eamulti
+    replace: |-
+      Hi [first names],
+
+      Coordinating a [45]-minute call for [meeting topic] with [executive name]. Across [home time zone], [executive name] has these windows open:
+      - [Window 1]
+      - [Window 2]
+      - [Window 3]
+
+      Reply with whichever works for your principals and I will lock the invite and video link.
+
+      Best,
+      [your name]
+    label: Multi-party scheduling coordination
+  - trigger: /eadecl
+    replace: |-
+      Hi [first name],
+
+      Thank you for thinking of [executive name]. Their schedule is fully committed over the next few weeks, so they will have to pass on [topic or event] this time. Wishing you every success with it.
+
+      Best,
+      [your name]
+    label: Graceful meeting decline
+  - trigger: /eaintro
+    replace: |-
+      Hi [first name],
+
+      [executive name] thought it would be useful to connect you with [other person] ([other title]) regarding [specific topic]. Before I send the email intro, would you like me to connect you two?
+
+      Best,
+      [your name]
+    label: Double-opt-in introduction request
   - trigger: /eabio
     replace: |-
       Hi [first name],
 
-      Here are [Executive name]'s approved bio, title, and high-res headshot for the event page:
-      - Name & Title: [Name, Title, Company]
-      - Short Bio: [2-sentence bio]
-      - Headshot link: [URL]
+      Here are [executive name]'s approved bio, title, and headshot for [event name]:
+      - Name and title: [executive name], [title], [company]
+      - Short bio: [2-sentence bio]
+      - High-res headshot: [headshot link]
+
+      Let me know if your AV or press team needs anything else.
 
       Best,
-      [Your name]
-    label: Conference speaker bio & headshot
+      [your name]
+    label: Conference speaker bio and headshot
+  - trigger: /eapress
+    replace: |-
+      Hi [first name],
+
+      Thanks for reaching out to [executive name] about [show or publication]. To help us review quickly, could you share:
+      1. The main topic and angle
+      2. Recording format, length, and deadline
+      3. Expected publication date
+
+      I will review with [executive name] and follow up by [day].
+
+      Best,
+      [your name]
+    label: Press or podcast inquiry triage
+  - trigger: /eavendor
+    replace: |-
+      Hi [first name],
+
+      Thanks for the note for [executive name]. We are not evaluating new [category] vendors this quarter, so I will keep your details on file and reach out if our team opens a review.
+
+      Best,
+      [your name]
+    label: Vendor sales pitch polite redirect
+  - trigger: /eabrief
+    replace: |-
+      Meeting Brief ([day])
+      - Who: [name, title, company] ([profile link])
+      - Goal: [desired outcome]
+      - Context / last touch: [prior meeting or email]
+      - Key questions or asks: [top 2 points]
+      - Follow-up owner: [owner]
+    label: Executive pre-meeting brief
+  - trigger: /eatrav
+    replace: |-
+      Travel Summary ([city], [dates])
+      - Outbound: [airline and flight] | Departs [time] -> Arrives [time] | Conf: [code]
+      - Hotel: [hotel name and address] | Conf: [code]
+      - Ground transport: [car service or transit]
+      - Return: [airline and flight] | Departs [time] -> Arrives [time]
+      - Notes: [key contacts or reminders]
+    label: Travel itinerary card
   - trigger: /eavisit
     replace: |-
       Hi [first name],
 
-      Looking forward to hosting you at our office ([full address]). Check in with building security in the lobby with photo ID and ask for [Name] on floor [X]. Nearest transit/parking: [details].
+      Looking forward to hosting you at [company] ([office address]) on [day] at [time]. Please check in with lobby security with a photo ID and ask for [your name] on floor [floor]. Nearest transit / parking: [transit or garage].
+
+      Call or text [phone or reception] if you need anything on arrival.
 
       Best,
-      [Your name]
+      [your name]
     label: Office visitor arrival details
+  - trigger: /eaagenda
+    replace: |-
+      Hi [first name],
+
+      Ahead of [executive name]'s [meeting name] on [day], could you send a 3-bullet agenda and any pre-read links by [cutoff day and time]? That helps us make the most of the [length] slot.
+
+      Thanks,
+      [your name]
+    label: Pre-meeting agenda request
+  - trigger: /eadinner
+    replace: |-
+      Hi [first name],
+
+      Confirming dinner with [executive name] on [day] at [time].
+      - Restaurant: [restaurant name]
+      - Address: [restaurant address]
+      - Reservation under: [name on table]
+
+      Please let me know if you have any dietary preferences or timing updates.
+
+      Best,
+      [your name]
+    label: Executive dinner or hospitality reservation
+  - trigger: /eaboard
+    replace: |-
+      Hi team,
+
+      Reminder that final slides for the [board date] Board meeting are due in [folder link] by [deadline day and time] ([home time zone]) so we can circulate the full pre-read packet 48 hours ahead.
+
+      Let me know if you need help formatting charts or metrics.
+
+      Thanks,
+      [your name]
+    label: Board deck materials reminder
+  - trigger: /eaact
+    replace: |-
+      Thanks everyone for joining [meeting name] today ([day]). Key decisions and owners:
+      - [owner 1]: [action 1] (by [date 1])
+      - [owner 2]: [action 2] (by [date 2])
+      - Open question: [open item]
+
+      Next check-in: [next date and time].
+    label: Action items and owner recap
   - trigger: /eaexp
     replace: |-
       Hi Finance,
 
-      Attached are receipts for [Executive name]'s [Month] corporate card statement (total: $[amount]). All travel and client meals are tagged with business purpose.
+      Attached are the receipts for [executive name]'s [month] corporate card statement (total: [amount]). All travel, client meals, and subscriptions are tagged with business purpose and attendees.
+
+      Let me know if any line item needs extra detail.
 
       Best,
-      [Your name]
-    label: Expense & receipt batch cover note
+      [your name]
+    label: Expense and receipt batch cover note
+  - trigger: /eaoffsite
+    replace: |-
+      Hi team,
+
+      Logistics for the [company] offsite ([dates] in [city]):
+      - Hotel: [hotel name and address]
+      - Kickoff session: [day and time] in [room]
+      - Flight booking deadline: [deadline]
+      - Expense cap / policy: [policy link]
+
+      Reply with your arrival time and dietary preferences by [reply deadline].
+
+      Best,
+      [your name]
+    label: Team offsite logistics note
+  - trigger: /eagift
+    replace: |-
+      Hi [first name],
+
+      [executive name] loved speaking with you at [event or meeting] and would like to send a small thank-you from [company]. What is the best shipping address for you this week?
+
+      Best,
+      [your name]
+    label: Client or speaker thank-you and gift note
