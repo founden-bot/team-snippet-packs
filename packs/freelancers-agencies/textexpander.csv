@@ -1,91 +1,154 @@
 abbreviation,snippet,label
-"/kickoff","Hi [first name],
+"/leadq","Hi [first name],
 
-Excited to get started on [project]. Here is everything we need for week one:
-- Shared folder / workspace: [link]
-- Kickoff call: [date and time zone]
-- Assets needed from your side: {cursor}
+Thanks for reaching out to [agency]. To make our first call productive, could you share a quick line on:
+1. What you want to build or improve
+2. Your target launch date
+3. Rough budget range
 
-I will send a brief progress update every [Friday] so you always know where things stand.
-
-Best,
-[Your name]","Project kickoff welcome"
-"/wkupd","Hi [first name],
-
-Weekly update for [project] ({date}):
-- Completed this week: {cursor}
-- Up next week:
-- Needed from your side:
-- Timeline status: On track for [milestone date]
+Once I have those, feel free to grab a slot here: [calendar link].
 
 Best,
-[Your name]","Weekly client status update"
-"/scope","Hi [first name],
+[your name]","Discovery lead intake questions"
+"/propfol","Hi [first name],
 
-Happy to add [new request] to the project. Because it sits outside our original [SOW / milestone] scope, here are two clean options:
-1. Add it as a separate change order for [amount] (+[days] to the timeline)
-2. Swap it in place of [existing deliverable] to keep budget and dates unchanged
-
-Let me know which you prefer and I will adjust the plan.
+Checking in on the proposal [agency] sent on [day] for [project]. Happy to clarify timeline, deliverables, or trim phase one to fit an earlier start date. Book 15 minutes anytime: [calendar link].
 
 Best,
-[Your name]","Polite scope change order"
-"/inv7","Hi [first name],
-
-Quick nudge on invoice #[number] ([amount], due [due date]). Resending the link here in case it got buried: [invoice link]. Let me know if AP needs anything else from my side.
-
-Best,
-[Your name]","Gentle invoice reminder (7 days)"
-"/inv14","Hi [first name],
-
-Following up on invoice #[number] for [amount], which is now [days] days past due (original due date [due date]). Could you confirm the scheduled payment date with your billing team? Invoice link: [invoice link].
-
-Thanks,
-[Your name]","Firm invoice follow-up (14+ days)"
+[your name]","Proposal follow-up"
 "/deposit","Hi [first name],
 
-Attached is the signed scope and the [50%] deposit invoice ([invoice link]). As soon as the deposit clears, I will lock [start date] on my calendar and kick off.
+Attached is the signed scope and the [50%] kickoff deposit invoice ([invoice link]). As soon as the deposit clears, [agency] locks [start date] on the production schedule and starts onboarding.
+
+Billing questions can always go to [billing email].
 
 Best,
-[Your name]","Deposit invoice before starting"
-"/testim","Hi [first name],
+[your name]","Deposit invoice before locking dates"
+"/kickoff","Hi [first name],
 
-It was a pleasure shipping [project] with you. If you are happy with how it turned out, would you be open to sharing 2 or 3 sentences I can quote on my site (what problem we solved and the result)?
+Excited to kick off [project] with you. Here is everything for week one:
+- Shared workspace & docs: [workspace link]
+- Kickoff call: [date and time zone]
+- Access & assets needed from your side: [items needed]
 
-Thank you!
-[Your name]","Testimonial request"
+You will receive a concise status update every [update day] so you always know where milestones stand.
+
+Best,
+[your name] ([agency])","Project kickoff welcome"
+"/assets","Hi [first name],
+
+Quick reminder on the remaining items needed to stay on schedule for [milestone date]:
+- [item 1]
+- [item 2]
+
+Drop them into [workspace link] when ready. If anything takes longer than [day], let me know so we can adjust the timeline cleanly.
+
+Best,
+[your name]","Asset and access checklist nudge"
+"/wkupd","Hi [first name],
+
+Weekly update for [project] ([date]):
+- Completed this week: [completed items]
+- Up next week: [next items]
+- Decisions or feedback needed from you: [client items]
+- Timeline: [On track / Adjusted] for [milestone date]
+
+Best,
+[your name]","Weekly client status update"
+"/revreq","Hi [first name],
+
+[deliverable] is ready for your review here: [review link]
+
+To keep us on track for [milestone date], please consolidate all stakeholder comments in one pass by [feedback deadline]. Let me know if a 15-minute walkthrough helps: [calendar link].
+
+Best,
+[your name]","Request structured client feedback"
+"/mtgsum","Hi [first name],
+
+Quick summary from today's [project] sync:
+- Decisions confirmed: [decisions]
+- [agency] next actions: [our actions] (by [date])
+- Your team's actions: [client actions] (by [date])
+
+Reply if I missed any detail.
+
+Best,
+[your name]","Meeting notes and action items recap"
+"/slipnote","Hi [first name],
+
+Flagging a quick schedule note for [project]: since [pending approval or asset] is still open, our target delivery for [milestone] shifts by [days] days to [new date]. Once we receive it, we resume immediately.
+
+Best,
+[your name]","Timeline shift heads-up due to delayed input"
+"/ooonote","Quick heads-up: I will be out of office from [start date] through [end date]. All deliverables due before then will be sent by [date]. For anything urgent while I am away, [backup name] at [agency] has full context on [project].","Out-of-office and backup contact notice"
+"/scope","Hi [first name],
+
+Happy to add [new request] to [project]. Because it sits outside our signed [SOW / retainer] scope, here are two clean options:
+1. Add it as a change order for [amount] (+[days] days to the timeline)
+2. Swap it in place of [existing deliverable] to keep budget and launch date unchanged
+
+Let me know which option you prefer and I will update the plan.
+
+Best,
+[your name]","Polite scope change order"
+"/hours80","Hi [first name],
+
+Quick retainer check for [month]: we have used [used hours] of your [total hours] monthly hours ([remaining hours] remaining). Here is how we recommend spending the remaining time before month-end: [priority list].
+
+Let me know if you want to keep to the cap or approve extra hours at [hourly rate].
+
+Best,
+[your name]","Retainer hours utilization alert (80%)"
+"/inv7","Hi [first name],
+
+Quick nudge on invoice #[number] ([amount], due [due date]). Resending the link here in case it got buried: [invoice link]. Let [billing email] know if AP needs anything else from [agency].
+
+Best,
+[your name]","Gentle invoice reminder (7 days)"
+"/inv14","Hi [first name],
+
+Following up on invoice #[number] for [amount], which is now [days] days past due (original due date [due date]). Could you confirm the scheduled payment date with your finance team and copy [billing email]? Invoice link: [invoice link].
+
+Thanks,
+[your name]","Firm invoice follow-up (14+ days)"
+"/invpause","Hi [first name],
+
+Invoice #[number] ([amount]) is now [days] days past due. Per our agreement, [agency] pauses active work on [project] until payment clears ([invoice link]). Reply to [billing email] with confirmation and we will restart right away.
+
+Best,
+[your name]","Pause work notice on overdue balance"
+"/launchok","Hi [first name],
+
+[project] passed our internal QA checklist on staging ([staging link]). Reply with a quick 'approved to launch' and we will push live on [launch date and time zone].
+
+Best,
+[your name]","Pre-launch QA and sign-off request"
 "/handoff","Hi [first name],
 
 Everything for [project] is now live and handed over:
-- Final deliverables / repo: [link]
-- Admin logins / documentation: [link]
-- Bug-fix warranty window: [30 days through date]
+- Final deliverables & repository: [deliverables link]
+- Admin credentials & runbook: [docs link]
+- Included bug-fix support window: [warranty window]
 
 Thanks again for a great collaboration.
 
 Best,
-[Your name]","Project handoff summary"
+[your name] ([agency])","Project handoff summary"
 "/retainer","Hi [first name],
 
-Our current retainer runs through [date]. Here is what we shipped over the last cycle: {cursor}. Would you like to roll into [next month / quarter] under the same terms?
+Our current [agency] retainer runs through [end date]. Over this cycle we shipped [key outcomes]. Would you like to roll into [next quarter / month] on the same terms, or hop on a 15-minute planning call? [calendar link]
 
 Best,
-[Your name]","Retainer renewal check-in"
-"/propfol","Hi [first name],
+[your name]","Retainer renewal check-in"
+"/testim","Hi [first name],
 
-Checking in on the proposal I sent over on [day] for [project]. Happy to clarify timeline, deliverables, or trim scope to fit a smaller first phase if helpful.
+It was a pleasure shipping [project] with you. If you are happy with the result, would you be open to sharing 2 or 3 sentences [agency] can quote (what problem we solved and the outcome)?
 
-Best,
-[Your name]","Proposal follow-up"
-"/ooonote","Quick heads-up: I will be out of office from [start date] through [end date] with limited email access. Any deliverables due before then will be sent by [date], and I will pick back up on [return date].","Out-of-office heads-up"
-"/leadq","Hi [first name],
+Thank you,
+[your name]","Client testimonial request"
+"/refask","Hi [first name],
 
-Thanks for reaching out! To make our first call productive, could you share a quick line on:
-1. What you want to build or improve
-2. Target launch window
-3. Rough budget range
-
-Once I see those, I will send a few times to talk.
+Really appreciate the kind words on [project]. [agency] has room for one new [service type] engagement starting [month]. If another founder or team lead in your circle needs help with [problem], an intro would mean a lot.
 
 Best,
-[Your name]","Discovery lead intake questions"
+[your name]","Warm referral ask"
