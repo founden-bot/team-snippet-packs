@@ -3,146 +3,224 @@ matches:
     replace: |-
       Hi [first name],
 
-      I saw your work on [specific project or repo] at [company]. We are hiring a [role] at [hiring company] ([location / remote], comp band [range]) to own [concrete problem].
+      I'm writing because of [something specific they did]. I'm hiring a [role] at [company] ([location], [pay range]), and the first thing they'd work on is [first project].
 
-      Open to a quick 15-minute chat next week to see if it is even worth exploring?
+      Would a 15-minute call be worth it to you? A one-word no is fine too.
 
-      Best,
-      [Your name]
-    label: Passive engineer outreach
-  - trigger: /rping
+      [your name]
+    label: First message to someone who isn't looking
+  - trigger: /connect
+    replace: Hi [first name], I hire for [company] and liked [something specific]. We're looking for a [role]. Can I send you the details? [your name]
+    label: Note with a connection request
+  - trigger: /nudge
     replace: |-
       Hi [first name],
 
-      Floating this back up in case last week was busy. Still happy to share the engineering spec and comp range for the [role] role if you are curious, even if timing is later this year.
+      One thing I left out last time: [one new detail, such as who they'd report to].
 
-      Best,
-      [Your name]
-    label: Short follow-up bump
+      The [role] role is still open and pays [pay range]. Is it worth a short call, or is this a bad moment?
+
+      [your name]
+    label: Follow-up with one new detail
+  - trigger: /lastnote
+    replace: |-
+      Hi [first name],
+
+      I'll leave it here so I don't fill your inbox. If the [role] role or a move in general gets interesting later, reply to this message and I'll pick it up from there.
+
+      All the best,
+      [your name]
+    label: Last message
+  - trigger: /whoelse
+    replace: |-
+      Hi [first name],
+
+      Thanks for the quick answer, that makes sense.
+
+      Is there someone you've worked with who'd be good at this? It's a [role] at [company], [location], [pay range]. A name is enough, and I'll only say it came from you if you're happy with that.
+
+      [your name]
+    label: Ask who else would fit
   - trigger: /screen
     replace: |-
       Hi [first name],
 
-      Great to hear from you. Let us set up a 25-minute intro call to walk through the team, roadmap, and what you are looking for next.
+      Good to hear from you. The next step is a 20-minute call: I'll tell you about the team and the [role] role, and you tell me what you want next.
 
-      Grab any time that fits your clock here: [scheduling link], or reply with two windows in your time zone.
+      Pick a time here: [scheduling link]
+      If none of them work, send me two times and your time zone.
 
-      Best,
-      [Your name]
-    label: Intro screen invite
+      [your name]
+    label: Invite to a first call
+  - trigger: /times
+    replace: |-
+      Hi [first name],
+
+      The next step is a [length] interview with [interviewer]. Could you send me three times that suit you between [first day] and [last day], with your time zone? I'll confirm one of them by email.
+
+      [your name]
+    label: Ask for times
+  - trigger: /confirm
+    replace: |-
+      Hi [first name],
+
+      Your interview for the [role] role is confirmed.
+
+      When: [day, time and time zone]
+      With: [interviewer and their job]
+      Where: [meeting link or address]
+      How long: [length]
+
+      If something comes up, reply here and we'll move it.
+
+      [your name]
+    label: Interview confirmation
+  - trigger: /resched
+    replace: |-
+      Hi [first name],
+
+      I have to move our call on [day]. I'm sorry for the trouble.
+
+      Would [new time] or [second new time] work? You can also pick any other time here: [scheduling link]
+
+      [your name]
+    label: Move an interview
   - trigger: /prep
     replace: |-
       Hi [first name],
 
-      Here is what to expect in your [duration]-minute technical session with [interviewer names] on [date and time zone]:
-      - Format: [live pairing / architecture discussion / debugging]
-      - Focus areas: [topics]
-      - No trick whiteboard puzzles; feel free to use docs and your own editor.
+      Here's what to expect on [day]:
 
-      Let me know if you have any questions ahead of time.
+      - You'll speak with [interviewer], who [what they do on the team].
+      - It takes [length] and covers [topics].
+      - It helps to have [one useful example] ready. There's no need to prepare [what they can skip].
 
-      Best,
-      [Your name]
-    label: Technical interview prep guide
-  - trigger: /takehome
-    replace: |-
-      Hi [first name],
+      Any questions before then, just reply.
 
-      Here is the take-home prompt we discussed: [link]. Please cap your time at [hours] hours; we care far more about clear tradeoffs and readable code than polish.
-
-      Send back a repo link or zip whenever you are ready (target [target date]).
-
-      Best,
-      [Your name]
-    label: Take-home exercise instructions
-  - trigger: /onsite
-    replace: |-
-      Hi [first name],
-
-      Your final interview loop is confirmed for [date]:
-      - [Time 1]: [Interviewer 1] ([topic])
-      - [Time 2]: [Interviewer 2] ([topic])
-      - [Time 3]: [Hiring Manager] ([topic])
-
-      Video link for all sessions: [meeting link]. Looking forward to it.
-
-      Best,
-      [Your name]
-    label: Final loop confirmation
-  - trigger: /reject
-    replace: |-
-      Hi [first name],
-
-      Thank you for spending time with our team for the [role] role. After reviewing the full loop, we have decided to move forward with another candidate whose background aligns more closely with [specific need].
-
-      I appreciate your effort throughout the process and would be glad to stay in touch for future roles.
-
-      Best,
-      [Your name]
-    label: Post-interview decline with respect
+      [your name]
+    label: What to expect in the interview
   - trigger: /comp
     replace: |-
       Hi [first name],
 
-      For full transparency upfront: the base salary band for this [role] role is [base range], plus [equity / bonus details], [benefits highlight]. Does that line up with what you are targeting?
+      Good question to ask now. The range for the [role] role is [pay range], plus [bonus, equity or benefits]. Where someone lands in it depends on [what decides it].
 
-      Best,
-      [Your name]
-    label: Compensation range transparency
+      Is that in line with what you're looking for?
+
+      [your name]
+    label: Answer about pay
+  - trigger: /nonews
+    replace: |-
+      Hi [first name],
+
+      There's no decision yet, and I didn't want you to wonder. We're still waiting for [what is still open].
+
+      I expect to know more by [day] and will write to you then either way.
+
+      [your name]
+    label: No decision yet
+  - trigger: /intake
+    replace: |-
+      [role], intake with [hiring manager]
+
+      Why the role is open: [new role or replacement]
+      What they must get done in six months: [first results]
+      Must have: [what they can't do the job without]
+      Can be learned here: [what is only nice to have]
+      Pay range: [pay range]
+      Location: [location]
+      Interviews, and who runs each: [steps]
+      Who decides, and within how many days: [name and days]
+    label: Questions for a new role
   - trigger: /hmbrief
     replace: |-
-      Candidate: [Name] ({clipboard})
-      Role: [Role]
-      Current: [Title] at [Company]
-      Highlights:
-      - [Strength 1]
-      - [Strength 2]
-      Comp target: [Target]
-      Notice / timeline: [Timeline]
-      Recommendation: [Advance to screen / Hold]
-    label: Hiring manager candidate brief
+      [candidate name] for [role]
+
+      Now: [current job and company]
+      Profile: [link]
+      Why I'm sending them: [what they did that matches the must-haves]
+      What I'd still ask: [what the first call left open]
+      Pay they're looking for: [their number]
+      Can start: [notice period]
+
+      Shall I book the first interview? A yes or no by [day] would help.
+    label: Introduce a candidate to the hiring manager
+  - trigger: /debrief
+    replace: |-
+      Hi [hiring manager],
+
+      How was [candidate name] on [day]? Three short answers are enough:
+
+      1. Would you hire them, and how sure are you?
+      2. What did they say or do that shows it?
+      3. What would you still want to check?
+
+      I'd like to give them an answer by [answer day].
+
+      [your name]
+    label: Ask for interview feedback
+  - trigger: /passcv
+    replace: |-
+      Hi [first name],
+
+      Thank you for applying for the [role] role at [company]. We won't be taking your application further. We're going ahead with people who have more experience in [the requirement that decided it].
+
+      Thank you for the time you put into it, and good luck with your search.
+
+      [your name]
+    label: No after an application
+  - trigger: /reject
+    replace: |-
+      Hi [first name],
+
+      Thank you for the time you gave us for the [role] role. We've decided to go with someone else.
+
+      What the team liked: [a real strength]
+      What decided it: [the job-related reason]
+
+      If you'd like to talk it through, I'm happy to call.
+
+      [your name]
+    label: No after interviews
   - trigger: /offer
     replace: |-
       Hi [first name],
 
-      The team loved speaking with you and we have exciting news to share. Do you have 20 minutes today or tomorrow to walk through our formal offer details together?
+      Good news: the team would like you to join [company] as [role].
 
-      Best,
-      [Your name]
-    label: Offer call scheduling
-  - trigger: /refthx
-    replace: |-
-      Hi [referrer name],
+      Pay: [salary and bonus]
+      Start date: [start date]
+      Location: [location]
+      You'd report to: [manager]
 
-      Thank you for introducing [candidate name] for the [role] opening. I have reached out to them today and will keep you posted as they move through the process.
+      The written offer is attached. Shall we go through it together on [day]? I'd like to hear your questions before you decide, and an answer by [answer day] would be great.
 
-      Best,
-      [Your name]
-    label: Referral thank-you
-  - trigger: /avail
-    replace: |-
-      Hi [first name],
-
-      Could you send 3 or 4 windows over the next few days when you are free for a [duration]-minute call, along with your time zone?
-
-      Best,
-      [Your name]
-    label: Request candidate availability
+      [your name]
+    label: Offer
   - trigger: /refchk
     replace: |-
       Hi [reference name],
 
-      [Candidate name] listed you as a reference for our [role] position at [company]. Would you have 15 minutes this week for a quick confidential call about working together?
+      [candidate name] gave me your name as someone who worked closely with them. We're considering them for a [role] role at [company].
 
-      Best,
-      [Your name]
-    label: Reference check request
+      Could you spare 10 minutes this week? I'd ask:
+
+      1. What did you work on together?
+      2. What are they better at than most people?
+      3. What should their next manager help them with?
+      4. Would you work with them again?
+
+      Answering by email is fine too.
+
+      [your name]
+    label: Reference request
   - trigger: /keepwarm
     replace: |-
       Hi [first name],
 
-      Totally understand the timing is not right today. Mind if I check back in around [month] once [project / milestone] wraps up? Wishing you a great quarter.
+      We spoke in [month], and you said you'd look again once [what had to change]. So here I am.
 
-      Best,
-      [Your name]
-    label: Keep warm for future roles
+      I'm hiring a [role] at [company], [location], [pay range]. Would you like to hear more?
+
+      [your name]
+    label: Write again when the time is right
