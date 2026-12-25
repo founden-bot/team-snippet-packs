@@ -1,75 +1,87 @@
 matches:
   - trigger: /thcbt
     replace: |-
-      **CBT Session Note ({date})**
-      - **Modality / Length:** Individual psychotherapy, 53 min (90837)
-      - **Presenting focus:** {cursor}
-      - **Cognitive / behavioral interventions:** Identified automatic thoughts, examined evidence, practiced reframing.
-      - **Client response:** Engaged, demonstrated insight.
-      - **Homework / Plan:** Continue thought log; return in 1 week.
+      CBT Session Note ({date})
+      - Modality / Length: Individual psychotherapy, [length and CPT code]
+      - Presenting focus: [presenting focus]
+      - Cognitive / behavioral interventions: [interventions used]
+      - Client response: [client response]
+      - Homework / Plan: [homework]; return in [return interval].
     label: CBT progress note structure
   - trigger: /thdbt
     replace: |-
-      **DBT Session Note ({date})**
-      - **Diary card review:** {cursor}
-      - **Skill module practiced:** [Mindfulness / Distress Tolerance / Emotion Regulation / Interpersonal Effectiveness]
-      - **Behavioral chain analysis:** Completed for target behavior.
-      - **Plan:** Practice assigned skill daily; review diary card next session.
+      DBT Session Note ({date})
+      - Diary card review: [diary card summary]
+      - Skill module practiced: [module practiced]
+      - Behavioral chain analysis: [completed or not indicated]
+      - Plan: [skill practice and next review]
     label: DBT skills session note
   - trigger: /thtele
-    replace: "**Telehealth Verification ({date}, {time}):** Session conducted via HIPAA-compliant synchronous video. Client identity and physical location verified at start of session; emergency contact on file confirmed. Client verbally consented to telehealth format and confirmed private setting."
+    replace: |-
+      Telehealth Verification ({date}, {time}):
+      - Platform: [video platform]
+      - Identity and physical location at session start: [location verified]
+      - Emergency contact confirmation: [confirmation status]
+      - Verbal consent and private setting: [consent status]
     label: Telehealth verification & consent block
   - trigger: /thrisk
-    replace: "**Risk Assessment ({date}):** Client denies suicidal ideation, plan, or intent; denies homicidal ideation; denies self-harm urges. Protective factors reviewed ({cursor}). Crisis resources (988) confirmed; overall acute risk assessed as low."
-    label: Suicide & safety risk assessment (negative)
+    replace: |-
+      Risk Assessment ({date}):
+      - Suicidal ideation, plan, or intent: [state findings]
+      - Homicidal ideation: [state findings]
+      - Self-harm urges or behavior: [state findings]
+      - Protective factors: [protective factors]
+      - Crisis resources reviewed: [resources confirmed]
+      - Clinical risk level and follow-up: [level and plan]
+    label: Suicide & safety risk assessment
   - trigger: /thmse
-    replace: "**MSE:** Oriented x4; neat appearance; cooperative behavior; normal speech rate/tone; euthymic/appropriate affect; linear, goal-directed thought process; denies AVH/delusions; intact memory and attention; fair-to-good insight and judgment. Notes: {cursor}"
-    label: Mental status exam (within normal limits)
+    replace: "MSE ({date}): Orientation: [orientation]. Appearance: [appearance]. Behavior: [behavior]. Speech: [speech]. Mood and affect: [mood and affect]. Thought process: [thought process]. Perceptual findings: [perceptions]. Memory and attention: [cognition]. Insight and judgment: [insight and judgment]. Notes: [additional observations]"
+    label: Mental status exam
   - trigger: /themdr
     replace: |-
-      **EMDR Session ({date})**
-      - **Phase:** [3-7 Reprocessing / 8 Re-evaluation]
-      - **Target memory / NC / PC:** {cursor}
-      - **SUDs:** Start [ ] -> End [ ] | **VoC:** Start [ ] -> End [ ]
-      - **Closure:** Container / safe-calm place exercise completed; client grounded prior to ending.
+      EMDR Session ({date})
+      - Phase: [EMDR phase]
+      - Target memory / NC / PC: [target and cognitions]
+      - SUDs: Start [start SUD] to End [end SUD] | VoC: Start [start VoC] to End [end VoC]
+      - Closure and grounding: [closure exercise and client state at end]
     label: EMDR reprocessing session template
   - trigger: /thintk
     replace: |-
-      **Diagnostic Intake ({date}, CPT 90791)**
-      - **Chief complaint:** {cursor}
-      - **History of present illness:** 
-      - **Prior treatment / meds:** 
-      - **Medical & substance history:** 
-      - **Strengths & supports:** 
-      - **Clinical formulation & treatment goals:** 
+      Diagnostic Intake ({date}, CPT [code])
+      - Chief complaint: [chief complaint]
+      - History of present illness: [history]
+      - Prior treatment / meds: [prior care and meds]
+      - Medical & substance history: [relevant history]
+      - Strengths & supports: [supports]
+      - Clinical formulation & treatment goals: [formulation and goals]
     label: Biopsychosocial intake header
   - trigger: /thtx
     replace: |-
-      **Treatment Plan Review ({date})**
-      - **Primary goal:** {cursor}
-      - **Measurable objective:** 
-      - **Progress rating:** [Steady progress / Partial / Modified]
-      - **Medical necessity:** Continued weekly psychotherapy warranted to sustain symptom reduction and functional gains.
+      Treatment Plan Review ({date})
+      - Primary goal: [primary goal]
+      - Measurable objective: [measurable objective]
+      - Progress rating: [progress status]
+      - Medical necessity rationale: [rationale for continued care or step-down]
     label: Treatment plan 90-day review
   - trigger: /thcoup
     replace: |-
-      **Conjoint Session Note ({date}, 90847)**
-      - **Participants present:** [Client + Partner/Family]
-      - **Relational focus:** {cursor}
-      - **Interventions:** Facilitated structured communication, de-escalation, and reflective listening.
-      - **Plan:** Practice daily 10-minute check-in; next session [Date].
+      Conjoint Session Note ({date}, [CPT code])
+      - Participants present: [participants]
+      - Relational focus: [session focus]
+      - Interventions used: [interventions applied]
+      - Plan: [between-session practice and next date]
     label: Couples / family therapy note (90847)
   - trigger: /thns
-    replace: "**Missed Appointment Note ({date}, {time}):** Client did not attend scheduled session (waited 15 minutes; outreach attempted via secure portal/phone). Late cancellation/no-show policy applied per signed intake agreement. Next appointment: {cursor}"
+    replace: "Missed Appointment Note ({date}, {time}): Client did not attend scheduled [time] session. Outreach attempted: [outreach time and method]. Policy applied: [per signed intake agreement]. Next appointment: [follow-up status]"
     label: No-show / late cancellation documentation
   - trigger: /throi
-    replace: "**Care Coordination ({date}):** Valid signed Release of Information on file. Communicated with [PCP / Psychiatrist / School] regarding treatment progress and coordination of care. Summary: {cursor}"
+    replace: "Care Coordination ({date}): Signed ROI on file: [yes and date]. Communicated with [provider or role] regarding [topic]. Summary: [summary and follow-up]"
     label: Care coordination / ROI contact log
   - trigger: /thdc
     replace: |-
-      **Discharge Summary ({date})**
-      - **Reason for discharge:** [Goals met / Mutual termination / Referral]
-      - **Summary of progress:** {cursor}
-      - **Relapse prevention & aftercare plan:** Reviewed warning signs, coping tools, and crisis numbers.
-      - **Status:** Closed in good standing; welcome to return as needed.
+      Discharge Summary ({date})
+      - Reason for discharge: [reason]
+      - Summary of progress: [progress summary]
+      - Aftercare plan and referrals: [aftercare and crisis resources provided]
+      - Discharge status: [status and re-entry options]
     label: Discharge & termination summary
