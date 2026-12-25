@@ -1,77 +1,102 @@
 [
   {
-    "name": "Acknowledge a ticket",
-    "text": "Hi [first name],\n\nThanks for flagging this. I am looking into [issue] now and will update you by [time and time zone].\n\nBest,\n[Your name]",
-    "keyword": "/ack"
+    "name": "Acknowledge a new ticket",
+    "text": "Hi [first name],\n\nThanks for flagging this. I am looking into [issue] now and will update you by [time and time zone].\n\nBest,\n[your name] ([company] Support)",
+    "keyword": "/received"
   },
   {
-    "name": "Request reproduction steps",
-    "text": "Hi [first name],\n\nTo narrow this down quickly, could you share:\n1. What you were doing right before [issue] happened\n2. The exact error message or screenshot (with passwords or private tokens hidden)\n3. Your macOS / browser version\n\nThanks,\n[Your name]",
-    "keyword": "/repro"
+    "name": "Request repro steps and error text",
+    "text": "Hi [first name],\n\nTo narrow down [issue] quickly, could you share:\n1. The exact steps right before it happened\n2. Any error text or screenshot you saw\n3. Your browser or app version\n\nPlease remove any passwords or private keys before sending.\n\nBest,\n[your name]",
+    "keyword": "/details"
   },
   {
-    "name": "Share a status update",
-    "text": "Hi [first name],\n\nQuick update on [issue]: we have confirmed [finding]. Next step is [next step], and I will follow up again by [time and time zone].\n\nBest,\n[Your name]",
-    "keyword": "/upd"
+    "name": "Share an active progress update",
+    "text": "Hi [first name],\n\nQuick update on [issue]: [what we confirmed so far]. My next step is [next step], and I will check back in by [time and time zone].\n\nBest,\n[your name]",
+    "keyword": "/update"
   },
   {
-    "name": "Confirm a bug fix",
-    "text": "Hi [first name],\n\nWe shipped a fix for [issue] today ({date}). Could you try [verification step] and let me know if everything looks good on your end?\n\nBest,\n[Your name]",
-    "keyword": "/fixed"
+    "name": "Confirm a fix and ask for verification",
+    "text": "Hi [first name],\n\nWe updated [what changed] on your account. Could you try [step to confirm] and let me know if [issue] is cleared? Reply here anytime if anything still looks off.\n\nBest,\n[your name]",
+    "keyword": "/resolved"
   },
   {
-    "name": "Confirm a refund",
-    "text": "Hi [first name],\n\nI have issued a full refund of [amount] back to your original payment method. Most banks post refunds within 5 to 10 business days. Receipt reference: [reference].\n\nBest,\n[Your name]",
-    "keyword": "/refund"
+    "name": "Gentle bump before auto-closing",
+    "text": "Hi [first name],\n\nChecking in on [issue] to see if you still need a hand. I will mark this thread closed on [day] to keep your queue tidy, and replying here reopens it right away.\n\nBest,\n[your name]",
+    "keyword": "/closecheck"
   },
   {
-    "name": "Escalate to engineering",
-    "text": "Hi [first name],\n\nI have escalated this to our engineering team with your logs and account context (internal ticket #[id]). I own this thread and will update you as soon as they report back, no later than [time and time zone].\n\nBest,\n[Your name]",
-    "keyword": "/escalate"
+    "name": "Share relevant help article and steps",
+    "text": "Hi [first name],\n\nHere are the exact steps for [task]:\n1. [Step one]\n2. [Step two]\n3. [Step three]\n\nFull walkthrough: [help link]\nReply here if any step looks different on your screen.\n\nBest,\n[your name]",
+    "keyword": "/docguide"
   },
   {
-    "name": "Update billing details",
-    "text": "Hi [first name],\n\nYou can update your card, download past invoices, or change your billing email anytime from your billing portal here: [portal link]. Let me know if you need an updated PDF invoice with VAT or PO details.\n\nBest,\n[Your name]",
-    "keyword": "/billing"
+    "name": "Clear cache and test in a private window",
+    "text": "Hi [first name],\n\nCould you try signing in once from a private or incognito browser window to rule out a cached session or browser extension? If it works there, clearing cookies for [company] will fix it in your main window.\n\nLet me know what you see.\n\nBest,\n[your name]",
+    "keyword": "/cachechk"
   },
   {
-    "name": "Confirm cancellation",
-    "text": "Hi [first name],\n\nYour subscription is cancelled and will not renew. You will keep full access through [period end date], and no further charges will be made. If you ever decide to come back, your settings can be restored anytime.\n\nBest,\n[Your name]",
+    "name": "Sign-in or SSO troubleshooting",
+    "text": "Hi [first name],\n\nI checked the sign-in settings for [email]. Please confirm:\n- You are signing in with the exact address [email]\n- Your workspace uses [password / SSO provider]\n- Any spam filter is not holding emails from [company]\n\nReply with the exact message on screen and I will unblock access right away.\n\nBest,\n[your name]",
+    "keyword": "/ssohelp"
+  },
+  {
+    "name": "Known bug with temporary workaround",
+    "text": "Hi [first name],\n\nYou hit a confirmed bug with [feature] (tracking ref [ticket id]). Our engineering team is working on the fix. In the meantime, this workaround gets you unblocked:\n\n[workaround steps]\n\nI linked your thread to [ticket id] so I can message you the moment the fix ships.\n\nBest,\n[your name]",
+    "keyword": "/workaround"
+  },
+  {
+    "name": "Log a feature request honestly",
+    "text": "Hi [first name],\n\n[company] does not support [requested feature] today. I logged your workflow and use case directly for our product team so we can reach back out if we ship it. In the meantime, the closest option is [closest alternative].\n\nThanks for the clear feedback.\n\nBest,\n[your name]",
+    "keyword": "/featurereq"
+  },
+  {
+    "name": "Confirm refund issued",
+    "text": "Hi [first name],\n\nI processed a full refund of [amount] for invoice [invoice id]. Stripe sends it immediately, and most banks post it back to the original card within 5 to 10 business days.\n\nLet me know if your accounting team needs an updated receipt.\n\nBest,\n[your name]",
+    "keyword": "/refundok"
+  },
+  {
+    "name": "Send invoice, receipt, or VAT update link",
+    "text": "Hi [first name],\n\nYou can download every paid invoice PDF and update your company name, billing email, or VAT/tax ID anytime here:\n[billing link]\n\nIf you need a W-9 or a custom PO number added to invoice [invoice id], reply with the details and I will attach it.\n\nBest,\n[your name]",
+    "keyword": "/invcopy"
+  },
+  {
+    "name": "Failed card payment retry",
+    "text": "Hi [first name],\n\nThe latest renewal charge for [company] was declined by the card issuer. Your workspace is still active while you update the card here:\n[billing link]\n\nOnce saved, the open invoice clears automatically within a few minutes.\n\nBest,\n[your name]",
+    "keyword": "/payretry"
+  },
+  {
+    "name": "Seat or plan change confirmation",
+    "text": "Hi [first name],\n\nYour [company] account is now updated to [plan name] effective [date]. Any unused time on your previous cycle is automatically prorated on your next invoice at [billing link].\n\nBest,\n[your name]",
+    "keyword": "/planchg"
+  },
+  {
+    "name": "Cancellation confirmed cleanly",
+    "text": "Hi [first name],\n\nYour [company] subscription is canceled and will not renew. You keep full access through the end of the current period on [end date], and you can export your data anytime before then.\n\nIf there is one thing that would have made [company] a better fit, I would genuinely appreciate hearing it.\n\nBest,\n[your name]",
     "keyword": "/cancelok"
   },
   {
-    "name": "Log a feature request",
-    "text": "Hi [first name],\n\nThanks for explaining how you would use [feature]. We do not support that today, so I have logged your exact workflow for our product team so it is factored into our roadmap. I will follow up here if we ship it.\n\nBest,\n[Your name]",
-    "keyword": "/featreq"
+    "name": "Warm handoff to specialist or Tier 2",
+    "text": "Hi [first name],\n\nI am looping in [specialist name] from our [team name] team so they can resolve [issue] directly without making you repeat anything. I shared full context from this thread and they will reply by [time and time zone].\n\nBest,\n[your name]",
+    "keyword": "/handoff"
   },
   {
-    "name": "Share security overview",
-    "text": "Hi [first name],\n\nHere is our security overview covering encryption, access controls, and data retention: [security URL]. If your team needs a signed DPA or has specific questionnaire items, reply here and I will handle them.\n\nBest,\n[Your name]",
-    "keyword": "/secinfo"
+    "name": "Internal bug escalation note for engineering",
+    "text": "Tier-2 Escalation ([ticket id])\n- Account / plan: [customer] ([plan])\n- Impact: [affected users or workflow]\n- Expected vs actual: [summary]\n- Repro steps: [steps]\n- Customer deadline / SLA: [time and time zone]",
+    "keyword": "/escalate"
   },
   {
-    "name": "Gentle follow-up check",
-    "text": "Hi [first name],\n\nChecking in on [issue] from [day]. Did [suggested step] resolve it, or are you still running into trouble? Reply anytime and I will pick it right back up.\n\nBest,\n[Your name]",
-    "keyword": "/pingcust"
+    "name": "Active outage or incident acknowledgment",
+    "text": "Hi [first name],\n\nWe are currently investigating an incident affecting [affected service]. Our engineering team is actively working on recovery and posting live updates here:\n[status page]\n\nNext update is scheduled for [time and time zone]. I will follow up directly on this thread once service is fully restored.\n\nBest,\n[your name]",
+    "keyword": "/incident"
   },
   {
-    "name": "Outage or incident notice",
-    "text": "Hi [first name],\n\nWe are currently seeing elevated errors affecting [component]. Our engineers are actively mitigating it now, and live updates are posted here: [status URL]. I will also email you directly once service is fully restored.\n\nBest,\n[Your name]",
-    "keyword": "/outage"
+    "name": "Security, DPA, and privacy packet",
+    "text": "Hi [first name],\n\nHere are [company]'s security and privacy documents for your review:\n- Security architecture & permissions: [help link]\n- Data Processing Addendum (DPA): [dpa link]\n- Subprocessors & uptime status: [status page]\n\nReply if your security team has a specific questionnaire to fill out.\n\nBest,\n[your name]",
+    "keyword": "/secpack"
   },
   {
-    "name": "Account export request",
-    "text": "Hi [first name],\n\nYou can export your workspace data directly from Settings > Export as [format]. If you need a full archive generated for compliance or offboarding, confirm the workspace name here and we will prepare it within [timeframe].\n\nBest,\n[Your name]",
-    "keyword": "/dataexp"
-  },
-  {
-    "name": "Book a live troubleshooting call",
-    "text": "Hi [first name],\n\nIt may be faster to look at this together on a quick 15-minute screen share. Pick any slot that works for your time zone here: [calendar link].\n\nBest,\n[Your name]",
-    "keyword": "/calllink"
-  },
-  {
-    "name": "Close a resolved ticket",
-    "text": "Hi [first name],\n\nGlad that sorted it out. I am marking this ticket as resolved for now, though replying to this email will reopen it immediately if anything else comes up.\n\nBest,\n[Your name]",
-    "keyword": "/closeok"
+    "name": "After-hours or SLA expectation reply",
+    "text": "Hi [first name],\n\nThanks for reaching out. Our team is live [support hours] and we review every ticket in order. For urgent service issues, live status is always posted at [status page]. I will follow up on [issue] first thing during our next support window.\n\nBest,\n[your name]",
+    "keyword": "/slahours"
   }
 ]
