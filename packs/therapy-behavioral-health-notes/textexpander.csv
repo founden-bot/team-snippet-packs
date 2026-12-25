@@ -1,44 +1,54 @@
 abbreviation,snippet,label
-"/thcbt","**CBT Session Note ({date})**
-- **Modality / Length:** Individual psychotherapy, 53 min (90837)
-- **Presenting focus:** {cursor}
-- **Cognitive / behavioral interventions:** Identified automatic thoughts, examined evidence, practiced reframing.
-- **Client response:** Engaged, demonstrated insight.
-- **Homework / Plan:** Continue thought log; return in 1 week.","CBT progress note structure"
-"/thdbt","**DBT Session Note ({date})**
-- **Diary card review:** {cursor}
-- **Skill module practiced:** [Mindfulness / Distress Tolerance / Emotion Regulation / Interpersonal Effectiveness]
-- **Behavioral chain analysis:** Completed for target behavior.
-- **Plan:** Practice assigned skill daily; review diary card next session.","DBT skills session note"
-"/thtele","**Telehealth Verification ({date}, {time}):** Session conducted via HIPAA-compliant synchronous video. Client identity and physical location verified at start of session; emergency contact on file confirmed. Client verbally consented to telehealth format and confirmed private setting.","Telehealth verification & consent block"
-"/thrisk","**Risk Assessment ({date}):** Client denies suicidal ideation, plan, or intent; denies homicidal ideation; denies self-harm urges. Protective factors reviewed ({cursor}). Crisis resources (988) confirmed; overall acute risk assessed as low.","Suicide & safety risk assessment (negative)"
-"/thmse","**MSE:** Oriented x4; neat appearance; cooperative behavior; normal speech rate/tone; euthymic/appropriate affect; linear, goal-directed thought process; denies AVH/delusions; intact memory and attention; fair-to-good insight and judgment. Notes: {cursor}","Mental status exam (within normal limits)"
-"/themdr","**EMDR Session ({date})**
-- **Phase:** [3-7 Reprocessing / 8 Re-evaluation]
-- **Target memory / NC / PC:** {cursor}
-- **SUDs:** Start [ ] -> End [ ] | **VoC:** Start [ ] -> End [ ]
-- **Closure:** Container / safe-calm place exercise completed; client grounded prior to ending.","EMDR reprocessing session template"
-"/thintk","**Diagnostic Intake ({date}, CPT 90791)**
-- **Chief complaint:** {cursor}
-- **History of present illness:** 
-- **Prior treatment / meds:** 
-- **Medical & substance history:** 
-- **Strengths & supports:** 
-- **Clinical formulation & treatment goals:** ","Biopsychosocial intake header"
-"/thtx","**Treatment Plan Review ({date})**
-- **Primary goal:** {cursor}
-- **Measurable objective:** 
-- **Progress rating:** [Steady progress / Partial / Modified]
-- **Medical necessity:** Continued weekly psychotherapy warranted to sustain symptom reduction and functional gains.","Treatment plan 90-day review"
-"/thcoup","**Conjoint Session Note ({date}, 90847)**
-- **Participants present:** [Client + Partner/Family]
-- **Relational focus:** {cursor}
-- **Interventions:** Facilitated structured communication, de-escalation, and reflective listening.
-- **Plan:** Practice daily 10-minute check-in; next session [Date].","Couples / family therapy note (90847)"
-"/thns","**Missed Appointment Note ({date}, {time}):** Client did not attend scheduled session (waited 15 minutes; outreach attempted via secure portal/phone). Late cancellation/no-show policy applied per signed intake agreement. Next appointment: {cursor}","No-show / late cancellation documentation"
-"/throi","**Care Coordination ({date}):** Valid signed Release of Information on file. Communicated with [PCP / Psychiatrist / School] regarding treatment progress and coordination of care. Summary: {cursor}","Care coordination / ROI contact log"
-"/thdc","**Discharge Summary ({date})**
-- **Reason for discharge:** [Goals met / Mutual termination / Referral]
-- **Summary of progress:** {cursor}
-- **Relapse prevention & aftercare plan:** Reviewed warning signs, coping tools, and crisis numbers.
-- **Status:** Closed in good standing; welcome to return as needed.","Discharge & termination summary"
+"/thcbt","CBT Session Note ({date})
+- Modality / Length: Individual psychotherapy, [length and CPT code]
+- Presenting focus: [presenting focus]
+- Cognitive / behavioral interventions: [interventions used]
+- Client response: [client response]
+- Homework / Plan: [homework]; return in [return interval].","CBT progress note structure"
+"/thdbt","DBT Session Note ({date})
+- Diary card review: [diary card summary]
+- Skill module practiced: [module practiced]
+- Behavioral chain analysis: [completed or not indicated]
+- Plan: [skill practice and next review]","DBT skills session note"
+"/thtele","Telehealth Verification ({date}, {time}):
+- Platform: [video platform]
+- Identity and physical location at session start: [location verified]
+- Emergency contact confirmation: [confirmation status]
+- Verbal consent and private setting: [consent status]","Telehealth verification & consent block"
+"/thrisk","Risk Assessment ({date}):
+- Suicidal ideation, plan, or intent: [state findings]
+- Homicidal ideation: [state findings]
+- Self-harm urges or behavior: [state findings]
+- Protective factors: [protective factors]
+- Crisis resources reviewed: [resources confirmed]
+- Clinical risk level and follow-up: [level and plan]","Suicide & safety risk assessment"
+"/thmse","MSE ({date}): Orientation: [orientation]. Appearance: [appearance]. Behavior: [behavior]. Speech: [speech]. Mood and affect: [mood and affect]. Thought process: [thought process]. Perceptual findings: [perceptions]. Memory and attention: [cognition]. Insight and judgment: [insight and judgment]. Notes: [additional observations]","Mental status exam"
+"/themdr","EMDR Session ({date})
+- Phase: [EMDR phase]
+- Target memory / NC / PC: [target and cognitions]
+- SUDs: Start [start SUD] to End [end SUD] | VoC: Start [start VoC] to End [end VoC]
+- Closure and grounding: [closure exercise and client state at end]","EMDR reprocessing session template"
+"/thintk","Diagnostic Intake ({date}, CPT [code])
+- Chief complaint: [chief complaint]
+- History of present illness: [history]
+- Prior treatment / meds: [prior care and meds]
+- Medical & substance history: [relevant history]
+- Strengths & supports: [supports]
+- Clinical formulation & treatment goals: [formulation and goals]","Biopsychosocial intake header"
+"/thtx","Treatment Plan Review ({date})
+- Primary goal: [primary goal]
+- Measurable objective: [measurable objective]
+- Progress rating: [progress status]
+- Medical necessity rationale: [rationale for continued care or step-down]","Treatment plan 90-day review"
+"/thcoup","Conjoint Session Note ({date}, [CPT code])
+- Participants present: [participants]
+- Relational focus: [session focus]
+- Interventions used: [interventions applied]
+- Plan: [between-session practice and next date]","Couples / family therapy note (90847)"
+"/thns","Missed Appointment Note ({date}, {time}): Client did not attend scheduled [time] session. Outreach attempted: [outreach time and method]. Policy applied: [per signed intake agreement]. Next appointment: [follow-up status]","No-show / late cancellation documentation"
+"/throi","Care Coordination ({date}): Signed ROI on file: [yes and date]. Communicated with [provider or role] regarding [topic]. Summary: [summary and follow-up]","Care coordination / ROI contact log"
+"/thdc","Discharge Summary ({date})
+- Reason for discharge: [reason]
+- Summary of progress: [progress summary]
+- Aftercare plan and referrals: [aftercare and crisis resources provided]
+- Discharge status: [status and re-entry options]","Discharge & termination summary"
