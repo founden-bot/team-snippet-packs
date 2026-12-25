@@ -1,94 +1,163 @@
 abbreviation,snippet,label
-"/ack","Hi [first name],
+"/received","Hi [first name],
 
 Thanks for flagging this. I am looking into [issue] now and will update you by [time and time zone].
 
 Best,
-[Your name]","Acknowledge a ticket"
-"/repro","Hi [first name],
+[your name] ([company] Support)","Acknowledge a new ticket"
+"/details","Hi [first name],
 
-To narrow this down quickly, could you share:
-1. What you were doing right before [issue] happened
-2. The exact error message or screenshot (with passwords or private tokens hidden)
-3. Your macOS / browser version
+To narrow down [issue] quickly, could you share:
+1. The exact steps right before it happened
+2. Any error text or screenshot you saw
+3. Your browser or app version
 
-Thanks,
-[Your name]","Request reproduction steps"
-"/upd","Hi [first name],
-
-Quick update on [issue]: we have confirmed [finding]. Next step is [next step], and I will follow up again by [time and time zone].
+Please remove any passwords or private keys before sending.
 
 Best,
-[Your name]","Share a status update"
-"/fixed","Hi [first name],
+[your name]","Request repro steps and error text"
+"/update","Hi [first name],
 
-We shipped a fix for [issue] today ({date}). Could you try [verification step] and let me know if everything looks good on your end?
-
-Best,
-[Your name]","Confirm a bug fix"
-"/refund","Hi [first name],
-
-I have issued a full refund of [amount] back to your original payment method. Most banks post refunds within 5 to 10 business days. Receipt reference: [reference].
+Quick update on [issue]: [what we confirmed so far]. My next step is [next step], and I will check back in by [time and time zone].
 
 Best,
-[Your name]","Confirm a refund"
-"/escalate","Hi [first name],
+[your name]","Share an active progress update"
+"/resolved","Hi [first name],
 
-I have escalated this to our engineering team with your logs and account context (internal ticket #[id]). I own this thread and will update you as soon as they report back, no later than [time and time zone].
-
-Best,
-[Your name]","Escalate to engineering"
-"/billing","Hi [first name],
-
-You can update your card, download past invoices, or change your billing email anytime from your billing portal here: [portal link]. Let me know if you need an updated PDF invoice with VAT or PO details.
+We updated [what changed] on your account. Could you try [step to confirm] and let me know if [issue] is cleared? Reply here anytime if anything still looks off.
 
 Best,
-[Your name]","Update billing details"
+[your name]","Confirm a fix and ask for verification"
+"/closecheck","Hi [first name],
+
+Checking in on [issue] to see if you still need a hand. I will mark this thread closed on [day] to keep your queue tidy, and replying here reopens it right away.
+
+Best,
+[your name]","Gentle bump before auto-closing"
+"/docguide","Hi [first name],
+
+Here are the exact steps for [task]:
+1. [Step one]
+2. [Step two]
+3. [Step three]
+
+Full walkthrough: [help link]
+Reply here if any step looks different on your screen.
+
+Best,
+[your name]","Share relevant help article and steps"
+"/cachechk","Hi [first name],
+
+Could you try signing in once from a private or incognito browser window to rule out a cached session or browser extension? If it works there, clearing cookies for [company] will fix it in your main window.
+
+Let me know what you see.
+
+Best,
+[your name]","Clear cache and test in a private window"
+"/ssohelp","Hi [first name],
+
+I checked the sign-in settings for [email]. Please confirm:
+- You are signing in with the exact address [email]
+- Your workspace uses [password / SSO provider]
+- Any spam filter is not holding emails from [company]
+
+Reply with the exact message on screen and I will unblock access right away.
+
+Best,
+[your name]","Sign-in or SSO troubleshooting"
+"/workaround","Hi [first name],
+
+You hit a confirmed bug with [feature] (tracking ref [ticket id]). Our engineering team is working on the fix. In the meantime, this workaround gets you unblocked:
+
+[workaround steps]
+
+I linked your thread to [ticket id] so I can message you the moment the fix ships.
+
+Best,
+[your name]","Known bug with temporary workaround"
+"/featurereq","Hi [first name],
+
+[company] does not support [requested feature] today. I logged your workflow and use case directly for our product team so we can reach back out if we ship it. In the meantime, the closest option is [closest alternative].
+
+Thanks for the clear feedback.
+
+Best,
+[your name]","Log a feature request honestly"
+"/refundok","Hi [first name],
+
+I processed a full refund of [amount] for invoice [invoice id]. Stripe sends it immediately, and most banks post it back to the original card within 5 to 10 business days.
+
+Let me know if your accounting team needs an updated receipt.
+
+Best,
+[your name]","Confirm refund issued"
+"/invcopy","Hi [first name],
+
+You can download every paid invoice PDF and update your company name, billing email, or VAT/tax ID anytime here:
+[billing link]
+
+If you need a W-9 or a custom PO number added to invoice [invoice id], reply with the details and I will attach it.
+
+Best,
+[your name]","Send invoice, receipt, or VAT update link"
+"/payretry","Hi [first name],
+
+The latest renewal charge for [company] was declined by the card issuer. Your workspace is still active while you update the card here:
+[billing link]
+
+Once saved, the open invoice clears automatically within a few minutes.
+
+Best,
+[your name]","Failed card payment retry"
+"/planchg","Hi [first name],
+
+Your [company] account is now updated to [plan name] effective [date]. Any unused time on your previous cycle is automatically prorated on your next invoice at [billing link].
+
+Best,
+[your name]","Seat or plan change confirmation"
 "/cancelok","Hi [first name],
 
-Your subscription is cancelled and will not renew. You will keep full access through [period end date], and no further charges will be made. If you ever decide to come back, your settings can be restored anytime.
+Your [company] subscription is canceled and will not renew. You keep full access through the end of the current period on [end date], and you can export your data anytime before then.
+
+If there is one thing that would have made [company] a better fit, I would genuinely appreciate hearing it.
 
 Best,
-[Your name]","Confirm cancellation"
-"/featreq","Hi [first name],
+[your name]","Cancellation confirmed cleanly"
+"/handoff","Hi [first name],
 
-Thanks for explaining how you would use [feature]. We do not support that today, so I have logged your exact workflow for our product team so it is factored into our roadmap. I will follow up here if we ship it.
-
-Best,
-[Your name]","Log a feature request"
-"/secinfo","Hi [first name],
-
-Here is our security overview covering encryption, access controls, and data retention: [security URL]. If your team needs a signed DPA or has specific questionnaire items, reply here and I will handle them.
+I am looping in [specialist name] from our [team name] team so they can resolve [issue] directly without making you repeat anything. I shared full context from this thread and they will reply by [time and time zone].
 
 Best,
-[Your name]","Share security overview"
-"/pingcust","Hi [first name],
+[your name]","Warm handoff to specialist or Tier 2"
+"/escalate","Tier-2 Escalation ([ticket id])
+- Account / plan: [customer] ([plan])
+- Impact: [affected users or workflow]
+- Expected vs actual: [summary]
+- Repro steps: [steps]
+- Customer deadline / SLA: [time and time zone]","Internal bug escalation note for engineering"
+"/incident","Hi [first name],
 
-Checking in on [issue] from [day]. Did [suggested step] resolve it, or are you still running into trouble? Reply anytime and I will pick it right back up.
+We are currently investigating an incident affecting [affected service]. Our engineering team is actively working on recovery and posting live updates here:
+[status page]
 
-Best,
-[Your name]","Gentle follow-up check"
-"/outage","Hi [first name],
-
-We are currently seeing elevated errors affecting [component]. Our engineers are actively mitigating it now, and live updates are posted here: [status URL]. I will also email you directly once service is fully restored.
-
-Best,
-[Your name]","Outage or incident notice"
-"/dataexp","Hi [first name],
-
-You can export your workspace data directly from Settings > Export as [format]. If you need a full archive generated for compliance or offboarding, confirm the workspace name here and we will prepare it within [timeframe].
+Next update is scheduled for [time and time zone]. I will follow up directly on this thread once service is fully restored.
 
 Best,
-[Your name]","Account export request"
-"/calllink","Hi [first name],
+[your name]","Active outage or incident acknowledgment"
+"/secpack","Hi [first name],
 
-It may be faster to look at this together on a quick 15-minute screen share. Pick any slot that works for your time zone here: [calendar link].
+Here are [company]'s security and privacy documents for your review:
+- Security architecture & permissions: [help link]
+- Data Processing Addendum (DPA): [dpa link]
+- Subprocessors & uptime status: [status page]
+
+Reply if your security team has a specific questionnaire to fill out.
 
 Best,
-[Your name]","Book a live troubleshooting call"
-"/closeok","Hi [first name],
+[your name]","Security, DPA, and privacy packet"
+"/slahours","Hi [first name],
 
-Glad that sorted it out. I am marking this ticket as resolved for now, though replying to this email will reopen it immediately if anything else comes up.
+Thanks for reaching out. Our team is live [support hours] and we review every ticket in order. For urgent service issues, live status is always posted at [status page]. I will follow up on [issue] first thing during our next support window.
 
 Best,
-[Your name]","Close a resolved ticket"
+[your name]","After-hours or SLA expectation reply"
