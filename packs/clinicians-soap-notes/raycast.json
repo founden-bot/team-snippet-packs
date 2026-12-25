@@ -1,62 +1,102 @@
 [
   {
-    "name": "SOAP progress note",
-    "text": "Date of Service: {date}\n\nSubjective:\n- Chief concern / interval history: {cursor}\n\nObjective:\n- Observations / vitals / presentation:\n\nAssessment:\n- Clinical impression / progress toward goals:\n\nPlan:\n- Interventions, homework, next appointment:",
+    "name": "SOAP progress note shell",
+    "text": "Date of Service: {date} | Modality: [in-person or telehealth] | Duration: [minutes] min\n\nSubjective:\n- Interval history and client report: [interval update]\n\nObjective:\n- Observations, presentation, or vitals: [clinical observations]\n\nAssessment:\n- Clinical impression and response to care: [clinical assessment]\n\nPlan:\n- Interventions, between-session practice, and follow-up: [next steps and return interval]",
     "keyword": "/soap"
   },
   {
-    "name": "DAP therapy note",
-    "text": "Session Date: {date} | Modality: [In-person / Telehealth] | Duration: [50] min\n\nData:\n- Reported updates and session content: {cursor}\n\nAssessment:\n- Clinical formulation, affect, progress toward treatment plan:\n\nPlan:\n- Next session focus and client practice:",
+    "name": "DAP therapy note shell",
+    "text": "Session Date: {date} | Modality: [in-person or telehealth] | Length: [minutes] min | Code: [CPT code]\n\nData:\n- Client statements and session themes: [reported updates]\n- Clinician observations and interventions used: [interventions and observations]\n\nAssessment:\n- Clinical formulation and progress toward treatment goals: [progress assessment]\n\nPlan:\n- Focus for next visit and home practice: [next session plan]",
     "keyword": "/dap"
   },
   {
-    "name": "BIRP progress note",
-    "text": "Date: {date}\nBehavior: {cursor}\nIntervention: \nResponse: \nPlan: ",
+    "name": "BIRP behavioral progress note shell",
+    "text": "Date: {date} | Length: [minutes] min | Modality: [in-person or telehealth]\n\nBehavior:\n- Presenting behaviors, mood, and reported updates: [client presentation]\n\nIntervention:\n- Therapeutic techniques applied: [interventions used]\n\nResponse:\n- Client engagement and reaction during session: [client response]\n\nPlan:\n- Action items and next appointment: [follow-up plan]",
     "keyword": "/birp"
   },
   {
-    "name": "Mental Status Exam (MSE)",
-    "text": "Mental Status Exam:\n- Appearance / Grooming: [appropriate / neat]\n- Behavior / Psychomotor: [cooperative / calm]\n- Speech: [normal rate, rhythm, volume]\n- Mood (reported): [{cursor}]\n- Affect (observed): [congruent, full range]\n- Thought Process / Content: [linear, goal-directed; denies SI/HI/AVH]\n- Orientation / Insight / Judgment: [oriented x4; fair/good]",
+    "name": "GIRP goal-oriented note shell",
+    "text": "Date: {date} | Length: [minutes] min\n\nGoals Addressed:\n- Active treatment plan goal: [treatment goal]\n\nIntervention:\n- Clinical methods used in session: [interventions used]\n\nResponse:\n- Observed progress and client feedback: [client response]\n\nPlan:\n- Continued focus and next visit date: [plan and next visit]",
+    "keyword": "/girp"
+  },
+  {
+    "name": "Mental Status Exam (MSE) shell",
+    "text": "Mental Status Exam ({date}):\n- Appearance and grooming: [appearance observation]\n- Behavior and psychomotor activity: [behavior observation]\n- Speech: [rate, volume, and tone]\n- Mood (client-reported): [reported mood]\n- Affect (clinician-observed): [range and congruence]\n- Thought process and content: [thought process and content]\n- Perception: [perceptual findings]\n- Orientation, attention, and memory: [cognitive findings]\n- Insight and judgment: [insight and judgment]\n- Safety screening: [SI, HI, and self-harm findings]",
     "keyword": "/mse"
   },
   {
-    "name": "Initial intake assessment",
-    "text": "Intake Date: {date}\nPresenting Concern: {cursor}\nHistory of Present Symptoms:\nMedical / Medication History:\nPsychosocial & Support System:\nRisk Screening:\nInitial Treatment Goals:\nRecommended Frequency:",
-    "keyword": "/intake"
-  },
-  {
-    "name": "Telehealth consent & location check",
-    "text": "Telehealth Verification ({date}): Client identity verified; physical location at time of session confirmed; emergency contact and local emergency services confirmed; client consented to telehealth modality.",
+    "name": "Telehealth verification and consent log",
+    "text": "Telehealth Session Log ({date}, {time}):\n- Platform and format: [audio-video platform]\n- Client identity verification: [verification status]\n- Client physical location at session start: [city and state]\n- Emergency contact and local crisis plan confirmation: [confirmation status]\n- Verbal consent to telehealth and private setting: [consent status]",
     "keyword": "/telechk"
   },
   {
-    "name": "Safety screening check",
-    "text": "Risk Assessment ({date}): Screened for suicidal ideation, self-harm, and harm to others. Client [denies / reports {cursor}] active intent or plan. Protective factors reviewed; crisis resources confirmed.",
-    "keyword": "/safety"
+    "name": "Diagnostic and biopsychosocial intake shell",
+    "text": "Initial Intake Summary ({date}) | Clinician: [clinician name]\n\nPresenting Concern:\n- [chief concern and onset]\n\nHistory of Present Symptoms:\n- [duration, frequency, and functional impact]\n\nPrior Treatment and Medications:\n- [prior care and current medications]\n\nMedical, Family, and Psychosocial History:\n- [relevant history and support system]\n\nSafety and Risk Screening:\n- [risk screening findings]\n\nInitial Formulation and Treatment Goals:\n- [working formulation, goals, and recommended frequency]",
+    "keyword": "/intake"
   },
   {
-    "name": "Missed appointment / no-show note",
-    "text": "No-Show Documentation ({date}): Client did not attend scheduled [time] session. Outreach attempted at [time] via [phone / portal]. Cancellation policy applied per signed intake agreement; follow-up sent to reschedule.",
-    "keyword": "/noshow"
+    "name": "Safety and risk screening shell",
+    "text": "Risk and Safety Screening ({date}):\n- Suicidal ideation, intent, or plan: [state client report and details]\n- Self-harm urges or recent behavior: [state client report]\n- Harm to others / homicidal ideation: [state client report]\n- Protective factors identified: [protective factors]\n- Safety plan and crisis resources reviewed: [actions taken and resources confirmed]\n- Clinical risk level and follow-up plan: [level and next check-in]",
+    "keyword": "/riskchk"
   },
   {
-    "name": "Coordination of care / referral",
-    "text": "Care Coordination ({date}): With signed ROI on file, contacted [provider / specialty] regarding [purpose]. Summary of discussion: {cursor}. Follow-up needed: [yes/no].",
-    "keyword": "/refdoc"
-  },
-  {
-    "name": "Treatment plan review",
-    "text": "Treatment Plan Review ({date}):\n- Goal 1 status: [Met / Progressing / Modified]\n- Goal 2 status: [Met / Progressing / Modified]\n- Client input: {cursor}\n- Updated plan and target review date: [date]",
+    "name": "Treatment plan review shell",
+    "text": "Treatment Plan Review ({date}) | Clinician: [clinician name]\n- Goal 1 and measurable objective: [goal 1 and status]\n- Goal 2 and measurable objective: [goal 2 and status]\n- Client input and barriers noted: [client feedback]\n- Plan adjustments and target next review: [updated plan and next review date]",
     "keyword": "/txrev"
   },
   {
-    "name": "Discharge summary skeleton",
-    "text": "Discharge Summary ({date}):\n- Dates of Care: [start] to {date}\n- Reason for Discharge: [goals met / transfer / client request]\n- Progress Summary: {cursor}\n- Aftercare Recommendations & Referrals:",
-    "keyword": "/disch"
+    "name": "Outcome measure check-in (PHQ-9 / GAD-7)",
+    "text": "Outcome Measures ({date}):\n- Instrument and score: [measure name and score] (prior score: [prior score on date])\n- Functional change discussed with client: [key symptom or daily-functioning shifts]\n- Impact on treatment plan: [continue or adjust focus]",
+    "keyword": "/outcome"
   },
   {
-    "name": "Clinical supervision note",
-    "text": "Supervision Note ({date}) | Supervisor: [Name] | Duration: [60] min\nCases / Themes Reviewed: {cursor}\nEthical / Risk Considerations:\nAction Items Before Next Supervision:",
+    "name": "Patient after-visit summary and home practice",
+    "text": "After-Visit Summary ({date}) - [practice name]\n\nKey takeaways from today's session:\n- [main focus]\n\nBetween-session practice:\n- [skill or exercise to practice]\n\nNext appointment: [next date and time]\nQuestions or scheduling changes: [portal link] or [office contact]\n\n[clinician name]",
+    "keyword": "/avs"
+  },
+  {
+    "name": "Medication follow-up and side-effect check",
+    "text": "Medication Follow-Up ({date}) | Provider: [clinician name]\n- Current regimen and adherence: [medication status and adherence]\n- Symptom response since last visit: [reported response]\n- Side effects or tolerability concerns: [side effects reported]\n- Vitals, labs, or screening reviewed: [vitals or labs]\n- Plan (continue, adjust, or taper) and education discussed: [plan and return precautions]\n- Follow-up interval: [next visit window]",
+    "keyword": "/medfu"
+  },
+  {
+    "name": "Care coordination and referral log",
+    "text": "Care Coordination Log ({date}):\n- Signed Release of Information (ROI) on file: [yes and date signed]\n- Contacted: [provider name, role, and clinic]\n- Purpose of contact: [coordination focus]\n- Summary of discussion and recommendations: [summary]\n- Follow-up required: [owner and next step]",
+    "keyword": "/carecoord"
+  },
+  {
+    "name": "New client intake forms and portal link",
+    "text": "Welcome to [practice name].\n\nYour first session is scheduled for [date and time] ([in-person or telehealth]).\nBefore we meet, please complete your intake forms and review our [cancellation window] cancellation policy in the client portal:\n[portal link]\n\nPlease send clinical questions through the portal rather than regular email. For scheduling help, reach us at [office contact].\n\n[clinician name]",
+    "keyword": "/newclient"
+  },
+  {
+    "name": "Late cancellation and rescheduling reminder",
+    "text": "Hi [first name],\n\nI received your note about moving our [date and time] session. Per our intake agreement at [practice name], changes within [cancellation window] incur the late-cancellation fee.\n\nOpen times to reschedule are available in the portal here: [portal link]\nReply or reach [office contact] if you need a hand picking a slot.\n\n[clinician name]",
+    "keyword": "/latemsg"
+  },
+  {
+    "name": "Missed appointment / no-show chart note",
+    "text": "Missed Appointment Documentation ({date}):\n- Scheduled visit: [scheduled time] ([in-person or telehealth])\n- Wait time and outreach attempt: [outreach time and channel]\n- Policy applied: [per signed intake agreement]\n- Next outreach or rescheduled visit: [follow-up status]",
+    "keyword": "/noshow"
+  },
+  {
+    "name": "Medical necessity documentation shell",
+    "text": "Medical Necessity Rationale ({date}):\n- Functional impairment addressed: [specific functional domains impacted]\n- Why current level of care is indicated: [clinical rationale]\n- Evidence-based modality and progress indicators: [modality and measurable indicators]\n- Criteria for step-down or discharge: [measurable criteria]",
+    "keyword": "/mednec"
+  },
+  {
+    "name": "Prior authorization / continuation summary",
+    "text": "Continuation of Care Summary ({date}) | Clinician: [clinician name]\n- Start of care and visits completed: [start date and count]\n- Requested sessions and frequency: [requested count and cadence]\n- Summary of progress to date: [measurable progress]\n- Remaining treatment goals and estimated timeline: [remaining goals and target date]",
+    "keyword": "/priorauth"
+  },
+  {
+    "name": "Clinical supervision or consultation note",
+    "text": "Supervision / Consultation Note ({date}) | Participant: [supervisor or consultant] | Duration: [minutes] min\n- Clinical themes and formulation reviewed: [themes discussed]\n- Risk, legal, or ethical considerations: [considerations reviewed]\n- Action items before next supervision: [action items]",
     "keyword": "/superv"
+  },
+  {
+    "name": "Discharge and aftercare summary shell",
+    "text": "Discharge Summary ({date}) | Clinician: [clinician name] ([practice name])\n- Episode of care: [start date] to {date}\n- Reason for discharge: [goals met, transfer, or client request]\n- Summary of treatment and progress: [clinical summary]\n- Aftercare plan, referrals, and crisis resources provided: [aftercare and referrals]\n- Follow-up or re-entry instructions: [re-entry details]",
+    "keyword": "/disch"
   }
 ]
