@@ -1,34 +1,40 @@
-# Customer Support Macros for Mac
+# Customer Support & Shared-Inbox Pack (Front, Zendesk, Intercom, Jira, Slack)
 
-15 ready-to-edit support replies for Zendesk, Intercom, Help Scout, Linear, Slack, and Apple Mail. Type a short /keyword anywhere on your Mac instead of hunting through saved macros.
+20 ready-to-import customer support replies covering triage, troubleshooting, refunds, billing, warm handoffs, engineering escalations, and outage updates, built with Tab-through `[blanks]`.
 
-- **Audience:** Support engineers, help desk agents, and CX teams on Mac
-- **1-Click Import into Slashtype:** [Import all 15 shortcuts](https://slashtype.co/app/import?pack=customer-support-macros)
-- **Interactive Web Preview:** [slashtype.co/snippet-packs/customer-support-macros](https://slashtype.co/snippet-packs/customer-support-macros)
-- **Migrate from TextExpander / Alfred / Raycast / Espanso:** [Browser CSV Importer & Savings Calculator](https://slashtype.co/import-snippets)
-- **Plans:** Free for 20 snippets on 1 Mac | [$39 once for life (5 Macs)](https://slashtype.co/pricing) | [$240/yr flat Team (up to 25 Macs)](https://slashtype.co/teams)
+- **Interactive Browser Preview, Team Personalizer & Comparison:** [slashtype.co/support-reply-snippets](https://slashtype.co/support-reply-snippets)
+- **1-Click Import into Slashtype (all 20 fit free on 1 computer):** [Import all 20 snippets](https://slashtype.co/app/import?pack=customer-support-macros)
+- **January 2027 Renewal Savings Calculator (vs TextExpander Business $120/seat/yr & Magical $78/seat/yr):** [slashtype.co/savings-calculator](https://slashtype.co/savings-calculator)
+- **Snippet Pack & Format Downloads:** [slashtype.co/snippet-packs/customer-support-macros](https://slashtype.co/snippet-packs/customer-support-macros)
+- **Works on:** Mac (native Swift), Windows 10/11, iPhone & iPad (App Store), Android (Google Play), Chrome/Edge/Firefox/Opera, Pipedrive, Front, Zendesk, Intercom, Slack, Confluence, and Jira
+- **Pricing:** Free for 20 snippets on 1 computer | [$39 once for life (5 computers)](https://slashtype.co/pricing) | [$240/yr flat Team (up to 25 computers, zero per-seat fees)](https://slashtype.co/teams)
 
 ## Included Files
 - `raycast.json` (Raycast & Slashtype JSON)
 - `espanso.yml` (Espanso YAML)
-- `textexpander.csv` (TextExpander & aText CSV)
+- `textexpander.csv` (Slashtype, TextExpander & aText CSV)
 
-## Shortcuts
+## All 20 Shortcuts
 
 | Keyword | Name | Preview |
 | --- | --- | --- |
-| `/ack` | Acknowledge a ticket | Hi [first name],  Thanks for flagging this. I am looking into [issue] now and will update you by [time and time zone].   |
-| `/repro` | Request reproduction steps | Hi [first name],  To narrow this down quickly, could you share: 1. What you were doing right before [issue] happened 2.  |
-| `/upd` | Share a status update | Hi [first name],  Quick update on [issue]: we have confirmed [finding]. Next step is [next step], and I will follow up a |
-| `/fixed` | Confirm a bug fix | Hi [first name],  We shipped a fix for [issue] today ({date}). Could you try [verification step] and let me know if ever |
-| `/refund` | Confirm a refund | Hi [first name],  I have issued a full refund of [amount] back to your original payment method. Most banks post refunds  |
-| `/escalate` | Escalate to engineering | Hi [first name],  I have escalated this to our engineering team with your logs and account context (internal ticket #[id |
-| `/billing` | Update billing details | Hi [first name],  You can update your card, download past invoices, or change your billing email anytime from your billi |
-| `/cancelok` | Confirm cancellation | Hi [first name],  Your subscription is cancelled and will not renew. You will keep full access through [period end date] |
-| `/featreq` | Log a feature request | Hi [first name],  Thanks for explaining how you would use [feature]. We do not support that today, so I have logged your |
-| `/secinfo` | Share security overview | Hi [first name],  Here is our security overview covering encryption, access controls, and data retention: [security URL] |
-| `/pingcust` | Gentle follow-up check | Hi [first name],  Checking in on [issue] from [day]. Did [suggested step] resolve it, or are you still running into trou |
-| `/outage` | Outage or incident notice | Hi [first name],  We are currently seeing elevated errors affecting [component]. Our engineers are actively mitigating i |
-| `/dataexp` | Account export request | Hi [first name],  You can export your workspace data directly from Settings > Export as [format]. If you need a full arc |
-| `/calllink` | Book a live troubleshooting call | Hi [first name],  It may be faster to look at this together on a quick 15-minute screen share. Pick any slot that works  |
-| `/closeok` | Close a resolved ticket | Hi [first name],  Glad that sorted it out. I am marking this ticket as resolved for now, though replying to this email w |
+| `/received` | Acknowledge a new ticket | Hi [first name],  Thanks for flagging this. I am looking into [issue] now and will update you by [time and ... |
+| `/details` | Request repro steps and error text | Hi [first name],  To narrow down [issue] quickly, could you share: 1. The exact steps right before it happe... |
+| `/update` | Share an active progress update | Hi [first name],  Quick update on [issue]: [what we confirmed so far]. My next step is [next step], and I w... |
+| `/resolved` | Confirm a fix and ask for verification | Hi [first name],  We updated [what changed] on your account. Could you try [step to confirm] and let me kno... |
+| `/closecheck` | Gentle bump before auto-closing | Hi [first name],  Checking in on [issue] to see if you still need a hand. I will mark this thread closed on... |
+| `/docguide` | Share relevant help article and steps | Hi [first name],  Here are the exact steps for [task]: 1. [Step one] 2. [Step two] 3. [Step three]  Full wa... |
+| `/cachechk` | Clear cache and test in a private window | Hi [first name],  Could you try signing in once from a private or incognito browser window to rule out a ca... |
+| `/ssohelp` | Sign-in or SSO troubleshooting | Hi [first name],  I checked the sign-in settings for [email]. Please confirm: - You are signing in with the... |
+| `/workaround` | Known bug with temporary workaround | Hi [first name],  You hit a confirmed bug with [feature] (tracking ref [ticket id]). Our engineering team i... |
+| `/featurereq` | Log a feature request honestly | Hi [first name],  [company] does not support [requested feature] today. I logged your workflow and use case... |
+| `/refundok` | Confirm refund issued | Hi [first name],  I processed a full refund of [amount] for invoice [invoice id]. Stripe sends it immediate... |
+| `/invcopy` | Send invoice, receipt, or VAT update link | Hi [first name],  You can download every paid invoice PDF and update your company name, billing email, or V... |
+| `/payretry` | Failed card payment retry | Hi [first name],  The latest renewal charge for [company] was declined by the card issuer. Your workspace i... |
+| `/planchg` | Seat or plan change confirmation | Hi [first name],  Your [company] account is now updated to [plan name] effective [date]. Any unused time on... |
+| `/cancelok` | Cancellation confirmed cleanly | Hi [first name],  Your [company] subscription is canceled and will not renew. You keep full access through ... |
+| `/handoff` | Warm handoff to specialist or Tier 2 | Hi [first name],  I am looping in [specialist name] from our [team name] team so they can resolve [issue] d... |
+| `/escalate` | Internal bug escalation note for engineering | Tier-2 Escalation ([ticket id]) - Account / plan: [customer] ([plan]) - Impact: [affected users or workflow... |
+| `/incident` | Active outage or incident acknowledgment | Hi [first name],  We are currently investigating an incident affecting [affected service]. Our engineering ... |
+| `/secpack` | Security, DPA, and privacy packet | Hi [first name],  Here are [company]'s security and privacy documents for your review: - Security architect... |
+| `/slahours` | After-hours or SLA expectation reply | Hi [first name],  Thanks for reaching out. Our team is live [support hours] and we review every ticket in o... |
