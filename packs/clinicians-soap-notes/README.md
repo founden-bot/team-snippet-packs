@@ -1,31 +1,45 @@
-# Clinician, Therapist & SOAP Note Templates for Mac
+# Private-Practice Clinical & Therapist Dot-Phrases for Mac (20 Templates, Zero PHI)
 
-12 blank, structured documentation templates (SOAP, DAP, BIRP, Mental Status Exam, Intake, Safety Check, Discharge) that expand directly inside SimplePractice, Jane, Epic web, Athena, or Apple Notes.
+20 blank, zero-PHI clinical documentation templates (SOAP, DAP, BIRP, GIRP, MSE, telehealth check, intake, safety screening, after-visit summary, medication follow-up) with Tab-through [blanks]. All 20 run free and local-only on 1 Mac without an account.
 
-- **Audience:** Therapists, physicians, nurse practitioners, and behavioral health clinicians on Mac
-- **1-Click Import into Slashtype:** [Import all 12 shortcuts](https://slashtype.co/app/import?pack=clinicians-soap-notes)
-- **Interactive Web Preview:** [slashtype.co/snippet-packs/clinicians-soap-notes](https://slashtype.co/snippet-packs/clinicians-soap-notes)
-- **Migrate from TextExpander / Alfred / Raycast / Espanso:** [Browser CSV Importer & Savings Calculator](https://slashtype.co/import-snippets)
-- **Plans:** Free for 20 snippets on 1 Mac | [$39 once for life (5 Macs)](https://slashtype.co/pricing) | [$240/yr flat Team (up to 25 Macs)](https://slashtype.co/teams)
+- **Interactive browser sandbox & local-only Mac guide:** [slashtype.co/clinical-notes-text-expander-mac](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github-team-snippet-packs)
+- **Static pack & 1-click import:** [slashtype.co/snippet-packs/clinicians-soap-notes](https://slashtype.co/snippet-packs/clinicians-soap-notes?utm_source=github-team-snippet-packs)
+- **Security & local-only architecture:** [slashtype.co/security](https://slashtype.co/security?utm_source=github-team-snippet-packs)
 
-## Included Files
-- `raycast.json` (Raycast & Slashtype JSON)
-- `espanso.yml` (Espanso YAML)
-- `textexpander.csv` (TextExpander & aText CSV)
+## Privacy & Clinical Boundaries (Read First)
+- **Zero PHI in snippets:** Never place client names, dates of birth, diagnoses, or Protected Health Information inside any snippet template. Every template here is a blank structural shell with zero pre-filled clinical findings.
+- **Local-only on Mac (no account required):** From Slashtype Mac v0.3.17+, up to 20 snippets stay strictly on your Mac in `own.json` with zero account and zero cloud sync. Unlimited local-only templates on one Mac are available via [Slashtype on Setapp](https://slashtype.co/setapp?utm_source=github-team-snippet-packs).
+- **Optional multi-Mac sync of blank shells:** Personal Lifetime is $39 once for up to 5 computers; Group Practice Team is $240/year flat for up to 25 computers (vs $60 to $120/clinician/year for TextExpander).
+- **HIPAA / BAA honesty:** Slashtype is a general-purpose text expander, not a HIPAA Business Associate, and does not sign BAAs. Type all patient details directly inside your HIPAA-covered EHR (SimplePractice, JaneApp, TherapyNotes, Practice Better, Elation, Athenahealth).
 
-## Shortcuts
+## Included Dot-Phrases
 
-| Keyword | Name | Preview |
-| --- | --- | --- |
-| `/soap` | SOAP progress note | Date of Service: {date}  Subjective: - Chief concern / interval history: {cursor}  Objective: - Observations / vitals /  |
-| `/dap` | DAP therapy note | Session Date: {date} \| Modality: [In-person / Telehealth] \| Duration: [50] min  Data: - Reported updates and session c |
-| `/birp` | BIRP progress note | Date: {date} Behavior: {cursor} Intervention:  Response:  Plan:  |
-| `/mse` | Mental Status Exam (MSE) | Mental Status Exam: - Appearance / Grooming: [appropriate / neat] - Behavior / Psychomotor: [cooperative / calm] - Speec |
-| `/intake` | Initial intake assessment | Intake Date: {date} Presenting Concern: {cursor} History of Present Symptoms: Medical / Medication History: Psychosocial |
-| `/telechk` | Telehealth consent & location check | Telehealth Verification ({date}): Client identity verified; physical location at time of session confirmed; emergency co |
-| `/safety` | Safety screening check | Risk Assessment ({date}): Screened for suicidal ideation, self-harm, and harm to others. Client [denies / reports {curso |
-| `/noshow` | Missed appointment / no-show note | No-Show Documentation ({date}): Client did not attend scheduled [time] session. Outreach attempted at [time] via [phone  |
-| `/refdoc` | Coordination of care / referral | Care Coordination ({date}): With signed ROI on file, contacted [provider / specialty] regarding [purpose]. Summary of di |
-| `/txrev` | Treatment plan review | Treatment Plan Review ({date}): - Goal 1 status: [Met / Progressing / Modified] - Goal 2 status: [Met / Progressing / Mo |
-| `/disch` | Discharge summary skeleton | Discharge Summary ({date}): - Dates of Care: [start] to {date} - Reason for Discharge: [goals met / transfer / client re |
-| `/superv` | Clinical supervision note | Supervision Note ({date}) \| Supervisor: [Name] \| Duration: [60] min Cases / Themes Reviewed: {cursor} Ethical / Risk C |
+| Shortcut | Template |
+|---|---|
+| `/soap` | SOAP progress note shell |
+| `/dap` | DAP therapy note shell |
+| `/birp` | BIRP behavioral progress note shell |
+| `/girp` | GIRP goal-oriented note shell |
+| `/mse` | Mental Status Exam (MSE) shell |
+| `/telechk` | Telehealth verification and consent log |
+| `/intake` | Diagnostic and biopsychosocial intake shell |
+| `/riskchk` | Safety and risk screening shell |
+| `/txrev` | Treatment plan review shell |
+| `/outcome` | Outcome measure check-in (PHQ-9 / GAD-7) |
+| `/avs` | Patient after-visit summary and home practice |
+| `/medfu` | Medication follow-up and side-effect check |
+| `/carecoord` | Care coordination and referral log |
+| `/newclient` | New client intake forms and portal link |
+| `/latemsg` | Late cancellation and rescheduling reminder |
+| `/noshow` | Missed appointment / no-show chart note |
+| `/mednec` | Medical necessity documentation shell |
+| `/priorauth` | Prior authorization / continuation summary |
+| `/superv` | Clinical supervision or consultation note |
+| `/disch` | Discharge and aftercare summary shell |
+
+## Files in This Folder
+- `textexpander.csv`: Import into Slashtype, TextExpander, or aText
+- `raycast.json`: Import into Slashtype or Raycast
+- `espanso.yml`: Drop into your Espanso `match/` directory
+
+Licensed under CC BY 4.0 by [Slashtype](https://slashtype.co?utm_source=github-team-snippet-packs).
