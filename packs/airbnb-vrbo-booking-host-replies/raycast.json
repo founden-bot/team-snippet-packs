@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Booking confirmation and welcome",
+    "text": "Hi [guest name],\n\nThank you for booking [property name]. We are looking forward to hosting you from [check-in date] to [checkout date].\n\nI will send your door code, parking details, and Wi-Fi login 24 hours before arrival. In the meantime, let me know your rough arrival time or if you need any local tips for your trip.\n\nBest,\n[your name]",
+    "keyword": "/welcome"
+  },
+  {
+    "name": "Self check-in, address, and door code",
+    "text": "Hi [guest name],\n\nEverything is ready for your stay at [property name]. Check-in opens at [check-in time].\n\nAddress: [street address]\nEntry code: [door code] (press the code on the front keypad, then turn the deadbolt)\nParking: [parking details]\n\nWi-Fi network: [Wi-Fi network]\nWi-Fi password: [Wi-Fi password]\n\nSend me a quick message once you are inside so I know you made it in smoothly.\n\nBest,\n[your name]",
+    "keyword": "/checkin"
+  },
+  {
+    "name": "Parking spot and arrival directions",
+    "text": "Hi [guest name],\n\nHere are the parking details for [property name]:\n- Spot: [parking details]\n- Overflow street parking: [street parking note]\n- Directions pin: [parking map link]\n\nIf you are arriving with a second vehicle, let me know ahead of time so I can share the nearest overnight garage.\n\nBest,\n[your name]",
+    "keyword": "/parking"
+  },
+  {
+    "name": "Early check-in and bag drop policy",
+    "text": "Hi [guest name],\n\nOur cleaning team finishes preparing [property name] right before standard check-in at [check-in time].\n\nIf they wrap up early on your arrival day, I will message you right away so you can head in at no extra charge. You are also welcome to drop bags after [bag drop time] if needed; just let me know what time you land.\n\nBest,\n[your name]",
+    "keyword": "/early"
+  },
+  {
+    "name": "Wi-Fi network, password, and TV setup",
+    "text": "Hi [guest name],\n\nHere is the Wi-Fi for [property name]:\n- Network: [Wi-Fi network]\n- Password: [Wi-Fi password]\n\nThe router sits [router location] if it ever needs a quick restart, and the TV is already connected so you can sign in to your own streaming apps.\n\nLet me know if you need anything else.\n\nBest,\n[your name]",
+    "keyword": "/wifi"
+  },
+  {
+    "name": "House rules summary",
+    "text": "Hi [guest name],\n\nJust a few quick house reminders for [property name] so everyone has a great stay:\n- Quiet hours: [quiet hours, e.g. 10:00 PM to 8:00 AM]\n- Smoking: no smoking or vaping indoors\n- Visitors: please keep overnight guests to the count on your booking\n- Trash and recycling: bins are located [bin location]\n\nThanks for treating the place like your own.\n\nBest,\n[your name]",
+    "keyword": "/rules"
+  },
+  {
+    "name": "Day-2 check-in message",
+    "text": "Hi [guest name],\n\nHope your first night at [property name] went well and that you found everything you needed. Is the temperature, Wi-Fi, and setup comfortable so far?\n\nMessage me anytime if anything is missing or needs attention.\n\nBest,\n[your name]",
+    "keyword": "/midstay"
+  },
+  {
+    "name": "Nearby coffee, groceries, and dining",
+    "text": "Hi [guest name],\n\nA few favorite spots near [property name]:\n- Coffee and breakfast: [coffee spot] ([walk time])\n- Groceries: [grocery store] ([walk time])\n- Dinner: [favorite restaurant] (worth booking ahead on weekends)\n\nHappy to suggest more if you are looking for a specific cuisine or neighborhood.\n\nBest,\n[your name]",
+    "keyword": "/local"
+  },
+  {
+    "name": "Maintenance or quick-fix reply",
+    "text": "Hi [guest name],\n\nThank you for letting me know about [issue] right away, and I am sorry for the hassle. I am arranging [fix or technician visit] now and will confirm the exact time within [timeframe].\n\nPlease let me know if there is anything I can do in the meantime to keep you comfortable.\n\nBest,\n[your name]",
+    "keyword": "/issue"
+  },
+  {
+    "name": "Late checkout request reply",
+    "text": "Hi [guest name],\n\nThanks for asking about a later checkout from [property name]. Standard checkout is [checkout time] so our cleaners have time before the next arrival.\n\nI checked the turnover schedule and can offer until [approved time] ([free or fee note]). Let me know if that works for your travel plans.\n\nBest,\n[your name]",
+    "keyword": "/late"
+  },
+  {
+    "name": "Night-before checkout steps",
+    "text": "Hi [guest name],\n\nWe hope you enjoyed your stay at [property name]. Just a quick reminder that checkout is tomorrow by [checkout time].\n\nBefore you head out:\n- Leave used towels in the bathroom (no need to strip the beds)\n- Load any dishes and start the dishwasher\n- Turn off lights, AC/heat, and appliances\n- Lock the front door behind you and drop me a quick message once you are on the road\n\nSafe travels!\n\nBest,\n[your name]",
+    "keyword": "/checkout"
+  },
+  {
+    "name": "Post-checkout thank-you and review follow-up",
+    "text": "Hi [guest name],\n\nThank you for staying at [property name] and for leaving the place in great shape. I have already left you a positive guest review.\n\nIf you have a minute to share a review of your stay, it helps other travelers find us. If there is anything we could make even better for next time, feel free to reply right here.\n\nHope to welcome you back,\n[your name]",
+    "keyword": "/review"
+  }
+]
