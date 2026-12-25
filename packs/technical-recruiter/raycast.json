@@ -1,72 +1,102 @@
 [
   {
-    "name": "Passive engineer outreach",
-    "text": "Hi [first name],\n\nI saw your work on [specific project or repo] at [company]. We are hiring a [role] at [hiring company] ([location / remote], comp band [range]) to own [concrete problem].\n\nOpen to a quick 15-minute chat next week to see if it is even worth exploring?\n\nBest,\n[Your name]",
+    "name": "First message to someone who isn't looking",
+    "text": "Hi [first name],\n\nI'm writing because of [something specific they did]. I'm hiring a [role] at [company] ([location], [pay range]), and the first thing they'd work on is [first project].\n\nWould a 15-minute call be worth it to you? A one-word no is fine too.\n\n[your name]",
     "keyword": "/reach"
   },
   {
-    "name": "Short follow-up bump",
-    "text": "Hi [first name],\n\nFloating this back up in case last week was busy. Still happy to share the engineering spec and comp range for the [role] role if you are curious, even if timing is later this year.\n\nBest,\n[Your name]",
-    "keyword": "/rping"
+    "name": "Note with a connection request",
+    "text": "Hi [first name], I hire for [company] and liked [something specific]. We're looking for a [role]. Can I send you the details? [your name]",
+    "keyword": "/connect"
   },
   {
-    "name": "Intro screen invite",
-    "text": "Hi [first name],\n\nGreat to hear from you. Let us set up a 25-minute intro call to walk through the team, roadmap, and what you are looking for next.\n\nGrab any time that fits your clock here: [scheduling link], or reply with two windows in your time zone.\n\nBest,\n[Your name]",
+    "name": "Follow-up with one new detail",
+    "text": "Hi [first name],\n\nOne thing I left out last time: [one new detail, such as who they'd report to].\n\nThe [role] role is still open and pays [pay range]. Is it worth a short call, or is this a bad moment?\n\n[your name]",
+    "keyword": "/nudge"
+  },
+  {
+    "name": "Last message",
+    "text": "Hi [first name],\n\nI'll leave it here so I don't fill your inbox. If the [role] role or a move in general gets interesting later, reply to this message and I'll pick it up from there.\n\nAll the best,\n[your name]",
+    "keyword": "/lastnote"
+  },
+  {
+    "name": "Ask who else would fit",
+    "text": "Hi [first name],\n\nThanks for the quick answer, that makes sense.\n\nIs there someone you've worked with who'd be good at this? It's a [role] at [company], [location], [pay range]. A name is enough, and I'll only say it came from you if you're happy with that.\n\n[your name]",
+    "keyword": "/whoelse"
+  },
+  {
+    "name": "Invite to a first call",
+    "text": "Hi [first name],\n\nGood to hear from you. The next step is a 20-minute call: I'll tell you about the team and the [role] role, and you tell me what you want next.\n\nPick a time here: [scheduling link]\nIf none of them work, send me two times and your time zone.\n\n[your name]",
     "keyword": "/screen"
   },
   {
-    "name": "Technical interview prep guide",
-    "text": "Hi [first name],\n\nHere is what to expect in your [duration]-minute technical session with [interviewer names] on [date and time zone]:\n- Format: [live pairing / architecture discussion / debugging]\n- Focus areas: [topics]\n- No trick whiteboard puzzles; feel free to use docs and your own editor.\n\nLet me know if you have any questions ahead of time.\n\nBest,\n[Your name]",
+    "name": "Ask for times",
+    "text": "Hi [first name],\n\nThe next step is a [length] interview with [interviewer]. Could you send me three times that suit you between [first day] and [last day], with your time zone? I'll confirm one of them by email.\n\n[your name]",
+    "keyword": "/times"
+  },
+  {
+    "name": "Interview confirmation",
+    "text": "Hi [first name],\n\nYour interview for the [role] role is confirmed.\n\nWhen: [day, time and time zone]\nWith: [interviewer and their job]\nWhere: [meeting link or address]\nHow long: [length]\n\nIf something comes up, reply here and we'll move it.\n\n[your name]",
+    "keyword": "/confirm"
+  },
+  {
+    "name": "Move an interview",
+    "text": "Hi [first name],\n\nI have to move our call on [day]. I'm sorry for the trouble.\n\nWould [new time] or [second new time] work? You can also pick any other time here: [scheduling link]\n\n[your name]",
+    "keyword": "/resched"
+  },
+  {
+    "name": "What to expect in the interview",
+    "text": "Hi [first name],\n\nHere's what to expect on [day]:\n\n- You'll speak with [interviewer], who [what they do on the team].\n- It takes [length] and covers [topics].\n- It helps to have [one useful example] ready. There's no need to prepare [what they can skip].\n\nAny questions before then, just reply.\n\n[your name]",
     "keyword": "/prep"
   },
   {
-    "name": "Take-home exercise instructions",
-    "text": "Hi [first name],\n\nHere is the take-home prompt we discussed: [link]. Please cap your time at [hours] hours; we care far more about clear tradeoffs and readable code than polish.\n\nSend back a repo link or zip whenever you are ready (target [target date]).\n\nBest,\n[Your name]",
-    "keyword": "/takehome"
-  },
-  {
-    "name": "Final loop confirmation",
-    "text": "Hi [first name],\n\nYour final interview loop is confirmed for [date]:\n- [Time 1]: [Interviewer 1] ([topic])\n- [Time 2]: [Interviewer 2] ([topic])\n- [Time 3]: [Hiring Manager] ([topic])\n\nVideo link for all sessions: [meeting link]. Looking forward to it.\n\nBest,\n[Your name]",
-    "keyword": "/onsite"
-  },
-  {
-    "name": "Post-interview decline with respect",
-    "text": "Hi [first name],\n\nThank you for spending time with our team for the [role] role. After reviewing the full loop, we have decided to move forward with another candidate whose background aligns more closely with [specific need].\n\nI appreciate your effort throughout the process and would be glad to stay in touch for future roles.\n\nBest,\n[Your name]",
-    "keyword": "/reject"
-  },
-  {
-    "name": "Compensation range transparency",
-    "text": "Hi [first name],\n\nFor full transparency upfront: the base salary band for this [role] role is [base range], plus [equity / bonus details], [benefits highlight]. Does that line up with what you are targeting?\n\nBest,\n[Your name]",
+    "name": "Answer about pay",
+    "text": "Hi [first name],\n\nGood question to ask now. The range for the [role] role is [pay range], plus [bonus, equity or benefits]. Where someone lands in it depends on [what decides it].\n\nIs that in line with what you're looking for?\n\n[your name]",
     "keyword": "/comp"
   },
   {
-    "name": "Hiring manager candidate brief",
-    "text": "Candidate: [Name] ({clipboard})\nRole: [Role]\nCurrent: [Title] at [Company]\nHighlights:\n- [Strength 1]\n- [Strength 2]\nComp target: [Target]\nNotice / timeline: [Timeline]\nRecommendation: [Advance to screen / Hold]",
+    "name": "No decision yet",
+    "text": "Hi [first name],\n\nThere's no decision yet, and I didn't want you to wonder. We're still waiting for [what is still open].\n\nI expect to know more by [day] and will write to you then either way.\n\n[your name]",
+    "keyword": "/nonews"
+  },
+  {
+    "name": "Questions for a new role",
+    "text": "[role], intake with [hiring manager]\n\nWhy the role is open: [new role or replacement]\nWhat they must get done in six months: [first results]\nMust have: [what they can't do the job without]\nCan be learned here: [what is only nice to have]\nPay range: [pay range]\nLocation: [location]\nInterviews, and who runs each: [steps]\nWho decides, and within how many days: [name and days]",
+    "keyword": "/intake"
+  },
+  {
+    "name": "Introduce a candidate to the hiring manager",
+    "text": "[candidate name] for [role]\n\nNow: [current job and company]\nProfile: [link]\nWhy I'm sending them: [what they did that matches the must-haves]\nWhat I'd still ask: [what the first call left open]\nPay they're looking for: [their number]\nCan start: [notice period]\n\nShall I book the first interview? A yes or no by [day] would help.",
     "keyword": "/hmbrief"
   },
   {
-    "name": "Offer call scheduling",
-    "text": "Hi [first name],\n\nThe team loved speaking with you and we have exciting news to share. Do you have 20 minutes today or tomorrow to walk through our formal offer details together?\n\nBest,\n[Your name]",
+    "name": "Ask for interview feedback",
+    "text": "Hi [hiring manager],\n\nHow was [candidate name] on [day]? Three short answers are enough:\n\n1. Would you hire them, and how sure are you?\n2. What did they say or do that shows it?\n3. What would you still want to check?\n\nI'd like to give them an answer by [answer day].\n\n[your name]",
+    "keyword": "/debrief"
+  },
+  {
+    "name": "No after an application",
+    "text": "Hi [first name],\n\nThank you for applying for the [role] role at [company]. We won't be taking your application further. We're going ahead with people who have more experience in [the requirement that decided it].\n\nThank you for the time you put into it, and good luck with your search.\n\n[your name]",
+    "keyword": "/passcv"
+  },
+  {
+    "name": "No after interviews",
+    "text": "Hi [first name],\n\nThank you for the time you gave us for the [role] role. We've decided to go with someone else.\n\nWhat the team liked: [a real strength]\nWhat decided it: [the job-related reason]\n\nIf you'd like to talk it through, I'm happy to call.\n\n[your name]",
+    "keyword": "/reject"
+  },
+  {
+    "name": "Offer",
+    "text": "Hi [first name],\n\nGood news: the team would like you to join [company] as [role].\n\nPay: [salary and bonus]\nStart date: [start date]\nLocation: [location]\nYou'd report to: [manager]\n\nThe written offer is attached. Shall we go through it together on [day]? I'd like to hear your questions before you decide, and an answer by [answer day] would be great.\n\n[your name]",
     "keyword": "/offer"
   },
   {
-    "name": "Referral thank-you",
-    "text": "Hi [referrer name],\n\nThank you for introducing [candidate name] for the [role] opening. I have reached out to them today and will keep you posted as they move through the process.\n\nBest,\n[Your name]",
-    "keyword": "/refthx"
-  },
-  {
-    "name": "Request candidate availability",
-    "text": "Hi [first name],\n\nCould you send 3 or 4 windows over the next few days when you are free for a [duration]-minute call, along with your time zone?\n\nBest,\n[Your name]",
-    "keyword": "/avail"
-  },
-  {
-    "name": "Reference check request",
-    "text": "Hi [reference name],\n\n[Candidate name] listed you as a reference for our [role] position at [company]. Would you have 15 minutes this week for a quick confidential call about working together?\n\nBest,\n[Your name]",
+    "name": "Reference request",
+    "text": "Hi [reference name],\n\n[candidate name] gave me your name as someone who worked closely with them. We're considering them for a [role] role at [company].\n\nCould you spare 10 minutes this week? I'd ask:\n\n1. What did you work on together?\n2. What are they better at than most people?\n3. What should their next manager help them with?\n4. Would you work with them again?\n\nAnswering by email is fine too.\n\n[your name]",
     "keyword": "/refchk"
   },
   {
-    "name": "Keep warm for future roles",
-    "text": "Hi [first name],\n\nTotally understand the timing is not right today. Mind if I check back in around [month] once [project / milestone] wraps up? Wishing you a great quarter.\n\nBest,\n[Your name]",
+    "name": "Write again when the time is right",
+    "text": "Hi [first name],\n\nWe spoke in [month], and you said you'd look again once [what had to change]. So here I am.\n\nI'm hiring a [role] at [company], [location], [pay range]. Would you like to hear more?\n\n[your name]",
     "keyword": "/keepwarm"
   }
 ]
