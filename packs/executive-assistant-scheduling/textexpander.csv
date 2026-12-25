@@ -1,81 +1,164 @@
 abbreviation,snippet,label
 "/eatz","Hi [first name],
 
-[Executive name] would love to connect for [30] minutes. Below are a few open windows (shown in [ET / PT / CET]):
+[executive name] would love to connect for [30] minutes. Below are open windows shown in [guest time zone] ([home time zone] for our side):
 - [Day 1]: [Time 1] or [Time 2]
 - [Day 2]: [Time 3]
 
-Let me know what fits your clock best and I will send the invite right over.
+Let me know what fits your clock best and I will send the invite right away, or grab any open slot here: [calendar link]
 
 Best,
-[Your name]","Multi-timezone availability offer"
+[your name]","Multi-timezone availability offer"
 "/earesch","Hi [first name],
 
-Apologies for the shift, an urgent conflict came up during our [day/time] slot. Could we move [meeting name] to one of these times instead?
+Apologies for the shift. An urgent conflict came up during our [day and time] slot for [meeting name]. Could we move to one of these times ([guest time zone]) instead?
 - [Option 1]
 - [Option 2]
 
-Thank you for the flexibility!
+You can also pick any open time here: [calendar link]. Thank you for the flexibility.
 
 Best,
-[Your name]","Polite calendar reschedule request"
-"/eadecl","Hi [first name],
-
-Thank you for thinking of [Executive name]. Their schedule is fully committed over the next few weeks, so they will have to pass on this one. Wishing you every success with [topic].
-
-Best,
-[Your name]","Graceful meeting decline"
-"/eabrief","**Meeting Brief ({date})**
-- **Who:** [Name, Title, Company] ({clipboard})
-- **Goal:** {cursor}
-- **Context / Last Touch:** 
-- **Key Questions / Asks:** ","Executive pre-meeting brief"
-"/eaintro","Hi [first name],
-
-[Executive name] thought it would be valuable to connect you with [Other person] regarding [specific topic]. Before I make the intro, would you like me to connect you two?
-
-Best,
-[Your name]","Double-opt-in introduction request"
-"/eaboard","Hi team,
-
-Reminder that final slides for the [date] Board meeting are due in the shared folder ([folder URL]) by [Day at Time TZ] so we can circulate the pre-read 48 hours ahead.
-
-Thanks,
-[Your name]","Board deck materials reminder"
-"/eatrav","**Travel Summary ([City], [Dates])**
-- **Outbound:** [Airline #] | Departs [Time] -> Arrives [Time] | Conf: `[CODE]`
-- **Hotel:** [Name, Address] | Conf: `[CODE]`
-- **Return:** [Airline #] | Departs [Time] -> Arrives [Time]
-- **Notes:** {cursor}","Travel itinerary card"
+[your name]","Polite calendar reschedule request"
 "/eaconf","Hi [first name],
 
-Confirming [meeting name] for tomorrow ([date]) at [time and time zone]. Video link / location: [link or address]. Let me know if anything changes on your end.
+Confirming [meeting name] with [executive name] for tomorrow ([day]) at [time and time zone].
+Location / video link: [link or address]
+
+Let me know if anything changes on your end.
 
 Best,
-[Your name]","Day-before meeting confirmation"
-"/eaact","Thanks all for joining today ({date}). Key decisions & action items:
-- [Owner]: {cursor} (by [date])
-- [Owner]: [task] (by [date])
+[your name]","Day-before meeting confirmation"
+"/eahold","Hi [first name],
 
-Next check-in: [date/time].","Action items & owner recap"
+I placed a tentative calendar hold on [day] at [time and time zone] for [meeting name] while [other party] confirms their travel. I will finalize or release the hold by [deadline].
+
+Best,
+[your name]","Tentative hold notice"
+"/eamulti","Hi [first names],
+
+Coordinating a [45]-minute call for [meeting topic] with [executive name]. Across [home time zone], [executive name] has these windows open:
+- [Window 1]
+- [Window 2]
+- [Window 3]
+
+Reply with whichever works for your principals and I will lock the invite and video link.
+
+Best,
+[your name]","Multi-party scheduling coordination"
+"/eadecl","Hi [first name],
+
+Thank you for thinking of [executive name]. Their schedule is fully committed over the next few weeks, so they will have to pass on [topic or event] this time. Wishing you every success with it.
+
+Best,
+[your name]","Graceful meeting decline"
+"/eaintro","Hi [first name],
+
+[executive name] thought it would be useful to connect you with [other person] ([other title]) regarding [specific topic]. Before I send the email intro, would you like me to connect you two?
+
+Best,
+[your name]","Double-opt-in introduction request"
 "/eabio","Hi [first name],
 
-Here are [Executive name]'s approved bio, title, and high-res headshot for the event page:
-- Name & Title: [Name, Title, Company]
-- Short Bio: [2-sentence bio]
-- Headshot link: [URL]
+Here are [executive name]'s approved bio, title, and headshot for [event name]:
+- Name and title: [executive name], [title], [company]
+- Short bio: [2-sentence bio]
+- High-res headshot: [headshot link]
+
+Let me know if your AV or press team needs anything else.
 
 Best,
-[Your name]","Conference speaker bio & headshot"
+[your name]","Conference speaker bio and headshot"
+"/eapress","Hi [first name],
+
+Thanks for reaching out to [executive name] about [show or publication]. To help us review quickly, could you share:
+1. The main topic and angle
+2. Recording format, length, and deadline
+3. Expected publication date
+
+I will review with [executive name] and follow up by [day].
+
+Best,
+[your name]","Press or podcast inquiry triage"
+"/eavendor","Hi [first name],
+
+Thanks for the note for [executive name]. We are not evaluating new [category] vendors this quarter, so I will keep your details on file and reach out if our team opens a review.
+
+Best,
+[your name]","Vendor sales pitch polite redirect"
+"/eabrief","Meeting Brief ([day])
+- Who: [name, title, company] ([profile link])
+- Goal: [desired outcome]
+- Context / last touch: [prior meeting or email]
+- Key questions or asks: [top 2 points]
+- Follow-up owner: [owner]","Executive pre-meeting brief"
+"/eatrav","Travel Summary ([city], [dates])
+- Outbound: [airline and flight] | Departs [time] -> Arrives [time] | Conf: [code]
+- Hotel: [hotel name and address] | Conf: [code]
+- Ground transport: [car service or transit]
+- Return: [airline and flight] | Departs [time] -> Arrives [time]
+- Notes: [key contacts or reminders]","Travel itinerary card"
 "/eavisit","Hi [first name],
 
-Looking forward to hosting you at our office ([full address]). Check in with building security in the lobby with photo ID and ask for [Name] on floor [X]. Nearest transit/parking: [details].
+Looking forward to hosting you at [company] ([office address]) on [day] at [time]. Please check in with lobby security with a photo ID and ask for [your name] on floor [floor]. Nearest transit / parking: [transit or garage].
+
+Call or text [phone or reception] if you need anything on arrival.
 
 Best,
-[Your name]","Office visitor arrival details"
+[your name]","Office visitor arrival details"
+"/eaagenda","Hi [first name],
+
+Ahead of [executive name]'s [meeting name] on [day], could you send a 3-bullet agenda and any pre-read links by [cutoff day and time]? That helps us make the most of the [length] slot.
+
+Thanks,
+[your name]","Pre-meeting agenda request"
+"/eadinner","Hi [first name],
+
+Confirming dinner with [executive name] on [day] at [time].
+- Restaurant: [restaurant name]
+- Address: [restaurant address]
+- Reservation under: [name on table]
+
+Please let me know if you have any dietary preferences or timing updates.
+
+Best,
+[your name]","Executive dinner or hospitality reservation"
+"/eaboard","Hi team,
+
+Reminder that final slides for the [board date] Board meeting are due in [folder link] by [deadline day and time] ([home time zone]) so we can circulate the full pre-read packet 48 hours ahead.
+
+Let me know if you need help formatting charts or metrics.
+
+Thanks,
+[your name]","Board deck materials reminder"
+"/eaact","Thanks everyone for joining [meeting name] today ([day]). Key decisions and owners:
+- [owner 1]: [action 1] (by [date 1])
+- [owner 2]: [action 2] (by [date 2])
+- Open question: [open item]
+
+Next check-in: [next date and time].","Action items and owner recap"
 "/eaexp","Hi Finance,
 
-Attached are receipts for [Executive name]'s [Month] corporate card statement (total: $[amount]). All travel and client meals are tagged with business purpose.
+Attached are the receipts for [executive name]'s [month] corporate card statement (total: [amount]). All travel, client meals, and subscriptions are tagged with business purpose and attendees.
+
+Let me know if any line item needs extra detail.
 
 Best,
-[Your name]","Expense & receipt batch cover note"
+[your name]","Expense and receipt batch cover note"
+"/eaoffsite","Hi team,
+
+Logistics for the [company] offsite ([dates] in [city]):
+- Hotel: [hotel name and address]
+- Kickoff session: [day and time] in [room]
+- Flight booking deadline: [deadline]
+- Expense cap / policy: [policy link]
+
+Reply with your arrival time and dietary preferences by [reply deadline].
+
+Best,
+[your name]","Team offsite logistics note"
+"/eagift","Hi [first name],
+
+[executive name] loved speaking with you at [event or meeting] and would like to send a small thank-you from [company]. What is the best shipping address for you this week?
+
+Best,
+[your name]","Client or speaker thank-you and gift note"
