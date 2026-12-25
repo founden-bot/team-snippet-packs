@@ -1,0 +1,124 @@
+abbreviation,snippet,label
+"/welcome","Hi [guest name],
+
+Thank you for booking [property name]. We are looking forward to hosting you from [check-in date] to [checkout date].
+
+I will send your door code, parking details, and Wi-Fi login 24 hours before arrival. In the meantime, let me know your rough arrival time or if you need any local tips for your trip.
+
+Best,
+[your name]","Booking confirmation and welcome"
+"/checkin","Hi [guest name],
+
+Everything is ready for your stay at [property name]. Check-in opens at [check-in time].
+
+Address: [street address]
+Entry code: [door code] (press the code on the front keypad, then turn the deadbolt)
+Parking: [parking details]
+
+Wi-Fi network: [Wi-Fi network]
+Wi-Fi password: [Wi-Fi password]
+
+Send me a quick message once you are inside so I know you made it in smoothly.
+
+Best,
+[your name]","Self check-in, address, and door code"
+"/parking","Hi [guest name],
+
+Here are the parking details for [property name]:
+- Spot: [parking details]
+- Overflow street parking: [street parking note]
+- Directions pin: [parking map link]
+
+If you are arriving with a second vehicle, let me know ahead of time so I can share the nearest overnight garage.
+
+Best,
+[your name]","Parking spot and arrival directions"
+"/early","Hi [guest name],
+
+Our cleaning team finishes preparing [property name] right before standard check-in at [check-in time].
+
+If they wrap up early on your arrival day, I will message you right away so you can head in at no extra charge. You are also welcome to drop bags after [bag drop time] if needed; just let me know what time you land.
+
+Best,
+[your name]","Early check-in and bag drop policy"
+"/wifi","Hi [guest name],
+
+Here is the Wi-Fi for [property name]:
+- Network: [Wi-Fi network]
+- Password: [Wi-Fi password]
+
+The router sits [router location] if it ever needs a quick restart, and the TV is already connected so you can sign in to your own streaming apps.
+
+Let me know if you need anything else.
+
+Best,
+[your name]","Wi-Fi network, password, and TV setup"
+"/rules","Hi [guest name],
+
+Just a few quick house reminders for [property name] so everyone has a great stay:
+- Quiet hours: [quiet hours, e.g. 10:00 PM to 8:00 AM]
+- Smoking: no smoking or vaping indoors
+- Visitors: please keep overnight guests to the count on your booking
+- Trash and recycling: bins are located [bin location]
+
+Thanks for treating the place like your own.
+
+Best,
+[your name]","House rules summary"
+"/midstay","Hi [guest name],
+
+Hope your first night at [property name] went well and that you found everything you needed. Is the temperature, Wi-Fi, and setup comfortable so far?
+
+Message me anytime if anything is missing or needs attention.
+
+Best,
+[your name]","Day-2 check-in message"
+"/local","Hi [guest name],
+
+A few favorite spots near [property name]:
+- Coffee and breakfast: [coffee spot] ([walk time])
+- Groceries: [grocery store] ([walk time])
+- Dinner: [favorite restaurant] (worth booking ahead on weekends)
+
+Happy to suggest more if you are looking for a specific cuisine or neighborhood.
+
+Best,
+[your name]","Nearby coffee, groceries, and dining"
+"/issue","Hi [guest name],
+
+Thank you for letting me know about [issue] right away, and I am sorry for the hassle. I am arranging [fix or technician visit] now and will confirm the exact time within [timeframe].
+
+Please let me know if there is anything I can do in the meantime to keep you comfortable.
+
+Best,
+[your name]","Maintenance or quick-fix reply"
+"/late","Hi [guest name],
+
+Thanks for asking about a later checkout from [property name]. Standard checkout is [checkout time] so our cleaners have time before the next arrival.
+
+I checked the turnover schedule and can offer until [approved time] ([free or fee note]). Let me know if that works for your travel plans.
+
+Best,
+[your name]","Late checkout request reply"
+"/checkout","Hi [guest name],
+
+We hope you enjoyed your stay at [property name]. Just a quick reminder that checkout is tomorrow by [checkout time].
+
+Before you head out:
+- Leave used towels in the bathroom (no need to strip the beds)
+- Load any dishes and start the dishwasher
+- Turn off lights, AC/heat, and appliances
+- Lock the front door behind you and drop me a quick message once you are on the road
+
+Safe travels!
+
+Best,
+[your name]","Night-before checkout steps"
+"/review","Hi [guest name],
+
+Thank you for staying at [property name] and for leaving the place in great shape. I have already left you a positive guest review.
+
+If you have a minute to share a review of your stay, it helps other travelers find us. If there is anything we could make even better for next time, feel free to reply right here.
+
+Hope to welcome you back,
+[your name]","Post-checkout thank-you and review follow-up"
