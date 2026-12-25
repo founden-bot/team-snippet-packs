@@ -1,62 +1,102 @@
 [
   {
+    "name": "Discovery lead intake questions",
+    "text": "Hi [first name],\n\nThanks for reaching out to [agency]. To make our first call productive, could you share a quick line on:\n1. What you want to build or improve\n2. Your target launch date\n3. Rough budget range\n\nOnce I have those, feel free to grab a slot here: [calendar link].\n\nBest,\n[your name]",
+    "keyword": "/leadq"
+  },
+  {
+    "name": "Proposal follow-up",
+    "text": "Hi [first name],\n\nChecking in on the proposal [agency] sent on [day] for [project]. Happy to clarify timeline, deliverables, or trim phase one to fit an earlier start date. Book 15 minutes anytime: [calendar link].\n\nBest,\n[your name]",
+    "keyword": "/propfol"
+  },
+  {
+    "name": "Deposit invoice before locking dates",
+    "text": "Hi [first name],\n\nAttached is the signed scope and the [50%] kickoff deposit invoice ([invoice link]). As soon as the deposit clears, [agency] locks [start date] on the production schedule and starts onboarding.\n\nBilling questions can always go to [billing email].\n\nBest,\n[your name]",
+    "keyword": "/deposit"
+  },
+  {
     "name": "Project kickoff welcome",
-    "text": "Hi [first name],\n\nExcited to get started on [project]. Here is everything we need for week one:\n- Shared folder / workspace: [link]\n- Kickoff call: [date and time zone]\n- Assets needed from your side: {cursor}\n\nI will send a brief progress update every [Friday] so you always know where things stand.\n\nBest,\n[Your name]",
+    "text": "Hi [first name],\n\nExcited to kick off [project] with you. Here is everything for week one:\n- Shared workspace & docs: [workspace link]\n- Kickoff call: [date and time zone]\n- Access & assets needed from your side: [items needed]\n\nYou will receive a concise status update every [update day] so you always know where milestones stand.\n\nBest,\n[your name] ([agency])",
     "keyword": "/kickoff"
   },
   {
+    "name": "Asset and access checklist nudge",
+    "text": "Hi [first name],\n\nQuick reminder on the remaining items needed to stay on schedule for [milestone date]:\n- [item 1]\n- [item 2]\n\nDrop them into [workspace link] when ready. If anything takes longer than [day], let me know so we can adjust the timeline cleanly.\n\nBest,\n[your name]",
+    "keyword": "/assets"
+  },
+  {
     "name": "Weekly client status update",
-    "text": "Hi [first name],\n\nWeekly update for [project] ({date}):\n- Completed this week: {cursor}\n- Up next week:\n- Needed from your side:\n- Timeline status: On track for [milestone date]\n\nBest,\n[Your name]",
+    "text": "Hi [first name],\n\nWeekly update for [project] ([date]):\n- Completed this week: [completed items]\n- Up next week: [next items]\n- Decisions or feedback needed from you: [client items]\n- Timeline: [On track / Adjusted] for [milestone date]\n\nBest,\n[your name]",
     "keyword": "/wkupd"
   },
   {
+    "name": "Request structured client feedback",
+    "text": "Hi [first name],\n\n[deliverable] is ready for your review here: [review link]\n\nTo keep us on track for [milestone date], please consolidate all stakeholder comments in one pass by [feedback deadline]. Let me know if a 15-minute walkthrough helps: [calendar link].\n\nBest,\n[your name]",
+    "keyword": "/revreq"
+  },
+  {
+    "name": "Meeting notes and action items recap",
+    "text": "Hi [first name],\n\nQuick summary from today's [project] sync:\n- Decisions confirmed: [decisions]\n- [agency] next actions: [our actions] (by [date])\n- Your team's actions: [client actions] (by [date])\n\nReply if I missed any detail.\n\nBest,\n[your name]",
+    "keyword": "/mtgsum"
+  },
+  {
+    "name": "Timeline shift heads-up due to delayed input",
+    "text": "Hi [first name],\n\nFlagging a quick schedule note for [project]: since [pending approval or asset] is still open, our target delivery for [milestone] shifts by [days] days to [new date]. Once we receive it, we resume immediately.\n\nBest,\n[your name]",
+    "keyword": "/slipnote"
+  },
+  {
+    "name": "Out-of-office and backup contact notice",
+    "text": "Quick heads-up: I will be out of office from [start date] through [end date]. All deliverables due before then will be sent by [date]. For anything urgent while I am away, [backup name] at [agency] has full context on [project].",
+    "keyword": "/ooonote"
+  },
+  {
     "name": "Polite scope change order",
-    "text": "Hi [first name],\n\nHappy to add [new request] to the project. Because it sits outside our original [SOW / milestone] scope, here are two clean options:\n1. Add it as a separate change order for [amount] (+[days] to the timeline)\n2. Swap it in place of [existing deliverable] to keep budget and dates unchanged\n\nLet me know which you prefer and I will adjust the plan.\n\nBest,\n[Your name]",
+    "text": "Hi [first name],\n\nHappy to add [new request] to [project]. Because it sits outside our signed [SOW / retainer] scope, here are two clean options:\n1. Add it as a change order for [amount] (+[days] days to the timeline)\n2. Swap it in place of [existing deliverable] to keep budget and launch date unchanged\n\nLet me know which option you prefer and I will update the plan.\n\nBest,\n[your name]",
     "keyword": "/scope"
   },
   {
+    "name": "Retainer hours utilization alert (80%)",
+    "text": "Hi [first name],\n\nQuick retainer check for [month]: we have used [used hours] of your [total hours] monthly hours ([remaining hours] remaining). Here is how we recommend spending the remaining time before month-end: [priority list].\n\nLet me know if you want to keep to the cap or approve extra hours at [hourly rate].\n\nBest,\n[your name]",
+    "keyword": "/hours80"
+  },
+  {
     "name": "Gentle invoice reminder (7 days)",
-    "text": "Hi [first name],\n\nQuick nudge on invoice #[number] ([amount], due [due date]). Resending the link here in case it got buried: [invoice link]. Let me know if AP needs anything else from my side.\n\nBest,\n[Your name]",
+    "text": "Hi [first name],\n\nQuick nudge on invoice #[number] ([amount], due [due date]). Resending the link here in case it got buried: [invoice link]. Let [billing email] know if AP needs anything else from [agency].\n\nBest,\n[your name]",
     "keyword": "/inv7"
   },
   {
     "name": "Firm invoice follow-up (14+ days)",
-    "text": "Hi [first name],\n\nFollowing up on invoice #[number] for [amount], which is now [days] days past due (original due date [due date]). Could you confirm the scheduled payment date with your billing team? Invoice link: [invoice link].\n\nThanks,\n[Your name]",
+    "text": "Hi [first name],\n\nFollowing up on invoice #[number] for [amount], which is now [days] days past due (original due date [due date]). Could you confirm the scheduled payment date with your finance team and copy [billing email]? Invoice link: [invoice link].\n\nThanks,\n[your name]",
     "keyword": "/inv14"
   },
   {
-    "name": "Deposit invoice before starting",
-    "text": "Hi [first name],\n\nAttached is the signed scope and the [50%] deposit invoice ([invoice link]). As soon as the deposit clears, I will lock [start date] on my calendar and kick off.\n\nBest,\n[Your name]",
-    "keyword": "/deposit"
+    "name": "Pause work notice on overdue balance",
+    "text": "Hi [first name],\n\nInvoice #[number] ([amount]) is now [days] days past due. Per our agreement, [agency] pauses active work on [project] until payment clears ([invoice link]). Reply to [billing email] with confirmation and we will restart right away.\n\nBest,\n[your name]",
+    "keyword": "/invpause"
   },
   {
-    "name": "Testimonial request",
-    "text": "Hi [first name],\n\nIt was a pleasure shipping [project] with you. If you are happy with how it turned out, would you be open to sharing 2 or 3 sentences I can quote on my site (what problem we solved and the result)?\n\nThank you!\n[Your name]",
-    "keyword": "/testim"
+    "name": "Pre-launch QA and sign-off request",
+    "text": "Hi [first name],\n\n[project] passed our internal QA checklist on staging ([staging link]). Reply with a quick 'approved to launch' and we will push live on [launch date and time zone].\n\nBest,\n[your name]",
+    "keyword": "/launchok"
   },
   {
     "name": "Project handoff summary",
-    "text": "Hi [first name],\n\nEverything for [project] is now live and handed over:\n- Final deliverables / repo: [link]\n- Admin logins / documentation: [link]\n- Bug-fix warranty window: [30 days through date]\n\nThanks again for a great collaboration.\n\nBest,\n[Your name]",
+    "text": "Hi [first name],\n\nEverything for [project] is now live and handed over:\n- Final deliverables & repository: [deliverables link]\n- Admin credentials & runbook: [docs link]\n- Included bug-fix support window: [warranty window]\n\nThanks again for a great collaboration.\n\nBest,\n[your name] ([agency])",
     "keyword": "/handoff"
   },
   {
     "name": "Retainer renewal check-in",
-    "text": "Hi [first name],\n\nOur current retainer runs through [date]. Here is what we shipped over the last cycle: {cursor}. Would you like to roll into [next month / quarter] under the same terms?\n\nBest,\n[Your name]",
+    "text": "Hi [first name],\n\nOur current [agency] retainer runs through [end date]. Over this cycle we shipped [key outcomes]. Would you like to roll into [next quarter / month] on the same terms, or hop on a 15-minute planning call? [calendar link]\n\nBest,\n[your name]",
     "keyword": "/retainer"
   },
   {
-    "name": "Proposal follow-up",
-    "text": "Hi [first name],\n\nChecking in on the proposal I sent over on [day] for [project]. Happy to clarify timeline, deliverables, or trim scope to fit a smaller first phase if helpful.\n\nBest,\n[Your name]",
-    "keyword": "/propfol"
+    "name": "Client testimonial request",
+    "text": "Hi [first name],\n\nIt was a pleasure shipping [project] with you. If you are happy with the result, would you be open to sharing 2 or 3 sentences [agency] can quote (what problem we solved and the outcome)?\n\nThank you,\n[your name]",
+    "keyword": "/testim"
   },
   {
-    "name": "Out-of-office heads-up",
-    "text": "Quick heads-up: I will be out of office from [start date] through [end date] with limited email access. Any deliverables due before then will be sent by [date], and I will pick back up on [return date].",
-    "keyword": "/ooonote"
-  },
-  {
-    "name": "Discovery lead intake questions",
-    "text": "Hi [first name],\n\nThanks for reaching out! To make our first call productive, could you share a quick line on:\n1. What you want to build or improve\n2. Target launch window\n3. Rough budget range\n\nOnce I see those, I will send a few times to talk.\n\nBest,\n[Your name]",
-    "keyword": "/leadq"
+    "name": "Warm referral ask",
+    "text": "Hi [first name],\n\nReally appreciate the kind words on [project]. [agency] has room for one new [service type] engagement starting [month]. If another founder or team lead in your circle needs help with [problem], an intro would mean a lot.\n\nBest,\n[your name]",
+    "keyword": "/refask"
   }
 ]
