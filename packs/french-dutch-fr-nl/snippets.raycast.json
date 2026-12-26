@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Support FR: Accusé de réception",
+    "keyword": "/accuse",
+    "text": "Bonjour [Prénom],\n\nMerci pour votre message du {date}. Votre demande est enregistrée sous la référence [Numéro] et notre équipe revient vers vous d'ici [Délai].\n\nBien cordialement,\n[Votre nom]"
+  },
+  {
+    "name": "Support FR: Suivi de colis",
+    "keyword": "/suivi",
+    "text": "Bonjour [Prénom],\n\nVotre commande [Numéro] est en cours d'acheminement. Vous pouvez la suivre ici :\n{clipboard}\n\nN'hésitez pas à répondre à ce message si besoin."
+  },
+  {
+    "name": "Support FR: Confirmation de remboursement",
+    "keyword": "/remb",
+    "text": "Bonjour [Prénom],\n\nLe remboursement de votre commande [Numéro] vient d'être validé. Il apparaîtra sur votre relevé bancaire sous 5 à 10 jours ouvrés.\n\nBien cordialement,\n[Votre nom]"
+  },
+  {
+    "name": "Vinted FR: Article disponible + envoi rapide",
+    "keyword": "/vinteddispo",
+    "text": "Bonjour ! Oui, l'article est toujours disponible. Je peux l'expédier sous 24h via [Mondial Relay / Chronopost]. N'hésitez pas si vous souhaitez des mesures précises."
+  },
+  {
+    "name": "Vinted FR: Contre-offre polie",
+    "keyword": "/vintedprix",
+    "text": "Bonjour, merci pour votre proposition ! Compte tenu de l'état de l'article, je peux descendre jusqu'à [Prix] € si vous validez aujourd'hui. Dites-moi si cela vous convient."
+  },
+  {
+    "name": "Airbnb FR: Instructions d'arrivée",
+    "keyword": "/airbnbfr",
+    "text": "Bonjour [Prénom],\n\nVoici les instructions pour votre arrivée le [Date] à partir de [Heure] :\n- Adresse : [Adresse]\n- Accès : [Boîte à clés / Digicode]\n- Wi-Fi : [Réseau] / [Mot de passe]\n\nBon voyage !"
+  },
+  {
+    "name": "Pro FR: Proposition de créneaux",
+    "keyword": "/rdvfr",
+    "text": "Bonjour [Prénom],\n\nVoici trois créneaux disponibles (heure de Paris) :\n- [Jour 1] à [Heure 1]\n- [Jour 2] à [Heure 2]\n- [Jour 3] à [Heure 3]\n\nLequel vous convient le mieux ?"
+  },
+  {
+    "name": "Compta FR: Envoi de facture",
+    "keyword": "/facturefr",
+    "text": "Bonjour [Prénom],\n\nVeuillez trouver ci-joint la facture n° [Numéro] pour [Période / Prestation], payable sous [Délai] jours.\n\nBien cordialement,\n[Votre nom]"
+  },
+  {
+    "name": "Support NL: Ontvangstbevestiging",
+    "keyword": "/ontvangst",
+    "text": "Hoi [Naam],\n\nBedankt voor je bericht op {date}. We hebben je vraag geregistreerd onder nummer [Ticketnummer] en komen binnen [Termijn] bij je terug.\n\nMet vriendelijke groet,\n[Je naam]"
+  },
+  {
+    "name": "Support NL: Track & Trace update",
+    "keyword": "/track",
+    "text": "Hoi [Naam],\n\nJe bestelling [Bestelnummer] is onderweg. Via deze link volg je het pakket live:\n{clipboard}\n\nLaat het gerust weten als we nog ergens mee kunnen helpen."
+  },
+  {
+    "name": "Support NL: Terugbetaling bevestigd",
+    "keyword": "/retour",
+    "text": "Hoi [Naam],\n\nWe hebben de terugbetaling voor bestelling [Bestelnummer] vandaag verwerkt. Het bedrag staat binnen 3 tot 5 werkdagen weer op je rekening.\n\nMet vriendelijke groet,\n[Je naam]"
+  },
+  {
+    "name": "Marktplaats / Vinted NL: Bod beleefd afwijzen",
+    "keyword": "/mpbod",
+    "text": "Hoi! Bedankt voor je bod. Voor [Minimumprijs] mag hij direct weg (inclusief snelle verzending of ophalen in [Plaats]). Laat maar weten of dat past!"
+  },
+  {
+    "name": "Marktplaats NL: Ophaalafspraak",
+    "keyword": "/mpophalen",
+    "text": "Hoi [Naam], fijn dat je hem wilt overnemen! Ophalen kan in [Plaats] op [Dag/Tijd]. Stuur een berichtje als je onderweg bent, dan geef ik het huisnummer door."
+  },
+  {
+    "name": "Airbnb NL: Incheckinstructies",
+    "keyword": "/airbnbnl",
+    "text": "Hoi [Naam],\n\nWelkom! Hierbij de gegevens voor je aankomst op [Datum] vanaf [Tijd]:\n- Adres: [Adres]\n- Sleutel: [Sleutelkluis / Code]\n- Wi-Fi: [Netwerk] / [Wachtwoord]\n\nGoede reis gewenst!"
+  },
+  {
+    "name": "Zakelijk NL: Overleg inplannen",
+    "keyword": "/afspraak",
+    "text": "Hoi [Naam],\n\nZullen we even kort bellen? Deze momenten schikken mij (Nederlandse tijd):\n- [Dag 1] om [Tijd 1]\n- [Dag 2] om [Tijd 2]\n- [Dag 3] om [Tijd 3]\n\nWelke past voor jou het beste?"
+  },
+  {
+    "name": "Administratie NL: Factuur versturen",
+    "keyword": "/factuurnl",
+    "text": "Beste [Naam],\n\nIn de bijlage vind je factuur [Factuurnummer] voor [Omschrijving] met een betalingstermijn van [Aantal] dagen.\n\nMet vriendelijke groet,\n[Je naam]"
+  }
+]
