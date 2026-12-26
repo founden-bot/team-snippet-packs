@@ -200,3 +200,19 @@ slashtype-convert my-textexpander.csv --to slashtype -o slashtype.json --seats 1
 ```
 
 Sync unlimited snippets across your team: **$39 once** (Personal, up to 5 computers), **$99/yr Team Starter** (up to 10 computers for new teams through 31 March 2027), or **$240/yr Team** (up to 25 computers) at [slashtype.co/pricing](https://slashtype.co/pricing?utm_source=github-team-packs).
+
+
+## International (DACH, Japan, France, Netherlands) & Practitioner Local-Only Packs (v1.4.0)
+
+New CC0 multi-format packs (CSV, Raycast JSON, Espanso YAML, Slashtype JSON) for non-English Mac/Windows teams and privacy-sensitive practitioners leaving per-seat TextExpander or PhraseExpress subscriptions:
+
+| Pack | Language / Vertical | Shortcuts | Live Guide & Direct Checkout |
+|---|---|---|---|
+| [`packs/dach-de/`](packs/dach-de/) | German / DACH (Support, Kanzlei, Steuerberatung, Praxis, HR) | 18 | [PhraseExpress Alternative (DE)](https://slashtype.co/de/phraseexpress-alternative?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140) |
+| [`packs/japan-ja/`](packs/japan-ja/) | Japanese / JP (ビジネス敬語・サポート・民泊・開発, CJK/IME-safe) | 20 | [TextExpander 買い切り代替 (JA)](https://slashtype.co/ja/textexpander-mac?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140) |
+| [`packs/french-dutch-fr-nl/`](packs/french-dutch-fr-nl/) | French & Dutch (Support, Vinted/Marktplaats, Airbnb, Thunderbird) | 16 | [FR Alternative](https://slashtype.co/fr/alternative-textexpander-mac?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140) · [NL Alternatief](https://slashtype.co/nl/textexpander-alternatief-mac?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140) |
+| [`packs/clinical-soap-local/`](packs/clinical-soap-local/) | Clinical & Therapy (Zero-PHI SOAP/DAP/BIRP/MSE, local-only) | 20 | [Clinical Notes Mac Guide](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140) |
+| [`packs/legal-contracts/`](packs/legal-contracts/) | Legal & Law Firms (Engagement, Redlines, Discovery, Billing) | 12 | [Legal Mac Guide](https://slashtype.co/legal-text-expander-mac?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140) |
+
+- **One-time Personal Lifetime ($39 once for 5 Macs/PCs — or $19 via StartupPerks code `STARTUPPERKS`):** https://slashtype.co/deal/startupperks?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140
+- **Flat Team Starter ($99/yr for up to 10 computers) & Team ($240/yr for up to 25 computers):** https://slashtype.co/teams?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140
