@@ -177,3 +177,12 @@ Private-practice therapists, psychologists, nurse practitioners, and telehealth 
 - **No account required on 1 Mac:** All 20 templates fit locally in `own.json` on Slashtype for Mac (v0.3.17+) with zero cloud sync (or unlimited local-only templates via [Setapp](https://slashtype.co/setapp?utm_source=github-team-snippet-packs)).
 - **Optional multi-Mac sync of blank shells:** $39 once for life (up to 5 computers) or $240/year flat for group practices (up to 25 computers) vs $60 to $120/clinician/year for TextExpander.
 - **HIPAA / BAA honesty:** Slashtype is not a HIPAA Business Associate and does not sign BAAs. Keep zero patient names or PHI in snippets; type all client details directly inside your EHR.
+## Remote MCP Connectors (Claude, ChatGPT, Cursor, VS Code & Glama)
+
+Browse packs, check exports, or search and save snippets in your personal synced library directly from AI assistants:
+
+- **Personal Library MCP (`co.slashtype/library@1.0.0`, OAuth 2.1):** `https://slashtype.co/api/mcp/library` — [Setup Guide](https://slashtype.co/claude?utm_source=github-team-snippet-packs) | [Glama Connector](https://glama.ai/mcp/connectors/co.slashtype/library)
+- **Public Packs & Switcher MCP (`co.slashtype/slashtype@1.3.0`):** `https://slashtype.co/api/mcp` — [Glama Connector](https://glama.ai/mcp/connectors/co.slashtype/slashtype)
+
+[![Slashtype Personal Snippet Library MCP connector](https://glama.ai/mcp/connectors/co.slashtype/library/badges/score.svg)](https://glama.ai/mcp/connectors/co.slashtype/library)
+[![Slashtype Mac & Team Snippet Packs MCP connector](https://glama.ai/mcp/connectors/co.slashtype/slashtype/badges/score.svg)](https://glama.ai/mcp/connectors/co.slashtype/slashtype)
