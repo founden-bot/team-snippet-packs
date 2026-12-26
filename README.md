@@ -109,7 +109,7 @@ Slashtype hosts a free, public, read-only **Streamable HTTP MCP server** at `htt
 | --- | --- | --- | --- |
 | **Slashtype** | Free (20 snippets, 1 Mac); **$39 once for life** (5 Macs); **$240/yr flat Team** (25 Macs) | Built-in cloud sync (any Apple ID) + local offline cache | Native |
 | **TextExpander** | Free (5 snippets); Pro **$60/yr**; Business **$120/user/yr** (checked 12 Dec 2026) | Account sync | CSV & `.textexpander` ([TextExpander alternative guide](https://slashtype.co/textexpander-alternative)) |
-| **Typinator** | **$59.99 once** (current major version, 2 Macs) or $39.99/yr | Your own iCloud / Dropbox / OneDrive / NAS folder | CSV / TSV ([Typinator alternative](https://slashtype.co/typinator-alternative)) |
+| **Typinator** | **$59.99 once** (2 Macs) / $39.99/yr (private use only; **$79.99/yr per person** for work) | Your own iCloud / Dropbox / OneDrive / NAS folder | CSV / TSV ([Typinator alternative](https://slashtype.co/typinator-alternative)) |
 | **aText** | **$29.99 once** (5 computers) or $4.99/yr | Your own iCloud / Dropbox / Google Drive folder | CSV ([aText alternative](https://slashtype.co/atext-alternative)) |
 | **Espanso** | Free & open source (GPL-3.0) | None built in (sync YAML folder via cloud drive or Git) | YAML ([Espanso alternative](https://slashtype.co/espanso-alternative)) |
 | **Raycast Snippets** | Free on 1 Mac; Cloud Sync requires **Raycast Pro ($96/yr)** | Raycast Pro Cloud Sync | Export Snippets JSON ([Raycast snippets sync](https://slashtype.co/raycast-snippets)) |
