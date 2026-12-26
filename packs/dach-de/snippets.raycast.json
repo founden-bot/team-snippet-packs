@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Support: Eingangsbestätigung",
+    "keyword": "/danke",
+    "text": "Guten Tag [Name],\n\nvielen Dank für Ihre Nachricht vom {date}. Wir haben Ihr Anliegen unter der Ticketnummer [Ticketnummer] erfasst und melden uns bis [Zeitpunkt] mit einer Lösung zurück.\n\nViele Grüße\n[Ihr Name]"
+  },
+  {
+    "name": "Support: Bestell- & Lieferstatus",
+    "keyword": "/status",
+    "text": "Guten Tag [Name],\n\nihre Bestellung [Bestellnummer] befindet sich aktuell im Versand. Über diesen Link können Sie die Sendung live verfolgen:\n{clipboard}\n\nBei Rückfragen antworten Sie einfach kurz auf diese E-Mail."
+  },
+  {
+    "name": "Support: Rücksendung & Erstattung",
+    "keyword": "/retoure",
+    "text": "Guten Tag [Name],\n\nselbstverständlich erstatten wir Ihre Bestellung [Bestellnummer]. Nutzen Sie für die kostenlose Rücksendung bitte Ihr Rücksendeetikett ({clipboard}). Sobald das Paket eintrifft, veranlassen wir die Gutschrift innerhalb von 3 Werktagen."
+  },
+  {
+    "name": "Support: Rückrufangebot",
+    "keyword": "/rueckruf",
+    "text": "Guten Tag [Name],\n\ndas klären wir am schnellsten in einem kurzen Telefonat. Wann passt es Ihnen heute oder morgen am besten? Alternativ erreichen Sie uns direkt unter [Telefonnummer]."
+  },
+  {
+    "name": "Allgemein: Terminvorschläge",
+    "keyword": "/termin",
+    "text": "Hallo [Name],\n\ngerne sprechen wir kurz dazu. Passen Ihnen einer dieser Termine (MEZ)?\n- [Tag 1], [Uhrzeit 1]\n- [Tag 2], [Uhrzeit 2]\n\nOder buchen Sie direkt hier: {clipboard}"
+  },
+  {
+    "name": "Kanzlei: Mandatsbestätigung",
+    "keyword": "/mandat",
+    "text": "Sehr geehrte(r) [Name],\n\nvielen Dank für die Übermittlung Ihrer Unterlagen zum Aktenzeichen [Aktenzeichen]. Wir bestätigen den Eingang am {date} und prüfen den Sachverhalt kurzfristig. Eine erste Einschätzung erhalten Sie bis [Datum]."
+  },
+  {
+    "name": "Kanzlei: Frist- & Unterlagenerinnerung",
+    "keyword": "/frist",
+    "text": "Sehr geehrte(r) [Name],\n\nzur Wahrung der laufenden Frist am [Fristdatum] (Az. [Aktenzeichen]) benötigen wir noch folgende Unterlagen: [Unterlagen]. Bitte senden Sie uns diese spätestens bis [Rücklaufdatum]."
+  },
+  {
+    "name": "Steuerberatung: Fehlende Belege",
+    "keyword": "/beleg",
+    "text": "Hallo [Name],\n\nfür die Buchhaltung [Monat/Jahr] fehlen uns noch folgende Einzelbelege:\n- [Lieferant / Betrag 1]\n- [Lieferant / Betrag 2]\n\nBitte laden Sie die PDFs bis [Datum] hoch, damit wir die Voranmeldung pünktlich fertigstellen können."
+  },
+  {
+    "name": "Buchhaltung: Rechnungsversand",
+    "keyword": "/rechnung",
+    "text": "Guten Tag [Name],\n\nanbei erhalten Sie unsere Rechnung Nr. [Rechnungsnummer] vom {date} über [Betrag]. Bitte überweisen Sie den Betrag unter Angabe der Rechnungsnummer bis zum [Fälligkeitsdatum]. Vielen Dank für die gute Zusammenarbeit."
+  },
+  {
+    "name": "Buchhaltung: Freundliche Zahlungserinnerung",
+    "keyword": "/mahnung",
+    "text": "Guten Tag [Name],\n\nsicher ist es im Alltag untergegangen: Unsere Rechnung Nr. [Rechnungsnummer] vom [Rechnungsdatum] über [Betrag] ist noch offen. Bitte prüfen Sie kurz die Überweisung bis [Datum]. Sollte die Zahlung bereits erfolgt sein, betrachten Sie diese Nachricht als gegenstandslos."
+  },
+  {
+    "name": "Buchhaltung: Bankverbindung",
+    "keyword": "/iban",
+    "text": "Kontoinhaber: [Firmenname]\nIBAN: [IBAN]\nBIC: [BIC]\nVerwendungszweck: [Rechnungsnummer]"
+  },
+  {
+    "name": "Praxis: Terminbestätigung",
+    "keyword": "/praxis",
+    "text": "Guten Tag [Name],\n\nwir bestätigen Ihren Termin am [Datum] um [Uhrzeit] in unserer Praxis ([Adresse]). Bitte bringen Sie Ihre Versichertenkarte sowie relevante Vorbefunde mit. Sollten Sie verhindert sein, sagen Sie bitte mindestens 24 Stunden vorher ab."
+  },
+  {
+    "name": "Praxis: Befund liegt vor",
+    "keyword": "/befund",
+    "text": "Guten Tag [Name],\n\nIhr Befund vom [Datum] liegt uns nun vor. Bitte vereinbaren Sie telefonisch oder per Antwort auf diese Nachricht einen kurzen Besprechungstermin für [Zeitraum]."
+  },
+  {
+    "name": "Praxis: Folgerezept bereit",
+    "keyword": "/rezept",
+    "text": "Guten Tag [Name],\n\nIhr angefordertes Folgerezept ([Medikament]) ist ab [Datum/Uhrzeit] auf Ihrer elektronischen Gesundheitskarte freigeschaltet bzw. abholbereit."
+  },
+  {
+    "name": "HR: Eingangsbestätigung Bewerbung",
+    "keyword": "/bewerbung",
+    "text": "Hallo [Name],\n\nvielen Dank für Ihre Bewerbung als [Position] am {date}. Wir sichten Ihre Unterlagen sorgfältig und geben Ihnen innerhalb von [Anzahl] Werktagen eine persönliche Rückmeldung."
+  },
+  {
+    "name": "HR: Einladung zum Kennenlernen",
+    "keyword": "/interview",
+    "text": "Hallo [Name],\n\nIhr Profil für die Rolle [Position] hat uns sehr gut gefallen. Wir laden Sie herzlich zu einem 30-minütigen Kennenlernen ein. Passt Ihnen [Termin 1] oder [Termin 2]? Der Gesprächslink folgt direkt nach Ihrer Zusage."
+  },
+  {
+    "name": "HR: Wertschätzende Absage",
+    "keyword": "/absage",
+    "text": "Hallo [Name],\n\nvielen Dank für Ihre Zeit und das angenehme Gespräch zur Position [Position]. Nach sorgfältiger Abwägung haben wir uns für ein anderes Profil entschieden, das noch enger an die aktuellen Schwerpunkte anknüpft. Für Ihren weiteren Weg wünschen wir Ihnen alles Gute."
+  },
+  {
+    "name": "Compliance: Auskunft / Löschung bestätigt",
+    "keyword": "/dsgvo",
+    "text": "Guten Tag [Name],\n\nwir bestätigen den Eingang Ihrer Anfrage gemäß DSGVO vom {date}. Wir bearbeiten Ihr Anliegen vollständig und melden uns innerhalb der gesetzlichen Frist (spätestens bis [Datum]) mit der Bestätigung zurück."
+  }
+]
