@@ -1,0 +1,170 @@
+abbreviation,expansion,label
+/soap,"Date of Service: {date} | Modality: [in-person or telehealth] | Duration: [minutes] min
+
+Subjective:
+- Interval history and client report: [interval update]
+
+Objective:
+- Observations, presentation, or vitals: [clinical observations]
+
+Assessment:
+- Clinical impression and response to care: [clinical assessment]
+
+Plan:
+- Interventions, between-session practice, and follow-up: [next steps and return interval]",SOAP progress note shell
+/dap,"Session Date: {date} | Modality: [in-person or telehealth] | Length: [minutes] min | Code: [CPT code]
+
+Data:
+- Client statements and session themes: [reported updates]
+- Clinician observations and interventions used: [interventions and observations]
+
+Assessment:
+- Clinical formulation and progress toward treatment goals: [progress assessment]
+
+Plan:
+- Focus for next visit and home practice: [next session plan]",DAP therapy note shell
+/birp,"Date: {date} | Length: [minutes] min | Modality: [in-person or telehealth]
+
+Behavior:
+- Presenting behaviors, mood, and reported updates: [client presentation]
+
+Intervention:
+- Therapeutic techniques applied: [interventions used]
+
+Response:
+- Client engagement and reaction during session: [client response]
+
+Plan:
+- Action items and next appointment: [follow-up plan]",BIRP behavioral progress note shell
+/girp,"Date: {date} | Length: [minutes] min
+
+Goals Addressed:
+- Active treatment plan goal: [treatment goal]
+
+Intervention:
+- Clinical methods used in session: [interventions used]
+
+Response:
+- Observed progress and client feedback: [client response]
+
+Plan:
+- Continued focus and next visit date: [plan and next visit]",GIRP goal-oriented note shell
+/mse,"Mental Status Exam ({date}):
+- Appearance and grooming: [appearance observation]
+- Behavior and psychomotor activity: [behavior observation]
+- Speech: [rate, volume, and tone]
+- Mood (client-reported): [reported mood]
+- Affect (clinician-observed): [range and congruence]
+- Thought process and content: [thought process and content]
+- Perception: [perceptual findings]
+- Orientation, attention, and memory: [cognitive findings]
+- Insight and judgment: [insight and judgment]
+- Safety screening: [SI, HI, and self-harm findings]",Mental Status Exam (MSE) shell
+/telechk,"Telehealth Session Log ({date}, {time}):
+- Platform and format: [audio-video platform]
+- Client identity verification: [verification status]
+- Client physical location at session start: [city and state]
+- Emergency contact and local crisis plan confirmation: [confirmation status]
+- Verbal consent to telehealth and private setting: [consent status]",Telehealth verification and consent log
+/intake,"Initial Intake Summary ({date}) | Clinician: [clinician name]
+
+Presenting Concern:
+- [chief concern and onset]
+
+History of Present Symptoms:
+- [duration, frequency, and functional impact]
+
+Prior Treatment and Medications:
+- [prior care and current medications]
+
+Medical, Family, and Psychosocial History:
+- [relevant history and support system]
+
+Safety and Risk Screening:
+- [risk screening findings]
+
+Initial Formulation and Treatment Goals:
+- [working formulation, goals, and recommended frequency]",Diagnostic and biopsychosocial intake shell
+/riskchk,"Risk and Safety Screening ({date}):
+- Suicidal ideation, intent, or plan: [state client report and details]
+- Self-harm urges or recent behavior: [state client report]
+- Harm to others / homicidal ideation: [state client report]
+- Protective factors identified: [protective factors]
+- Safety plan and crisis resources reviewed: [actions taken and resources confirmed]
+- Clinical risk level and follow-up plan: [level and next check-in]",Safety and risk screening shell
+/txrev,"Treatment Plan Review ({date}) | Clinician: [clinician name]
+- Goal 1 and measurable objective: [goal 1 and status]
+- Goal 2 and measurable objective: [goal 2 and status]
+- Client input and barriers noted: [client feedback]
+- Plan adjustments and target next review: [updated plan and next review date]",Treatment plan review shell
+/outcome,"Outcome Measures ({date}):
+- Instrument and score: [measure name and score] (prior score: [prior score on date])
+- Functional change discussed with client: [key symptom or daily-functioning shifts]
+- Impact on treatment plan: [continue or adjust focus]",Outcome measure check-in (PHQ-9 / GAD-7)
+/avs,"After-Visit Summary ({date}) - [practice name]
+
+Key takeaways from today's session:
+- [main focus]
+
+Between-session practice:
+- [skill or exercise to practice]
+
+Next appointment: [next date and time]
+Questions or scheduling changes: [portal link] or [office contact]
+
+[clinician name]",Patient after-visit summary and home practice
+/medfu,"Medication Follow-Up ({date}) | Provider: [clinician name]
+- Current regimen and adherence: [medication status and adherence]
+- Symptom response since last visit: [reported response]
+- Side effects or tolerability concerns: [side effects reported]
+- Vitals, labs, or screening reviewed: [vitals or labs]
+- Plan (continue, adjust, or taper) and education discussed: [plan and return precautions]
+- Follow-up interval: [next visit window]",Medication follow-up and side-effect check
+/carecoord,"Care Coordination Log ({date}):
+- Signed Release of Information (ROI) on file: [yes and date signed]
+- Contacted: [provider name, role, and clinic]
+- Purpose of contact: [coordination focus]
+- Summary of discussion and recommendations: [summary]
+- Follow-up required: [owner and next step]",Care coordination and referral log
+/newclient,"Welcome to [practice name].
+
+Your first session is scheduled for [date and time] ([in-person or telehealth]).
+Before we meet, please complete your intake forms and review our [cancellation window] cancellation policy in the client portal:
+[portal link]
+
+Please send clinical questions through the portal rather than regular email. For scheduling help, reach us at [office contact].
+
+[clinician name]",New client intake forms and portal link
+/latemsg,"Hi [first name],
+
+I received your note about moving our [date and time] session. Per our intake agreement at [practice name], changes within [cancellation window] incur the late-cancellation fee.
+
+Open times to reschedule are available in the portal here: [portal link]
+Reply or reach [office contact] if you need a hand picking a slot.
+
+[clinician name]",Late cancellation and rescheduling reminder
+/noshow,"Missed Appointment Documentation ({date}):
+- Scheduled visit: [scheduled time] ([in-person or telehealth])
+- Wait time and outreach attempt: [outreach time and channel]
+- Policy applied: [per signed intake agreement]
+- Next outreach or rescheduled visit: [follow-up status]",Missed appointment / no-show chart note
+/mednec,"Medical Necessity Rationale ({date}):
+- Functional impairment addressed: [specific functional domains impacted]
+- Why current level of care is indicated: [clinical rationale]
+- Evidence-based modality and progress indicators: [modality and measurable indicators]
+- Criteria for step-down or discharge: [measurable criteria]",Medical necessity documentation shell
+/priorauth,"Continuation of Care Summary ({date}) | Clinician: [clinician name]
+- Start of care and visits completed: [start date and count]
+- Requested sessions and frequency: [requested count and cadence]
+- Summary of progress to date: [measurable progress]
+- Remaining treatment goals and estimated timeline: [remaining goals and target date]",Prior authorization / continuation summary
+/superv,"Supervision / Consultation Note ({date}) | Participant: [supervisor or consultant] | Duration: [minutes] min
+- Clinical themes and formulation reviewed: [themes discussed]
+- Risk, legal, or ethical considerations: [considerations reviewed]
+- Action items before next supervision: [action items]",Clinical supervision or consultation note
+/disch,"Discharge Summary ({date}) | Clinician: [clinician name] ([practice name])
+- Episode of care: [start date] to {date}
+- Reason for discharge: [goals met, transfer, or client request]
+- Summary of treatment and progress: [clinical summary]
+- Aftercare plan, referrals, and crisis resources provided: [aftercare and referrals]
+- Follow-up or re-entry instructions: [re-entry details]",Discharge and aftercare summary shell
