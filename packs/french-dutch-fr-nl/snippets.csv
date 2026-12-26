@@ -1,0 +1,85 @@
+abbreviation,expansion,label
+/accuse,"Bonjour [Prénom],
+
+Merci pour votre message du {date}. Votre demande est enregistrée sous la référence [Numéro] et notre équipe revient vers vous d'ici [Délai].
+
+Bien cordialement,
+[Votre nom]",Support FR: Accusé de réception
+/suivi,"Bonjour [Prénom],
+
+Votre commande [Numéro] est en cours d'acheminement. Vous pouvez la suivre ici :
+{clipboard}
+
+N'hésitez pas à répondre à ce message si besoin.",Support FR: Suivi de colis
+/remb,"Bonjour [Prénom],
+
+Le remboursement de votre commande [Numéro] vient d'être validé. Il apparaîtra sur votre relevé bancaire sous 5 à 10 jours ouvrés.
+
+Bien cordialement,
+[Votre nom]",Support FR: Confirmation de remboursement
+/vinteddispo,"Bonjour ! Oui, l'article est toujours disponible. Je peux l'expédier sous 24h via [Mondial Relay / Chronopost]. N'hésitez pas si vous souhaitez des mesures précises.",Vinted FR: Article disponible + envoi rapide
+/vintedprix,"Bonjour, merci pour votre proposition ! Compte tenu de l'état de l'article, je peux descendre jusqu'à [Prix] € si vous validez aujourd'hui. Dites-moi si cela vous convient.",Vinted FR: Contre-offre polie
+/airbnbfr,"Bonjour [Prénom],
+
+Voici les instructions pour votre arrivée le [Date] à partir de [Heure] :
+- Adresse : [Adresse]
+- Accès : [Boîte à clés / Digicode]
+- Wi-Fi : [Réseau] / [Mot de passe]
+
+Bon voyage !",Airbnb FR: Instructions d'arrivée
+/rdvfr,"Bonjour [Prénom],
+
+Voici trois créneaux disponibles (heure de Paris) :
+- [Jour 1] à [Heure 1]
+- [Jour 2] à [Heure 2]
+- [Jour 3] à [Heure 3]
+
+Lequel vous convient le mieux ?",Pro FR: Proposition de créneaux
+/facturefr,"Bonjour [Prénom],
+
+Veuillez trouver ci-joint la facture n° [Numéro] pour [Période / Prestation], payable sous [Délai] jours.
+
+Bien cordialement,
+[Votre nom]",Compta FR: Envoi de facture
+/ontvangst,"Hoi [Naam],
+
+Bedankt voor je bericht op {date}. We hebben je vraag geregistreerd onder nummer [Ticketnummer] en komen binnen [Termijn] bij je terug.
+
+Met vriendelijke groet,
+[Je naam]",Support NL: Ontvangstbevestiging
+/track,"Hoi [Naam],
+
+Je bestelling [Bestelnummer] is onderweg. Via deze link volg je het pakket live:
+{clipboard}
+
+Laat het gerust weten als we nog ergens mee kunnen helpen.",Support NL: Track & Trace update
+/retour,"Hoi [Naam],
+
+We hebben de terugbetaling voor bestelling [Bestelnummer] vandaag verwerkt. Het bedrag staat binnen 3 tot 5 werkdagen weer op je rekening.
+
+Met vriendelijke groet,
+[Je naam]",Support NL: Terugbetaling bevestigd
+/mpbod,Hoi! Bedankt voor je bod. Voor [Minimumprijs] mag hij direct weg (inclusief snelle verzending of ophalen in [Plaats]). Laat maar weten of dat past!,Marktplaats / Vinted NL: Bod beleefd afwijzen
+/mpophalen,"Hoi [Naam], fijn dat je hem wilt overnemen! Ophalen kan in [Plaats] op [Dag/Tijd]. Stuur een berichtje als je onderweg bent, dan geef ik het huisnummer door.",Marktplaats NL: Ophaalafspraak
+/airbnbnl,"Hoi [Naam],
+
+Welkom! Hierbij de gegevens voor je aankomst op [Datum] vanaf [Tijd]:
+- Adres: [Adres]
+- Sleutel: [Sleutelkluis / Code]
+- Wi-Fi: [Netwerk] / [Wachtwoord]
+
+Goede reis gewenst!",Airbnb NL: Incheckinstructies
+/afspraak,"Hoi [Naam],
+
+Zullen we even kort bellen? Deze momenten schikken mij (Nederlandse tijd):
+- [Dag 1] om [Tijd 1]
+- [Dag 2] om [Tijd 2]
+- [Dag 3] om [Tijd 3]
+
+Welke past voor jou het beste?",Zakelijk NL: Overleg inplannen
+/factuurnl,"Beste [Naam],
+
+In de bijlage vind je factuur [Factuurnummer] voor [Omschrijving] met een betalingstermijn van [Aantal] dagen.
+
+Met vriendelijke groet,
+[Je naam]",Administratie NL: Factuur versturen
