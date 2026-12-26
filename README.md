@@ -6,6 +6,7 @@ Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native Sw
 
 - **Try live `/snippet` expansion in your browser (zero login):** [https://slashtype.co](https://slashtype.co)
 - **January 2027 SaaS Renewal Savings Calculator (vs TextExpander Business $120/seat/yr & Magical $78/seat/yr):** [https://slashtype.co/savings-calculator](https://slashtype.co/savings-calculator)
+- **Connect your own synced Slashtype library in Claude, ChatGPT, Grok Build (Cursor), VS Code & Claude Code (OAuth 2.1 MCP):** [https://slashtype.co/claude](https://slashtype.co/claude) (`https://slashtype.co/api/mcp/library`)
 - **Import your TextExpander, Alfred, Raycast, or Espanso file:** [https://slashtype.co/import-snippets](https://slashtype.co/import-snippets)
 - **Unlock Personal ($39 once for life, 5 computers):** [https://slashtype.co/pricing](https://slashtype.co/pricing)
 - **Unlock Team ($240/yr flat for up to 25 computers):** [https://slashtype.co/teams](https://slashtype.co/teams)
