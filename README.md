@@ -186,3 +186,17 @@ Browse packs, check exports, or search and save snippets in your personal synced
 
 [![Slashtype Personal Snippet Library MCP connector](https://glama.ai/mcp/connectors/co.slashtype/library/badges/score.svg)](https://glama.ai/mcp/connectors/co.slashtype/library)
 [![Slashtype Mac & Team Snippet Packs MCP connector](https://glama.ai/mcp/connectors/co.slashtype/slashtype/badges/score.svg)](https://glama.ai/mcp/connectors/co.slashtype/slashtype)
+
+
+## Terminal CLI Converter & Instant Vertical Packs (`slashtype-convert`)
+
+Export any flagship vertical pack (`support`, `clinical` 20 zero-PHI SOAP/DAP/BIRP templates with Tab `[blanks]`, `recruiting`, `devtools`, `sql`, `devops`, `ai`, `sales`) or convert existing TextExpander CSV, Raycast JSON, Espanso YAML, Alfred `.alfredsnippets`, and macOS `.plist` files 100% locally:
+
+```bash
+brew install founden-bot/slashtype/slashtype-convert
+slashtype-convert --list-packs
+slashtype-convert --pack support --to slashtype -o support-macros.json
+slashtype-convert my-textexpander.csv --to slashtype -o slashtype.json --seats 10
+```
+
+Sync unlimited snippets across your team: **$39 once** (Personal, up to 5 computers), **$99/yr Team Starter** (up to 10 computers for new teams through 31 March 2027), or **$240/yr Team** (up to 25 computers) at [slashtype.co/pricing](https://slashtype.co/pricing?utm_source=github-team-packs).
