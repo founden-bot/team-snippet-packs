@@ -1,5 +1,5 @@
 matches:
-  - trigger: /soap
+  - trigger: "/soap"
     replace: |-
       Date of Service: {date} | Modality: [in-person or telehealth] | Duration: [minutes] min
 
@@ -14,8 +14,8 @@ matches:
 
       Plan:
       - Interventions, between-session practice, and follow-up: [next steps and return interval]
-    label: SOAP progress note shell
-  - trigger: /dap
+    label: "SOAP progress note shell"
+  - trigger: "/dap"
     replace: |-
       Session Date: {date} | Modality: [in-person or telehealth] | Length: [minutes] min | Code: [CPT code]
 
@@ -28,8 +28,8 @@ matches:
 
       Plan:
       - Focus for next visit and home practice: [next session plan]
-    label: DAP therapy note shell
-  - trigger: /birp
+    label: "DAP therapy note shell"
+  - trigger: "/birp"
     replace: |-
       Date: {date} | Length: [minutes] min | Modality: [in-person or telehealth]
 
@@ -44,8 +44,8 @@ matches:
 
       Plan:
       - Action items and next appointment: [follow-up plan]
-    label: BIRP behavioral progress note shell
-  - trigger: /girp
+    label: "BIRP behavioral progress note shell"
+  - trigger: "/girp"
     replace: |-
       Date: {date} | Length: [minutes] min
 
@@ -60,8 +60,8 @@ matches:
 
       Plan:
       - Continued focus and next visit date: [plan and next visit]
-    label: GIRP goal-oriented note shell
-  - trigger: /mse
+    label: "GIRP goal-oriented note shell"
+  - trigger: "/mse"
     replace: |-
       Mental Status Exam ({date}):
       - Appearance and grooming: [appearance observation]
@@ -74,8 +74,8 @@ matches:
       - Orientation, attention, and memory: [cognitive findings]
       - Insight and judgment: [insight and judgment]
       - Safety screening: [SI, HI, and self-harm findings]
-    label: Mental Status Exam (MSE) shell
-  - trigger: /telechk
+    label: "Mental Status Exam (MSE) shell"
+  - trigger: "/telechk"
     replace: |-
       Telehealth Session Log ({date}, {time}):
       - Platform and format: [audio-video platform]
@@ -83,8 +83,8 @@ matches:
       - Client physical location at session start: [city and state]
       - Emergency contact and local crisis plan confirmation: [confirmation status]
       - Verbal consent to telehealth and private setting: [consent status]
-    label: Telehealth verification and consent log
-  - trigger: /intake
+    label: "Telehealth verification and consent log"
+  - trigger: "/intake"
     replace: |-
       Initial Intake Summary ({date}) | Clinician: [clinician name]
 
@@ -105,8 +105,8 @@ matches:
 
       Initial Formulation and Treatment Goals:
       - [working formulation, goals, and recommended frequency]
-    label: Diagnostic and biopsychosocial intake shell
-  - trigger: /riskchk
+    label: "Diagnostic and biopsychosocial intake shell"
+  - trigger: "/riskchk"
     replace: |-
       Risk and Safety Screening ({date}):
       - Suicidal ideation, intent, or plan: [state client report and details]
@@ -115,23 +115,23 @@ matches:
       - Protective factors identified: [protective factors]
       - Safety plan and crisis resources reviewed: [actions taken and resources confirmed]
       - Clinical risk level and follow-up plan: [level and next check-in]
-    label: Safety and risk screening shell
-  - trigger: /txrev
+    label: "Safety and risk screening shell"
+  - trigger: "/txrev"
     replace: |-
       Treatment Plan Review ({date}) | Clinician: [clinician name]
       - Goal 1 and measurable objective: [goal 1 and status]
       - Goal 2 and measurable objective: [goal 2 and status]
       - Client input and barriers noted: [client feedback]
       - Plan adjustments and target next review: [updated plan and next review date]
-    label: Treatment plan review shell
-  - trigger: /outcome
+    label: "Treatment plan review shell"
+  - trigger: "/outcome"
     replace: |-
       Outcome Measures ({date}):
       - Instrument and score: [measure name and score] (prior score: [prior score on date])
       - Functional change discussed with client: [key symptom or daily-functioning shifts]
       - Impact on treatment plan: [continue or adjust focus]
-    label: Outcome measure check-in (PHQ-9 / GAD-7)
-  - trigger: /avs
+    label: "Outcome measure check-in (PHQ-9 / GAD-7)"
+  - trigger: "/avs"
     replace: |-
       After-Visit Summary ({date}) - [practice name]
 
@@ -145,8 +145,8 @@ matches:
       Questions or scheduling changes: [portal link] or [office contact]
 
       [clinician name]
-    label: Patient after-visit summary and home practice
-  - trigger: /medfu
+    label: "Patient after-visit summary and home practice"
+  - trigger: "/medfu"
     replace: |-
       Medication Follow-Up ({date}) | Provider: [clinician name]
       - Current regimen and adherence: [medication status and adherence]
@@ -155,8 +155,8 @@ matches:
       - Vitals, labs, or screening reviewed: [vitals or labs]
       - Plan (continue, adjust, or taper) and education discussed: [plan and return precautions]
       - Follow-up interval: [next visit window]
-    label: Medication follow-up and side-effect check
-  - trigger: /carecoord
+    label: "Medication follow-up and side-effect check"
+  - trigger: "/carecoord"
     replace: |-
       Care Coordination Log ({date}):
       - Signed Release of Information (ROI) on file: [yes and date signed]
@@ -164,8 +164,8 @@ matches:
       - Purpose of contact: [coordination focus]
       - Summary of discussion and recommendations: [summary]
       - Follow-up required: [owner and next step]
-    label: Care coordination and referral log
-  - trigger: /newclient
+    label: "Care coordination and referral log"
+  - trigger: "/newclient"
     replace: |-
       Welcome to [practice name].
 
@@ -176,8 +176,8 @@ matches:
       Please send clinical questions through the portal rather than regular email. For scheduling help, reach us at [office contact].
 
       [clinician name]
-    label: New client intake forms and portal link
-  - trigger: /latemsg
+    label: "New client intake forms and portal link"
+  - trigger: "/latemsg"
     replace: |-
       Hi [first name],
 
@@ -187,39 +187,39 @@ matches:
       Reply or reach [office contact] if you need a hand picking a slot.
 
       [clinician name]
-    label: Late cancellation and rescheduling reminder
-  - trigger: /noshow
+    label: "Late cancellation and rescheduling reminder"
+  - trigger: "/noshow"
     replace: |-
       Missed Appointment Documentation ({date}):
       - Scheduled visit: [scheduled time] ([in-person or telehealth])
       - Wait time and outreach attempt: [outreach time and channel]
       - Policy applied: [per signed intake agreement]
       - Next outreach or rescheduled visit: [follow-up status]
-    label: Missed appointment / no-show chart note
-  - trigger: /mednec
+    label: "Missed appointment / no-show chart note"
+  - trigger: "/mednec"
     replace: |-
       Medical Necessity Rationale ({date}):
       - Functional impairment addressed: [specific functional domains impacted]
       - Why current level of care is indicated: [clinical rationale]
       - Evidence-based modality and progress indicators: [modality and measurable indicators]
       - Criteria for step-down or discharge: [measurable criteria]
-    label: Medical necessity documentation shell
-  - trigger: /priorauth
+    label: "Medical necessity documentation shell"
+  - trigger: "/priorauth"
     replace: |-
       Continuation of Care Summary ({date}) | Clinician: [clinician name]
       - Start of care and visits completed: [start date and count]
       - Requested sessions and frequency: [requested count and cadence]
       - Summary of progress to date: [measurable progress]
       - Remaining treatment goals and estimated timeline: [remaining goals and target date]
-    label: Prior authorization / continuation summary
-  - trigger: /superv
+    label: "Prior authorization / continuation summary"
+  - trigger: "/superv"
     replace: |-
       Supervision / Consultation Note ({date}) | Participant: [supervisor or consultant] | Duration: [minutes] min
       - Clinical themes and formulation reviewed: [themes discussed]
       - Risk, legal, or ethical considerations: [considerations reviewed]
       - Action items before next supervision: [action items]
-    label: Clinical supervision or consultation note
-  - trigger: /disch
+    label: "Clinical supervision or consultation note"
+  - trigger: "/disch"
     replace: |-
       Discharge Summary ({date}) | Clinician: [clinician name] ([practice name])
       - Episode of care: [start date] to {date}
@@ -227,4 +227,4 @@ matches:
       - Summary of treatment and progress: [clinical summary]
       - Aftercare plan, referrals, and crisis resources provided: [aftercare and referrals]
       - Follow-up or re-entry instructions: [re-entry details]
-    label: Discharge and aftercare summary shell
+    label: "Discharge and aftercare summary shell"
