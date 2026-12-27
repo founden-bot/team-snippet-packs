@@ -5,8 +5,8 @@ Open-source, ready-to-import text-expander snippet packs for **Customer Support 
 Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native Swift Mac desktop app (Apple notarized, also on Setapp and Homebrew Cask `brew install --cask founden-bot/slashtype/slashtype`), Windows 10/11 desktop app, iPhone & iPad keyboard (App Store), Android app (Google Play), and Edge and Firefox extensions that sync one cloud library across devices ($0 free for 20 snippets on 1 computer, [$39 once for life on 5 computers](https://slashtype.co/pricing), or [$240/yr flat for up to 25 team computers](https://slashtype.co/teams)).
 
 - **Try live `/snippet` expansion in your browser (zero login):** [https://slashtype.co](https://slashtype.co)
-- **What 20 text expanders cost, how many computers a licence covers and how they sync (each price read on the maker's own page, 27 Dec 2026, CSV and JSON):** https://github.com/founden-bot/mac-text-expander-benchmarks-2027
-- **January 2027 SaaS Renewal Savings Calculator (vs TextExpander Business $120/seat/yr & Magical $78/seat/yr):** [https://slashtype.co/savings-calculator](https://slashtype.co/savings-calculator)
+- **What 21 text expanders cost, how many computers a licence covers and how they sync (each price read on the maker's own page, 27 Dec 2026, CSV and JSON):** https://github.com/founden-bot/mac-text-expander-benchmarks-2027
+- **January 2027 SaaS Renewal Savings Calculator (vs TextExpander Business $120/seat/yr, Text Blaze, Raycast Pro and others):** [https://slashtype.co/savings-calculator](https://slashtype.co/savings-calculator)
 - **Connect your own synced Slashtype library in Claude, ChatGPT, Grok Build (Cursor), VS Code & Claude Code (OAuth 2.1 MCP):** [https://slashtype.co/claude](https://slashtype.co/claude) (`https://slashtype.co/api/mcp/library`)
 - **Import your TextExpander, Alfred, Raycast, or Espanso file:** [https://slashtype.co/import-snippets](https://slashtype.co/import-snippets)
 - **Unlock Personal ($39 once for life, 5 computers):** [https://slashtype.co/pricing](https://slashtype.co/pricing)
@@ -15,7 +15,7 @@ Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native Sw
 ## Interactive 20-Snippet Team Packs & January 2027 Renewal Guides (Verified 25 Dec 2026)
 
 - **Leaving TextExpander (Pro $60/yr · Business $120/user/yr -> $39 once or $240/yr flat):** https://slashtype.co/textexpander-alternative
-- **Leaving Magical (Chrome-only, $78/user/yr -> Native Mac, Windows, iPhone, Android & browsers):** https://slashtype.co/magical-alternative-mac
+- **Leaving Magical (a Chrome extension whose website now sells healthcare AI agents and shows no price for it -> apps for Mac, Windows, iPhone, Android & browsers):** https://slashtype.co/magical-alternative-mac
 - **Leaving PhraseExpress (Built-in cloud sync, no SQL/folder setup):** https://slashtype.co/phraseexpress-alternative
 - **Customer Support & Shared-Inbox 20-Reply Pack (Front, Zendesk, Intercom, Jira, Slack):** https://slashtype.co/support-reply-snippets
 - **Front Shared-Inbox Sidebar Plugin + 20 Support Replies:** https://slashtype.co/front
