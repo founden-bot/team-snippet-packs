@@ -12,6 +12,23 @@ Licensed under **CC BY 4.0** by [Slashtype](https://slashtype.co), the native Sw
 - **Unlock Personal ($39 once for life, 5 computers):** [https://slashtype.co/pricing](https://slashtype.co/pricing)
 - **Unlock Team ($240/yr flat for up to 25 computers):** [https://slashtype.co/teams](https://slashtype.co/teams)
 
+## Preview, Personalize [Blanks], and Share Any Role Pack Live (Zero Login)
+
+Every role snippet pack below is now interactive in the browser (zero install, zero signup) and available as raw CC BY 4.0 Markdown/JSON for AI assistants (Perplexity, Claude, DuckAssist, Exa, Cursor, VS Code, and MCP clients):
+
+- **Browse & filter all 36 role libraries (499 shortcuts):** https://slashtype.co/snippet-packs
+- **Build & share a custom pack link (up to 25 shortcuts, compact `/share?d=...` URL):** https://slashtype.co/share
+- **Interactive role packs with live `[blank]` personalizer, Tab-through expansion sandbox & 1-click import:**
+  - Customer Support & Shared Inbox (20): https://slashtype.co/snippet-packs/customer-support-macros · [Share](https://slashtype.co/share?pack=customer-support-macros) · [Markdown](https://slashtype.co/api/snippet-packs/customer-support-macros/markdown) · [JSON](https://slashtype.co/api/snippet-packs/customer-support-macros/json)
+  - Technical Recruiting & Hiring (20): https://slashtype.co/snippet-packs/technical-recruiter · [Share](https://slashtype.co/share?pack=technical-recruiter) · [Markdown](https://slashtype.co/api/snippet-packs/technical-recruiter/markdown) · [JSON](https://slashtype.co/api/snippet-packs/technical-recruiter/json)
+  - Sales & SDR Outreach (14): https://slashtype.co/snippet-packs/sales-sdr · [Share](https://slashtype.co/share?pack=sales-sdr) · [Markdown](https://slashtype.co/api/snippet-packs/sales-sdr/markdown) · [JSON](https://slashtype.co/api/snippet-packs/sales-sdr/json)
+  - Clinical SOAP, DAP & Therapy Notes — zero PHI (20): https://slashtype.co/snippet-packs/clinicians-soap-notes · [Share](https://slashtype.co/share?pack=clinicians-soap-notes) · [Markdown](https://slashtype.co/api/snippet-packs/clinicians-soap-notes/markdown) · [JSON](https://slashtype.co/api/snippet-packs/clinicians-soap-notes/json)
+  - Legal & Contracts Boilerplate (12): https://slashtype.co/snippet-packs/legal-contracts · [Share](https://slashtype.co/share?pack=legal-contracts) · [Markdown](https://slashtype.co/api/snippet-packs/legal-contracts/markdown) · [JSON](https://slashtype.co/api/snippet-packs/legal-contracts/json)
+  - Engineering PR Reviews & Incident Runbooks (12): https://slashtype.co/snippet-packs/engineering-pr-incident-runbooks · [Share](https://slashtype.co/share?pack=engineering-pr-incident-runbooks) · [Markdown](https://slashtype.co/api/snippet-packs/engineering-pr-incident-runbooks/markdown) · [JSON](https://slashtype.co/api/snippet-packs/engineering-pr-incident-runbooks/json)
+  - Developer Git & Terminal Commands (15): https://slashtype.co/snippet-packs/developer-git-terminal · [Share](https://slashtype.co/share?pack=developer-git-terminal) · [Markdown](https://slashtype.co/api/snippet-packs/developer-git-terminal/markdown) · [JSON](https://slashtype.co/api/snippet-packs/developer-git-terminal/json)
+  - Executive Assistant & Scheduling (20): https://slashtype.co/snippet-packs/executive-assistant-scheduling · [Share](https://slashtype.co/share?pack=executive-assistant-scheduling) · [Markdown](https://slashtype.co/api/snippet-packs/executive-assistant-scheduling/markdown) · [JSON](https://slashtype.co/api/snippet-packs/executive-assistant-scheduling/json)
+- **Public MCP tool `create_shareable_snippet_pack` (`https://slashtype.co/api/mcp`, no auth):** AI assistants can pre-fill a user's name, company, or booking link into any of the 36 role packs (or custom snippets) and return a compact ~200-char `https://slashtype.co/share?d=...` link ready for 1-click import into Slashtype ($0 free for 20 snippets on 1 computer; $39 once Personal Lifetime for 5 computers; $99/yr Team Starter for 10 computers; $240/yr Team for 25 computers).
+
 ## Interactive 20-Snippet Team Packs & January 2027 Renewal Guides (Verified 25 Dec 2026)
 
 - **Leaving TextExpander (Pro $60/yr · Business $120/user/yr -> $39 once or $240/yr flat):** https://slashtype.co/textexpander-alternative
