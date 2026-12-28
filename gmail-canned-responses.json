@@ -1,0 +1,116 @@
+{
+  "name": "Slashtype Gmail Canned Responses & Role Templates",
+  "license": "CC-BY-4.0",
+  "google_workspace_marketplace_url": "https://workspace.google.com/marketplace/app/slashtype_text_expander_and_canned_respo/531809974917",
+  "google_workspace_app_id": "531809974917",
+  "gmail_page": "https://slashtype.co/gmail",
+  "pricing": {
+    "free": "20 snippets free forever with Google account (compose-only scope, cannot read mail)",
+    "personal_lifetime_usd": 39,
+    "personal_devices": "Up to 5 computers (Mac/Windows) + phones + Gmail + browsers",
+    "team_starter_annual_usd": 99,
+    "team_starter_computers": 10,
+    "team_annual_usd": 240,
+    "team_computers": 25
+  },
+  "templates": [
+    {
+      "role": "Customer Support",
+      "keyword": "/ack",
+      "title": "Acknowledge ticket & set expectation",
+      "subject": "Re: [Ticket #] \u2014 looking into this now",
+      "body": "Hi [Name],\n\nThanks for reaching out about [issue]. I have your details and am checking [system/order] now.\n\nI will follow up with a clear update by [time today].\n\nBest,\n[Your name]"
+    },
+    {
+      "role": "Customer Support",
+      "keyword": "/refundok",
+      "title": "Confirm refund processed",
+      "subject": "Your refund for order [Order #] is on its way",
+      "body": "Hi [Name],\n\nI have processed your refund of [amount] for order [Order #].\n\nIt goes back to your original payment method and usually appears within 3\u20135 business days depending on your bank.\n\nReply here if anything else comes up.\n\nBest,\n[Your name]"
+    },
+    {
+      "role": "Customer Support",
+      "keyword": "/repro",
+      "title": "Request bug reproduction details",
+      "subject": "Quick detail needed to fix [issue]",
+      "body": "Hi [Name],\n\nThanks for flagging this. To reproduce it quickly on our side, could you reply with:\n\n1. The browser or OS version you are using ([macOS / Windows / Chrome])\n2. The exact step right before it happened\n3. A screenshot or error line if one showed up\n\nAs soon as I have that, I will test and get back to you.\n\nBest,\n[Your name]"
+    },
+    {
+      "role": "Customer Support",
+      "keyword": "/bugfixed",
+      "title": "Follow up after bug fix deployed",
+      "subject": "Fixed: [issue summary]",
+      "body": "Hi [Name],\n\nQuick update: the fix for [issue] is now live. Refresh the page (or restart the app) and you should be all set.\n\nLet me know if you still see anything off.\n\nBest,\n[Your name]"
+    },
+    {
+      "role": "Recruiting",
+      "keyword": "/intro",
+      "title": "Personalized candidate outreach",
+      "subject": "[Role] at [Company] \u2014 your work on [project]",
+      "body": "Hi [First name],\n\nI read your work on [specific project or repo] and thought of our [Role] opening at [Company].\n\nThe team is [size] people working on [core problem]. Compensation is [range], [remote/hybrid location].\n\nOpen to a 15-minute intro call on [day] or [day]?\n\nBest,\n[Your name]"
+    },
+    {
+      "role": "Recruiting",
+      "keyword": "/sched",
+      "title": "Schedule interview slots",
+      "subject": "Interview times for [Role] at [Company]",
+      "body": "Hi [First name],\n\nGreat speaking with you. The next step is a [30/45]-minute conversation with [Interviewer name, Title] covering [topics].\n\nDo any of these times in [timezone] work?\n- [Option 1]\n- [Option 2]\n- [Option 3]\n\nHappy to adjust if another window is better.\n\nBest,\n[Your name]"
+    },
+    {
+      "role": "Recruiting",
+      "keyword": "/prep",
+      "title": "Send interview prep guide",
+      "subject": "Details for your [day] interview with [Company]",
+      "body": "Hi [First name],\n\nLooking forward to [day] at [time + timezone]. Here is everything for the call:\n\n- Meeting link: [URL]\n- Who you will meet: [Names and roles]\n- Format: [e.g. 30 min architecture walkthrough + 15 min Q&A]\n\nNo slides needed. Reply here if anything comes up before then.\n\nBest,\n[Your name]"
+    },
+    {
+      "role": "Recruiting",
+      "keyword": "/reject",
+      "title": "Respectful post-interview update",
+      "subject": "Update on your [Role] application at [Company]",
+      "body": "Hi [First name],\n\nThank you for taking the time to speak with our team about the [Role] position. We have decided to move forward with another candidate whose experience matches [specific requirement] more closely right now.\n\nWe appreciated your perspective on [specific detail from interview] and would be glad to stay in touch for future roles.\n\nWishing you the best,\n[Your name]"
+    },
+    {
+      "role": "Sales Ops",
+      "keyword": "/followup",
+      "title": "Post-demo recap & next steps",
+      "subject": "Recap + next steps: [Company] x [Your Company]",
+      "body": "Hi [First name],\n\nThanks for walking through [team workflow] today. Summary of what we covered:\n\n- Goal: [primary outcome]\n- Fit: [key capability verified]\n- Pricing discussed: [plan & total]\n\nNext step: [action + owner] by [date]. Attached/linked: [doc URL].\n\nBest,\n[Your name]"
+    },
+    {
+      "role": "Sales Ops",
+      "keyword": "/bump",
+      "title": "Value-first gentle follow-up",
+      "subject": "Quick check on [topic]",
+      "body": "Hi [First name],\n\nFollowing up on [previous note/proposal] in case it got buried.\n\nIf priorities shifted, no problem at all \u2014 just let me know whether it makes sense to revisit in [next month/quarter] or close the loop.\n\nBest,\n[Your name]"
+    },
+    {
+      "role": "Sales Ops",
+      "keyword": "/security",
+      "title": "Answer vendor security & privacy questions",
+      "subject": "Security & privacy details for [Company]",
+      "body": "Hi [First name],\n\nHere are the security details your team asked for:\n\n- Permissions / data scope: [summary]\n- Privacy policy & DPA: [URL]\n- Hosting & encryption: [summary]\n\nHappy to answer any remaining checklist items directly.\n\nBest,\n[Your name]"
+    },
+    {
+      "role": "Operations & Admin",
+      "keyword": "/invoice",
+      "title": "Send invoice & payment details",
+      "subject": "Invoice [Invoice #] from [Company]",
+      "body": "Hi [Name],\n\nAttached is invoice [Invoice #] for [description] totaling [amount], due [due date].\n\nPayment details are on the invoice PDF. Reply here if your finance team needs a W-9, PO number, or vendor form.\n\nBest,\n[Your name]"
+    },
+    {
+      "role": "Operations & Admin",
+      "keyword": "/intake",
+      "title": "Client / patient intake reminder (zero PHI)",
+      "subject": "Quick forms before your [day] appointment",
+      "body": "Hi [First name],\n\nLooking forward to seeing you on [day] at [time]. Please complete the intake form at [secure portal link] at least 24 hours ahead so we can use the full session for your visit.\n\nPlease do not send sensitive personal or medical details by email \u2014 use the secure portal above.\n\nBest,\n[Your name]"
+    },
+    {
+      "role": "Operations & Admin",
+      "keyword": "/handoff",
+      "title": "Internal / client handoff intro",
+      "subject": "Introducing [Colleague] for [project]",
+      "body": "Hi [Client name],\n\nConnecting you with [Colleague name] (cc'd), who will lead [next phase / onboarding] from here.\n\n[Colleague], [Client name] is working on [one-line context] with a target date of [date]. I will step back to let you two run from here.\n\nBest,\n[Your name]"
+    }
+  ]
+}
