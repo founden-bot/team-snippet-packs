@@ -51,3 +51,11 @@ claude mcp add --transport http slashtype https://slashtype.co/api/mcp
 
 - **2027 Renewal Comparison (TextExpander vs Raycast Pro vs Slashtype):** https://slashtype.co/textexpander-vs-raycast-snippets
 - **Interactive 20-Snippet Role Packs (live sandbox + Tab [blanks] + 1-click free library save):** Recruiters (`https://slashtype.co/recruiting-text-expander-mac`), Executive Assistants (`https://slashtype.co/executive-assistant-text-expander-mac`), Multilingual Customer Success EN/DE/FR/ES/NL/JA (`https://slashtype.co/multilingual-customer-success-text-expander-mac`), Customer Support (`https://slashtype.co/support-reply-snippets`), Agencies (`https://slashtype.co/agency-text-expander-mac`), Local-Only Clinical & Therapy (`https://slashtype.co/clinical-notes-text-expander-mac`)
+
+## Live Google Workspace Marketplace Add-on (Gmail)
+
+- **Official Google Workspace Marketplace listing:** https://workspace.google.com/marketplace/app/slashtype_text_expander_and_canned_respo/531809974917
+- **Privacy:** Compose-only OAuth scope — Google grants Slashtype for Gmail zero permission to read the user's inbox or mail.
+- **Free tier:** 20 snippets free forever with a Google account (no Slashtype signup required), in 29 languages on Gmail web and mobile.
+- **Cross-platform sync & flat team pricing:** Connects to Mac, Windows, iPhone, iPad, Android, Edge, Firefox & Outlook. Personal Lifetime is $39 once (up to 5 computers + phones, https://slashtype.co/pricing); Team Starter is $99/yr flat for up to 10 computers and Team is $240/yr flat for up to 25 computers (https://slashtype.co/teams).
+- **Ready-to-use Gmail templates (CC BY 4.0):** `gmail-canned-responses.md` and `gmail-canned-responses.json` in this repository, plus 9-language Gmail guides starting at https://slashtype.co/gmail.
