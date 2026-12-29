@@ -58,7 +58,7 @@ Every role snippet pack below is now interactive in the browser (zero install, z
 - **HubSpot & Salesforce SDR Teams:** [Text Expander for HubSpot & Salesforce on Mac](https://slashtype.co/hubspot-text-expander-mac)
 - **Zendesk & Intercom Support Teams:** [Text Expander for Zendesk & Intercom on Mac](https://slashtype.co/zendesk-text-expander-mac)
 - **Recruiters, Sourcers & Hiring Managers (Mac & iPhone):** [20-Message Recruiter Pack with Live Preview & Comparison](https://slashtype.co/recruiting-text-expander-mac)
-- **Epic EHR & Clinical Charting:** [Local-First Text Expander for Epic EHR on Mac](https://slashtype.co/epic-ehr-text-expander-mac)
+- **Clinic notes:** [Text expander for Epic and clinic notes, on Windows and Mac](https://slashtype.co/epic-ehr-text-expander-mac), beside Epic's own SmartPhrases. We have not tried it inside Epic.
 - **Real Estate Agents & Brokerages:** [Best Text Expander for Real Estate on Mac](https://slashtype.co/real-estate-text-expander-mac)
 - **Slack on Mac:** [Text Expander for Slack on Mac](https://slashtype.co/slack-text-expander-mac)
 
@@ -234,7 +234,7 @@ New CC0 multi-format packs (CSV, Raycast JSON, Espanso YAML, Slashtype JSON) for
 | [`packs/japan-ja/`](packs/japan-ja/) | Japanese / JP (ビジネス敬語・サポート・民泊・開発, CJK/IME-safe) | 20 | [TextExpander 買い切り代替 (JA)](https://slashtype.co/ja/textexpander-mac?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140) |
 | [`packs/french-dutch-fr-nl/`](packs/french-dutch-fr-nl/) | French & Dutch (Support, Vinted/Marktplaats, Airbnb, Thunderbird) | 16 | [FR Alternative](https://slashtype.co/fr/alternative-textexpander-mac?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140) · [NL Alternatief](https://slashtype.co/nl/textexpander-alternatief-mac?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140) |
 | [`packs/clinical-soap-local/`](packs/clinical-soap-local/) | Clinical & Therapy (Zero-PHI SOAP/DAP/BIRP/MSE, local-only) | 20 | [Clinical Notes Mac Guide](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140) |
-| [`packs/legal-contracts/`](packs/legal-contracts/) | Legal & Law Firms (Engagement, Redlines, Discovery, Billing) | 12 | [Legal Mac Guide](https://slashtype.co/legal-text-expander-mac?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140) |
+- **Lawyers:** [Text expander for lawyers and law firms, on Windows and Mac](https://slashtype.co/legal-text-expander-mac)
 
 - **One-time Personal Lifetime ($39 once for 5 Macs/PCs — or $19 via StartupPerks code `STARTUPPERKS`):** https://slashtype.co/deal/startupperks?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140
 - **Flat Team Starter ($99/yr for up to 10 computers) & Team ($240/yr for up to 25 computers):** https://slashtype.co/teams?utm_source=github&utm_medium=repo&utm_campaign=team-packs-v140
