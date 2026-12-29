@@ -1,0 +1,80 @@
+{
+  "name": "Q1 2027 Productivity, Support & Email Setup Pack",
+  "license": "CC-BY-4.0",
+  "updated": "2026-12-29",
+  "source": "https://slashtype.co/snippet-packs?utm_source=github-team-packs&utm_campaign=q1-2027",
+  "snippets": [
+    {
+      "keyword": "/q1kickoff",
+      "name": "Q1 Kickoff & Goal Alignment",
+      "role": "Client & Agency Ops",
+      "text": "Hi [name],\n\nWelcome back for Q1! Here is our proposed kickoff agenda for [project]:\n1. Top 3 deliverables for January\n2. Owners and check-in cadence ([day] at [time])\n3. Any blockers or access needed this week\n\nReply with anything you want added and I will lock the doc.\n\nBest,\n[your name]"
+    },
+    {
+      "keyword": "/q1renew",
+      "name": "Q1 Renewal & Budget Check-In",
+      "role": "Customer Success & Account Ops",
+      "text": "Hi [name],\n\nAs you wrap up Q1 planning for [team], I wanted to send a quick summary of your current usage and renewal options ahead of [date].\n\n- Current plan: [plan]\n- Next step: [option]\n\nHappy to jump on a 15-minute call or handle everything over email — whichever is faster for you.\n\nBest,\n[your name]"
+    },
+    {
+      "keyword": "/q1back",
+      "name": "Back from Holidays Support Reply",
+      "role": "Customer Support",
+      "text": "Hi [name],\n\nThanks for your patience over the holiday break — we are back to full coverage today.\n\nI just reviewed ticket #[ticket] and [next step]. You will hear back from me with an update by [time] on {date +1d}.\n\nBest,\n[your name]"
+    },
+    {
+      "keyword": "/invq1",
+      "name": "Q1 Invoice & PO Details",
+      "role": "Finance & Operations",
+      "text": "Hi [name],\n\nAttached is invoice #[number] for [period] ([amount]).\n\n- Due date: [due date]\n- PO reference: [po]\n- Billing contact: [billing email]\n\nPlease let me know if your accounts payable team needs a W-9 or updated vendor form.\n\nBest,\n[your name]"
+    },
+    {
+      "keyword": "/triage",
+      "name": "Support Bug Triage Checklist",
+      "role": "Customer Support",
+      "text": "Hi [name],\n\nThanks for flagging this. To reproduce it quickly on our side, could you share:\n1. App version and OS (macOS / Windows / browser)\n2. Exact steps right before it happened\n3. A screenshot or short screen recording if handy\n\nAs soon as we have those, I will escalate directly to engineering.\n\nBest,\n[your name]"
+    },
+    {
+      "keyword": "/refundok",
+      "name": "Refund Processed Confirmation",
+      "role": "Customer Support",
+      "text": "Hi [name],\n\nI have processed a full refund of [amount] for order #[order] today ({date}).\n\nBanks typically post the credit back to your original payment method within 5 to 7 business days. Reply here if it has not shown up after that.\n\nBest,\n[your name]"
+    },
+    {
+      "keyword": "/q1hire",
+      "name": "Q1 Role Kickoff Outreach",
+      "role": "Technical Recruiting",
+      "text": "Hi [name],\n\nHope your year is off to a strong start. We just opened a Q1 [role] position on the [team] team ([location / remote], [comp range]).\n\nYour work on [project] stood out — open to a brief 15-minute chat this week?\n\nBest,\n[your name]"
+    },
+    {
+      "keyword": "/sched",
+      "name": "Interview / Discovery Scheduling",
+      "role": "Recruiting & Sales",
+      "text": "Hi [name],\n\nLooking forward to speaking about [topic]. Here are two times that work on my end:\n- [day 1] at [time 1] ([timezone])\n- [day 2] at [time 2] ([timezone])\n\nOr pick any open slot directly here: [booking link]\n\nBest,\n[your name]"
+    },
+    {
+      "keyword": "/recap",
+      "name": "Post-Call Recap & Next Steps",
+      "role": "Sales Ops & Account Management",
+      "text": "Hi [name],\n\nGreat speaking today ({date}). Quick recap of what we aligned on:\n- Goal: [goal]\n- Owner next steps: [owner actions]\n- Target date: [target date]\n\nReply if I missed anything and I will update the notes.\n\nBest,\n[your name]"
+    },
+    {
+      "keyword": "/secpack",
+      "name": "Security & Privacy Summary Reply",
+      "role": "Sales & Support",
+      "text": "Hi [name],\n\nHere is our security summary for your Q1 vendor review:\n- Architecture: [local / cloud details]\n- Data scope: [what is stored and what is not]\n- Docs & terms: [security url]\n\nLet me know if your security team has any follow-up questions.\n\nBest,\n[your name]"
+    },
+    {
+      "keyword": "/handoff",
+      "name": "Internal Ticket / Client Handoff",
+      "role": "Support & Ops",
+      "text": "Handoff summary ({date}):\n- Customer / Account: [account]\n- Current state: [state]\n- What was tried: [tried]\n- Next action needed: [next action]"
+    },
+    {
+      "keyword": "/wkupd",
+      "name": "Friday Q1 Weekly Status Update",
+      "role": "Agency & Product Ops",
+      "text": "Weekly update ({date}):\n\nShipped this week:\n- [item 1]\n- [item 2]\n\nNext week:\n- [next 1]\n\nNeeds your input:\n- [decision or none]"
+    }
+  ]
+}
