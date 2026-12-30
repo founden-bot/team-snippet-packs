@@ -8,9 +8,9 @@ Ready-to-import role bundles ([GitHub Release `v2027-desk-bundles`](https://gith
 
 - **[Complete Support Desk (28 shortcuts)](https://slashtype.co/snippet-packs/complete-support-desk?utm_source=github&utm_medium=team-snippet-packs)** — triage, troubleshooting, Stripe billing, VIP handoffs, incident recovery, GDPR deletion, and CSAT
 - **[Complete Sales & Recruiting (26 shortcuts)](https://slashtype.co/snippet-packs/complete-sales-recruiting?utm_source=github&utm_medium=team-snippet-packs)** — outbound follow-ups, demo scheduling, discovery recaps, candidate outreach, interview prep, and offer loops
-- **[Complete Clinical Practice (25 shortcuts)](https://slashtype.co/snippet-packs/complete-clinical-practice?utm_source=github&utm_medium=team-snippet-packs)** — zero-PHI SOAP, DAP, BIRP, intake, discharge, and telehealth follow-up dot-phrases
+- **[Complete Clinical Practice (26 shortcuts)](https://slashtype.co/snippet-packs/complete-clinical-practice?utm_source=github&utm_medium=team-snippet-packs)** — zero-PHI SOAP, DAP, BIRP, intake, discharge, and telehealth follow-up dot-phrases
 - **[Complete Legal Ops & Intake (25 shortcuts)](https://slashtype.co/snippet-packs/complete-legal-ops?utm_source=github&utm_medium=team-snippet-packs)** — engagement letters, conflict checks, discovery deadlines, retainer reminders, and matter status updates
-- **[Complete Executive & Operations Desk (26 shortcuts)](https://slashtype.co/snippet-packs/complete-exec-ops?utm_source=github&utm_medium=team-snippet-packs)** — scheduling, board prep, vendor renewal reviews, QBR recaps, and travel/expense coordination
+- **[Complete Exec & Ops (25 shortcuts)](https://slashtype.co/snippet-packs/complete-exec-ops?utm_source=github&utm_medium=team-snippet-packs)** — scheduling, board prep, vendor renewal reviews, QBR recaps, and travel/expense coordination
 
 **Configure solo or team rollout:** [Solo Pro Lifetime **$19 once** (`NEWYEAR27`, through Jan 31, 2027)](https://slashtype.co/deal/newyear?utm_source=github&utm_medium=team-snippet-packs) · [Solo & Team Rollout Configurator + Manager Approval Memo (**$99/yr flat Team Starter** for 10 computers / **$240/yr** for 25)](https://slashtype.co/switch?utm_source=github&utm_medium=team-snippet-packs)
 
