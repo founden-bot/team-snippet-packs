@@ -1,0 +1,170 @@
+keyword,expansion,category,notes
+/intake,"Thank you for contacting [Firm Name]. Before we can evaluate your matter or establish an attorney-client relationship, please complete our conflict-check intake form with the full names of all involved parties and a brief timeline of key dates. Submitting information does not create an attorney-client relationship until an engagement agreement is signed by both parties.",Legal Intake,Standard conflict-check and non-engagement disclaimer
+/engage,"Attached is our proposed Engagement Letter outlining scope of representation, billing structure ([hourly/flat]), retainer terms, and communication protocols for [Matter Name]. Please review and return a signed copy by [date] so we can open the file and begin work.",Legal Engagement,Client engagement letter cover email
+/confcheck,"Conflict Check Request ({date}):
+- Prospective Client: [Name]
+- Adverse / Related Parties: [Names]
+- Matter Type: [Practice Area]
+- Jurisdiction: [Court/State]
+Please confirm clearance within 24 hours.",Legal Ops,Internal conflict check request macro
+/discdeadline,"Discovery Calendar Notice — [Case Name / Docket #]:
+- Requests Served: [date]
+- Statutory Response Deadline: [deadline date]
+- Internal Draft Due: [internal date]
+- Responsible Attorney / Paralegal: [names]
+Please flag any extension request at least 5 business days ahead.",Litigation Ops,Discovery deadline docket note
+/ndareview,"Initial Mutual NDA Review Checklist ([Counterparty]):
+- Definition of Confidential Information: [standard / overbroad]
+- Term & survival period: [X years]
+- Residuals / non-solicitation / exclusivity clauses: [none / flagged]
+- Governing law & venue: [jurisdiction]
+- Recommendation: [approve / redline attached]",Commercial Legal,Commercial NDA review summary template
+/courtstatus,"Hearing / Status Update — [Case Name] ({date}):
+- Proceeding: [Motion / Status Conference]
+- Judge / Courtroom: [Judge Name, Dept]
+- Key Rulings / Orders: [summary]
+- Next Scheduled Date: [date and time]
+- Immediate Action Items: [items]",Litigation Ops,Post-hearing client/partner update
+/privfooter,"CONFIDENTIALITY NOTICE: This communication and any attachments may contain privileged attorney-client or work-product information intended solely for the named recipient(s). If received in error, please notify the sender immediately and delete all copies.",Legal Compliance,Standard privilege confidentiality notice
+/filingsent,Filing Confirmation ({date}): [Document Title] was e-filed in [Court Name] under Docket #[number] (Confirmation #[id]). File-stamped copy and proof of service are saved in the matter folder.,Paralegal Ops,E-filing confirmation note
+/plf,plaintiff,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/plfs,plaintiffs,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/dft,defendant,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/dfts,defendants,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/atty,attorney,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/attys,attorneys,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/ocl,opposing counsel,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/wtn,witness,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/crpt,court reporter,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/tct,THE COURT:,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/twn,THE WITNESS:,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/yh,Your Honor,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/dpn,deposition,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/exh,Exhibit,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/ptx,Plaintiff's Exhibit,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/dfx,Defendant's Exhibit,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objf,Objection. Form.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objl,Objection. Leading.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objh,Objection. Hearsay.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objr,Objection. Relevance.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objs,Objection. Calls for speculation.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/obja,Objection. Asked and answered.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objv,Objection. Vague and ambiguous.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objc,Objection. Compound.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objn,Objection. Nonresponsive.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objm,Objection. Mischaracterizes the testimony.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objg,Objection. Argumentative.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objo,Objection. Calls for a legal conclusion.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objx,Objection. Beyond the scope.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/objd,Objection. Assumes facts not in evidence.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/lfnd,Lacks foundation.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/mts,Move to strike.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/dyr,do you recall,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/dyk,do you know,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/dyh,do you have,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/dyu,do you understand,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/idr,I don't recall,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/idk,I don't know,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/bomk,to the best of my knowledge,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/bomr,to the best of my recollection,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/rdmc,reasonable degree of medical certainty,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/itc,is that correct,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/att,at that time,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/wyps,Would you please state your name for the record?,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/hbds,having been duly sworn,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/otr,off the record,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/botr,back on the record,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/msj,motion for summary judgment,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/mtd,motion to dismiss,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/tro,temporary restraining order,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/nfq,No further questions.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/nfh,"Nothing further, Your Honor.",Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/pwt,Pass the witness.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/sust,Sustained.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/ovrl,Overruled.,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/mapp,May I approach the witness?,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/lrr,Let the record reflect that,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/rtq,Could you repeat the question?,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/lgj,ladies and gentlemen of the jury,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/brdt,beyond a reasonable doubt,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/poev,preponderance of the evidence,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/ccev,clear and convincing evidence,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/mlim,motion in limine,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/pbc,probable cause,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/stpn,stipulation,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/affd,affidavit,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/intg,interrogatories,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/sbp,subpoena,Court Transcription - Depositions and court,Standard court & deposition transcription abbreviation
+/wrec,"(Whereupon, a brief recess was taken.)",Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/wrft,"(Whereupon, a recess was taken from [start] to [end].)",Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/wlun,"(Whereupon, a lunch recess was taken.)",Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/wswn,"(Whereupon, the witness was sworn.)",Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/wexh,"(Whereupon, Exhibit [number] was marked for identification.)",Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/wrcv,"(Whereupon, Exhibit [number] was received in evidence.)",Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/wotr,"(Whereupon, a discussion was held off the record.)",Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/wsdb,"(Whereupon, a sidebar conference was held.)",Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/wrqb,"(Whereupon, the record was read back.)",Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/wdoc,(Witness reviews document.),Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/wjin,"(Whereupon, the jury entered the courtroom.)",Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/wjout,"(Whereupon, the jury left the courtroom.)",Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/wcnl,"(Whereupon, the proceedings concluded at [time].)",Court Transcription - Parentheticals,Standard court & deposition transcription abbreviation
+/dirx,DIRECT EXAMINATION,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/crsx,CROSS-EXAMINATION,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/rdrx,REDIRECT EXAMINATION,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/rcrx,RECROSS-EXAMINATION,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/exmn,EXAMINATION,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/bymr,BY MR. [name]:,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/byms,BY MS. [name]:,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/mrn,MR. [name]:,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/msn,MS. [name]:,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/tclk,THE CLERK:,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/tblf,THE BAILIFF:,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/trpt,THE REPORTER:,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/tvid,THE VIDEOGRAPHER:,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/tintp,THE INTERPRETER:,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/tdef,THE DEFENDANT:,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/tjur,THE JUROR:,Court Transcription - Examination and court speakers,Standard court & deposition transcription abbreviation
+/ina,[inaudible],Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/unt,[unintelligible],Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/xt,[crosstalk],Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/ovl,[overlapping speakers],Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/lgh,[laughter],Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/pse,[pause],Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/phn,[phonetic],Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/bkn,[background noise],Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/nar,[no audible response],Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/eoa,[end of audio],Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/sp1,Speaker 1:,Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/sp2,Speaker 2:,Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/sp3,Speaker 3:,Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/itvr,Interviewer:,Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/itve,Interviewee:,Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/mdr,Moderator:,Court Transcription - Marks and speakers,Standard court & deposition transcription abbreviation
+/bc,because,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/abt,about,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/btn,between,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/wo,without,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/govt,government,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/mgmt,management,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/devt,development,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/esp,especially,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/ppl,people,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/smth,something,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/smn,someone,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/evth,everything,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/nthg,nothing,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/wld,would,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/cld,could,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/shd,should,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/hv,have,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/ykn,you know,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/imn,I mean,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/sof,sort of,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/kof,kind of,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/alo,a lot of,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/itof,in terms of,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/wrt,with regard to,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/iow,in other words,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/otoh,on the other hand,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/fe,for example,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
+/eo,each other,Court Transcription - Everyday words,Standard court & deposition transcription abbreviation
