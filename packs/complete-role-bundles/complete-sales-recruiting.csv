@@ -1,0 +1,195 @@
+keyword,name,text
+"/sintro","Short outbound intro","Hi [first name],
+
+Noticed [specific trigger at company]. Teams in [industry] usually hit [bottleneck] around that stage.
+
+We help [peer companies] fix it with [one-line outcome]. Worth a 15-minute look next week?
+
+Best,
+[your name]"
+"/swarm","Warm referral opener","Hi [first name],
+
+[mutual contact] suggested I reach out regarding [topic]. They mentioned your team is evaluating [goal] this quarter.
+
+Happy to share how we approached this with [customer] on a brief call. Do any slots next week work?
+
+Best,
+[your name]"
+"/sbump","Concise follow-up bump","Hi [first name],
+
+Quick bump on my note below. Happy to send a 2-minute walkthrough tailored to [company] if a live call is too much right now.
+
+Best,
+[your name]"
+"/sdisco","Discovery call agenda","Hi [first name],
+
+Looking forward to our call on [date and time zone]. Proposed 20-minute agenda:
+1. Current workflow and what prompted the search
+2. Must-have requirements and target timeline
+3. Quick look at fit and next steps
+
+Anything else you want on the list?
+
+Best,
+[your name]"
+"/srecap","Post-demo recap email","Hi [first name],
+
+Thanks for the conversation today ({date}). Quick recap:
+- Goal: [customer goal]
+- Current friction: [pain point]
+- What we showed: [key capability]
+- Next step: [owner + action + date]
+
+Links mentioned: [recording / docs link].
+
+Best,
+[your name]"
+"/smap","Mutual action plan skeleton","Mutual Action Plan ([company] x [your company])
+Target go-live: [date]
+
+1. [date] - Technical / security review ([owner])
+2. [date] - Pilot validation ([owner])
+3. [date] - Commercial & legal sign-off ([owner])
+4. [date] - Kickoff & rollout ([owner])"
+"/sprice","Pricing & ROI breakdown","Hi [first name],
+
+As discussed, pricing for [team size / tier] is [price] ([billing cadence]), covering [included items]. Compared to [current spend], teams typically break even within [timeframe].
+
+Happy to walk procurement or finance through the numbers.
+
+Best,
+[your name]"
+"/ssec","Security & legal review packet","Hi [first name],
+
+Here is our security packet for your review team:
+- Security overview: [url]
+- Standard DPA: [url]
+- Subprocessors: [url]
+
+Send over any questionnaire and we will return it within [sla].
+
+Best,
+[your name]"
+"/spilot","Pilot kickoff note","Hi [first name],
+
+Your [duration]-day pilot is ready: [link]. To reach a clear yes or no quickly, let us validate these three workflows first:
+1. [workflow 1]
+2. [workflow 2]
+3. [workflow 3]
+
+Check-in scheduled for [date].
+
+Best,
+[your name]"
+"/sbreak","Polite breakup note","Hi [first name],
+
+I have not heard back, so I will assume [topic] is not a priority right now and stop crowding your inbox. Reply here anytime if it comes back onto the roadmap.
+
+Best,
+[your name]"
+"/sowner","Ask for right stakeholder","Hi [first name],
+
+If [topic] sits with someone else on your team, could you point me to the right owner so I do not keep bothering you?
+
+Thanks,
+[your name]"
+"/scase","Relevant customer proof","Hi [first name],
+
+Sharing this given what you mentioned about [pain point]: [customer] solved the same bottleneck and saw [measured outcome]. Short summary: [link].
+
+Best,
+[your name]"
+"/crmlog","CRM call note template","Call Date: {date}
+Attendees: [names]
+Trigger / Pain: [pain]
+Decision Process: [stakeholders]
+Timeline: [target date]
+Risks: [blockers]
+Next Step: [action + owner + date]"
+"/rsource","Candidate sourcing outreach","Hi [first name],
+
+Saw your work on [specific project] at [current company]. We are hiring a [role title] at [company] ([location / remote], comp range [range]) to own [core charter].
+
+Open to a 15-minute intro chat next week? Happy to share the full role brief first.
+
+Best,
+[your name]"
+"/rscreen","Recruiter screen invite","Hi [first name],
+
+Thanks for applying for [role title] at [company]. I would love to set up a 25-minute intro call to share context on the team and learn what you are looking for next.
+
+Grab any time in your time zone here: [calendar link].
+
+Best,
+[your name]"
+"/rpanel","Interview panel confirmation","Hi [first name],
+
+Confirmed for your [stage] interviews for [role title] on [date]:
+- [time 1]: [interviewer 1] ([focus])
+- [time 2]: [interviewer 2] ([focus])
+Meeting link: [video link]
+
+Reply if anything shifts ahead of time.
+
+Best,
+[your name]"
+"/rtake","Work-sample / take-home prompt","Hi [first name],
+
+Here is the brief practical exercise for [role title]: [link]. Please cap time at [hours] hours — we value clear tradeoffs over polish. Target return date: [date].
+
+Reply anytime if anything in the prompt is ambiguous.
+
+Best,
+[your name]"
+"/rscore","Interviewer scorecard nudge","Hi [interviewer name] — quick reminder to drop your written scorecard for [candidate name] ([role title]) in [ATS] before [time] so we can keep our 48-hour candidate SLA."
+"/rupd","Candidate timeline update","Hi [first name],
+
+Quick update on your [role title] process: the team is finishing debriefs this week and I will come back to you with a clear update by [day and time zone]. Thanks for your patience!
+
+Best,
+[your name]"
+"/rref","Reference check request","Hi [first name],
+
+We are excited to move into final references for [role title]. Could you share 2 to 3 references (ideally a former manager and a close peer) along with their email/LinkedIn and when it is okay to reach out?
+
+Best,
+[your name]"
+"/roffer","Verbal offer summary email","Hi [first name],
+
+Thrilled to share the written summary of our offer for [role title] at [company]:
+- Base salary: [base]
+- Equity / bonus: [equity or bonus]
+- Start date: [start date]
+- Benefits overview: [link]
+
+Formal letter is on its way via [doc tool]. Happy to jump on a call with any questions!
+
+Best,
+[your name]"
+"/roffchk","Offer check-in while deciding","Hi [first name],
+
+Checking in as you review the [role title] offer. Happy to connect you with [founder / peer / engineering lead] if another conversation would help you decide with confidence.
+
+Best,
+[your name]"
+"/rpass","Respectful post-interview pass","Hi [first name],
+
+Thank you for spending time with our team for [role title]. After careful discussion, we are moving forward with another candidate whose background maps more closely to [specific need] right now.
+
+We genuinely appreciated meeting you and wish you the very best in your search.
+
+Best,
+[your name]"
+"/rsilver","Silver-medalist keep-in-touch","Hi [first name],
+
+Although we filled this particular [role title] seat, our team came away genuinely impressed by your work on [strength]. Would it be alright if I reach out directly as our next [team] opening goes live?
+
+Best,
+[your name]"
+"/rhmin","Hiring manager intake template","Role Intake ({date}) - [role title]
+- Hiring Manager: [name]
+- Must-have outcomes in first 90 days: [outcomes]
+- Comp band & level: [band]
+- Target interview loop (4 stages max): [stages]
+- Deal-breakers vs nice-to-haves: [criteria]"
+"/sbook","Time-zone clear booking link","Grab any open slot in your own time zone here: [calendar link]. If none of those fit, reply with two windows that work for you and I will make one work."
