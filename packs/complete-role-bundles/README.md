@@ -2,19 +2,25 @@
 
 Five complete, zero-overlap text-expander starter bundles built for returning January 2027 teams moving off per-seat subscriptions (TextExpander, PhraseExpress, Magical) onto one flat cross-platform library for **macOS, Windows 10/11, Chrome, Firefox, Edge, Outlook, Gmail, and Thunderbird**.
 
-## Bundles Included
+Every bundle is available below as a **direct CC BY 4.0 CSV download** (`keyword,name,text`) and as a **1-click interactive preview** with Tab-through `[blanks]` and `{date}` / `{clipboard}` / `{cursor}` placeholders.
 
-| Role Bundle | Shortcuts | Highlights | Live Browser Preview & Converter |
-|---|---:|---|---|
-| **Complete Support Desk** | 28 | Triage, repro requests, Stripe refunds, VIP escalations, outages, data deletion, CSAT | [slashtype.co/snippet-packs](https://slashtype.co/snippet-packs) |
-| **Complete Sales & Recruiting Desk** | 26 | Outbound intros, discovery agendas, post-demo recaps, mutual action plans, sourcing, interview panels, verbal offers | [slashtype.co/snippet-packs](https://slashtype.co/snippet-packs) |
-| **Complete Clinical & Telehealth Shells** *(zero PHI)* | 26 | Blank SOAP, DAP, BIRP, GIRP, MSE, telehealth log, intake, group/couples, safety plan, GFE, discharge shells | [slashtype.co/snippet-packs/clinicians-soap-notes](https://slashtype.co/snippet-packs/clinicians-soap-notes) |
-| **Complete Legal & Procurement Ops** | 25 | Mutual NDA, redline handoffs, DPA requests, formal non-renewal notices, DSAR/erasure, COI requests, litigation holds | [slashtype.co/snippet-packs/legal-contracts](https://slashtype.co/snippet-packs/legal-contracts) |
-| **Complete Founder, EA & Operations** | 25 | Double opt-in intros, time-zone scheduling, board covers, investor updates, 1:1 prep, OKR check-ins, OOO handoffs | [slashtype.co/snippet-packs/founders-exec-ops](https://slashtype.co/snippet-packs/founders-exec-ops) |
+## Bundles Included (130 Shortcuts, Zero Keyword Overlaps)
 
-## Zero-Login Migration & 2027 Flat Pricing
+| Role Bundle | Shortcuts | Direct CSV Download | Live Interactive Preview & 1-Click Import |
+| --- | ---: | --- | --- |
+| **Complete Support Desk** | 28 | [complete-support-desk.csv](./complete-support-desk.csv) | [Preview & import 28 support macros](https://slashtype.co/snippet-packs/complete-support-desk?utm_source=github-packs&utm_campaign=jan2-desk) |
+| **Complete Sales & Recruiting Desk** | 26 | [complete-sales-recruiting.csv](./complete-sales-recruiting.csv) | [Preview & import 26 GTM/hiring shortcuts](https://slashtype.co/snippet-packs/complete-sales-recruiting?utm_source=github-packs&utm_campaign=jan2-desk) |
+| **Complete Clinical & Telehealth Shells** *(zero PHI)* | 26 | [complete-clinical-practice.csv](./complete-clinical-practice.csv) | [Preview & import 26 non-PHI shells](https://slashtype.co/snippet-packs/complete-clinical-practice?utm_source=github-packs&utm_campaign=jan2-desk) |
+| **Complete Legal, Contracts & Procurement** | 25 | [complete-legal-ops.csv](./complete-legal-ops.csv) | [Preview & import 25 legal ops shortcuts](https://slashtype.co/snippet-packs/complete-legal-ops?utm_source=github-packs&utm_campaign=jan2-desk) |
+| **Complete Founder, EA & Operations** | 25 | [complete-exec-ops.csv](./complete-exec-ops.csv) | [Preview & import 25 exec & ops shortcuts](https://slashtype.co/snippet-packs/complete-exec-ops?utm_source=github-packs&utm_campaign=jan2-desk) |
 
-- **Convert existing exports locally (no account required):** Drop TextExpander CSV, Espanso YAML, Alfred `.alfredsnippets`, Raycast JSON, aText CSV, Outlook `NormalEmail.dotm`, or Thunderbird Quicktext at **[slashtype.co/import-snippets](https://slashtype.co/import-snippets)**.
-- **Free tier:** First **20 snippets** on 1 computer are always free with no card and no trial timer.
-- **Personal Lifetime:** **$19 once for life** through January 31, 2027 (regularly $39, code `NEWYEAR27` pre-applied at [slashtype.co/deal/newyear](https://slashtype.co/deal/newyear)) — unlimited snippets across up to 5 Mac & Windows computers.
-- **Team Starter:** **$99/year flat** for up to 10 computers (`$240/year` flat for up to 25 computers) — calculate exact savings against per-seat renewals at **[slashtype.co/switch](https://slashtype.co/switch)**.
+## Quick Migration & Pricing (January 2027)
+
+- **Convert existing TextExpander, Raycast, Alfred, Espanso, aText, Beeftext, or AutoHotkey exports locally in your browser (no login required):** https://slashtype.co/import-snippets?utm_source=github-packs&utm_campaign=jan2-desk
+- **Free library:** First 20 shortcuts on 1 Mac or Windows PC (works offline, no credit card).
+- **Personal Lifetime (New Year offer through Jan 31, 2027):** **$19 once** (normally $39, code `NEWYEAR27` applied automatically) for unlimited shortcuts across up to 5 Macs & Windows PCs: https://slashtype.co/deal/newyear?utm_source=github-packs&utm_campaign=jan2-desk
+- **Flat Team Pricing (zero per-seat renewals):** **$99/yr flat for up to 10 computers** (Team Starter) or **$240/yr flat for up to 25 computers** (Team) — configure seats and copy a 1-page manager approval brief: https://slashtype.co/switch?utm_source=github-packs&utm_campaign=jan2-desk
+
+## License
+
+All 130 templates in these five CSV bundles are licensed under **CC BY 4.0**. Clinical shells contain zero pre-filled clinical findings and zero PHI.
