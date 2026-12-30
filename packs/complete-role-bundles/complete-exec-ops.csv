@@ -1,0 +1,140 @@
+keyword,name,text
+"/dblopt","Double opt-in intro ask","Hi [first name],
+
+Would you like an intro to [person name] ([one-line bio])? They are working on [context] and asked to connect. No pressure at all — let me know if it is a yes.
+
+Best,
+[your name]"
+"/wintro","Warm two-way intro","Hi [person a] and [person b],
+
+Connecting you two as promised:
+- [person a]: [context a]
+- [person b]: [context b]
+
+Moving myself to BCC so you can take it from here.
+
+Best,
+[your name]"
+"/tobcc","Move introducer to BCC","Thanks for the intro, [introducer name] (moving you to BCC to spare your inbox). Great to meet you, [other name]! {cursor}"
+"/pno","Polite decline to pitch or coffee","Hi [first name],
+
+Thanks for sharing what you are building. I have to pass right now to stay focused on our current priorities, though I appreciate you reaching out and wish you the best with it.
+
+Best,
+[your name]"
+"/vno","Polite vendor decline","Hi [first name],
+
+Thanks for the note. We are not evaluating new vendors in this category this quarter, so I will pass. Best of luck!
+
+Best,
+[your name]"
+"/sched","Time-zone clear scheduling","Hi [first name],
+
+Happy to connect. Any of these windows work in [their time zone]:
+- [option 1]
+- [option 2]
+- [option 3]
+
+Or pick any open slot here: [calendar link].
+
+Best,
+[your name]"
+"/invupd","Monthly investor update skeleton","Subject: [company] Update - [month year]
+
+TL;DR:
+- Revenue / MRR: [number] ([mom %])
+- Runway / Cash: [months]
+
+Wins:
+- [win 1]
+
+Challenges:
+- [challenge 1]
+
+Asks:
+1. [ask 1]"
+"/mnotes","Structured meeting notes","Meeting: [topic]
+Date: {date}
+Attendees: [names]
+
+Key Decisions:
+- [decision]
+
+Action Items:
+- [ ] [owner]: [task] by [date]"
+"/invfol","Post-meeting investor follow-up","Hi [first name],
+
+Thanks for the sharp questions today. As promised, here is [data room / deck / breakdown]: [link]. Let me know what else would be useful as you dig in.
+
+Best,
+[your name]"
+"/podno","Podcast or event decline","Hi [first name],
+
+Thanks for the invite to [event / podcast]. My calendar is locked down for execution this quarter so I have to pass, though I appreciate you asking.
+
+Best,
+[your name]"
+"/presskit","Press kit & founder bio","Company: [company] ([url])
+One-liner: [description]
+Founder: [name], [title]
+Logos & media: [press kit url]
+Contact: [press email]"
+"/easched","EA scheduling on behalf of exec","Hi [first name],
+
+Jumping in for [exec name] to get a [duration]-minute call on the calendar. Do any of these times in [time zone] work?
+- [option 1]
+- [option 2]
+- [option 3]
+
+Best,
+[your name], Executive Assistant to [exec name]"
+"/eod","End-of-day async summary","EOD ({date}):
+- Shipped: [shipped]
+- Next up: [next]
+- Blocked on: [none or blocker]"
+"/meetme","Quick video meeting link","Here is my meeting room link whenever you are ready: [meeting url]"
+"/trvbrf","Travel itinerary summary","Travel Brief ({date}) - [destination]
+- Flights: [airline, number, times]
+- Hotel: [hotel name & confirmation #]
+- Ground / Local contact: [details]
+- Key meetings: [schedule]"
+"/brdpkt","Board pre-read packet cover","Hi Board,
+
+Sharing the pre-read deck and financials ahead of our [date] meeting: [link]. We will spend the first 10 minutes on open questions and the rest on [two strategic topics].
+
+Best,
+[your name]"
+"/okrchk","Quarterly OKR check-in","Q[quarter] OKR Check-in ({date}) - [team]
+- Objective: [objective]
+- Key Results status (Green / Yellow / Red): [status]
+- Biggest risk & mitigation: [risk]"
+"/ldragn","Weekly leadership sync agenda","Weekly Leadership Agenda ({date}):
+1. Top metric pulse (5m)
+2. Biggest customer or product risk (15m)
+3. Decisions needed this week (20m)
+4. Cross-team dependencies (10m)"
+"/newhire","New hire Day-1 welcome note","Welcome to [company], [first name]! On Day 1 ({date}), your onboarding doc is here ([link]), your buddy is [buddy name], and IT setup starts at [time]. Excited to build with you!"
+"/oneone","1:1 meeting prep skeleton","1:1 Prep ({date}) - [name]
+- Top wins since last week: [wins]
+- Where I could use feedback or unblock: [blockers]
+- Priorities for next week: [priorities]"
+"/decmemo","One-page decision memo","Decision Memo ({date}): [title]
+- Owner: [name] | Decision by: [date]
+- Recommendation: [recommendation]
+- Options weighed & tradeoffs: [tradeoffs]
+- Reversible? [yes / no]"
+"/vqcomp","Vendor quote comparison note","Vendor Comparison ({date}) - [category]
+- Option A: [vendor a] ([price], [pros/cons])
+- Option B: [vendor b] ([price], [pros/cons])
+- Recommendation & annual savings: [recommendation]"
+"/apok","Finance / AP invoice approval","Approved for payment: Invoice #[number] from [vendor] for [amount] (budget owner: [name], cost center: [department])."
+"/evfol","Post-conference follow-up","Hi [first name],
+
+Great meeting you at [event name] this week! Enjoyed talking through [topic]. As promised, here is [link / resource]. Happy to reconnect once things settle down.
+
+Best,
+[your name]"
+"/ooohnd","Out-of-office handoff note","OOO Handoff ([start date] to [end date]):
+- Primary backup: [backup name]
+- Active threads needing watch: [threads]
+- Emergency reach: [channel]"
