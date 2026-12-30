@@ -1,6 +1,12 @@
 # Team Snippet Packs for Mac, Windows & Browsers (36 Packs)
 
 
+
+## New: Clinical SOAP/DAP, Legal/Court & Multilingual Support Pack (466 Shortcuts, CC BY 4.0)
+
+- **[`packs/clinical-legal-support-2027/`](packs/clinical-legal-support-2027/README.md)** ([GitHub Release](https://github.com/founden-bot/team-snippet-packs/releases/tag/clinical-legal-support-2027)): 293 zero-PHI clinical SOAP/DAP/BIRP dot-phrases & medical transcription abbreviations, 149 legal intake/court clauses & abbreviations, 13 multilingual support macros (EN/DE/FR/ES/PT-BR/JA/KO), and a 2027 TCO benchmark.
+- **Direct Stripe Checkout (no account needed first):** [Solo Pro Lifetime **$19 once** (`NEWYEAR27`, through Jan 31, 2027)](https://slashtype.co/deal/newyear?utm_source=github-pack&utm_medium=repo&utm_campaign=direct-workflow-pull-jan27) · [Team Starter **$99/yr flat** (up to 10 computers, through Mar 31, 2027)](https://slashtype.co/teams?utm_source=github-pack&utm_medium=repo&utm_campaign=direct-workflow-pull-jan27) · [Slashtype Clipboard for Mac **$4.99 once** (100% offline, zero network permission)](https://slashtype.co/clipboard-manager-for-mac?utm_source=github-pack&utm_medium=repo&utm_campaign=direct-workflow-pull-jan27).
+
 > **New Year 2027 offer (through January 31, 2027):** [Slashtype Personal Lifetime is **$19 once**](https://slashtype.co/deal/newyear?utm_source=github) instead of $39 (code `NEWYEAR27` applied automatically) — unlimited snippets across up to 5 Mac & Windows computers, no subscription. Teams: **$99/yr flat** for up to 10 computers ([Team Starter](https://slashtype.co/pricing?plan=team_starter_year&utm_source=github#plans)).
 
 Open-source, ready-to-import text-expander snippet packs for **Customer Support & Front/Zendesk/Intercom**, **Sales-Ops & Pipedrive/HubSpot/Salesforce**, **Agencies & Client Ops**, **Technical Recruiting & HR**, **Legal & Paralegal**, **Clinical SOAP & Therapy Charting**, **Real Estate Transactions**, **Customer Success Renewals**, **DevOps & SRE On-Call**, **Shopify & DTC Support**, **Git/Terminal**, **SQL**, **QA**, and **Founders**.
