@@ -25,3 +25,9 @@ Maintained by the team at **Slashtype** (native Swift Mac & C#/WPF Windows text 
 
 - **License:** CC BY 4.0 (free to use, adapt, and import into any commercial or clinical/legal workflow).
 - **Zero PHI / Zero PII:** Every template uses bracketed placeholders (`[Patient Initials]`, `[Case Name]`, `[Ticket ID]`) and contains no real patient, client, or customer data.
+
+## Mirror Datasets & Guides
+
+- **Kaggle CC BY 4.0 Dataset:** https://www.kaggle.com/datasets/slashtype/clinical-legal-and-support-text-snippets-2027
+- **Japanese Engineering & IME Guide (Qiita):** https://qiita.com/slashtype/items/935b08d4dd9e173fbbdc
+- **Brazilian Portuguese Engineering Guide (TabNews):** https://www.tabnews.com.br/slashtype/pitch-tecnico-como-resolvemos-expansao-de-texto-nativa-mac-swift-windows-wpf-e-historico-de-clipboard-100-por-cento-offline-sem-assinatura-por-assento
