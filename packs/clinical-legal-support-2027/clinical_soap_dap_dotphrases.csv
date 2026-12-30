@@ -1,0 +1,345 @@
+keyword,expansion,category,notes
+/soap,"Subjective:
+- Chief complaint: [chief complaint]
+- HPI / onset & duration: [onset, duration, severity]
+- Pertinent review of systems: [ROS]
+
+Objective:
+- Vitals / presentation: [vitals or mental status]
+- Exam findings: [findings]
+
+Assessment:
+- Clinical impression / working dx: [assessment]
+
+Plan:
+- Treatment / interventions: [plan]
+- Patient education & red flags reviewed: [education]
+- Follow-up: [timeframe]",Clinical SOAP/DAP,Zero-PHI structured outpatient SOAP template with Tab-fillable blanks
+/dap,"Data:
+- Client presentation & affect: [affect and behavior]
+- Topics & themes discussed: [session themes]
+- Interventions used: [CBT / MI / supportive interventions]
+
+Assessment:
+- Clinical progress toward treatment goals: [progress]
+- Risk screening: Denies SI/HI; safety plan reviewed as appropriate.
+
+Plan:
+- Homework / between-session focus: [action item]
+- Next appointment: [date and time]",Clinical SOAP/DAP,Behavioral health DAP progress note skeleton
+/birp,"Behavior:
+- Observed presentation & engagement: [behavior]
+
+Intervention:
+- Therapeutic modality & techniques applied: [intervention]
+
+Response:
+- Client response and insight demonstrated: [response]
+
+Plan:
+- Continuity plan & next session focus: [plan]",Clinical SOAP/DAP,Behavioral health BIRP progress note skeleton
+/teleconsent,"Telehealth Consent Documented: Client confirmed identity and current physical location ([city, state]), verbalized understanding of telehealth privacy/limitations, and provided informed consent for audio-video clinical session today ({date}). Emergency contact on file verified.",Clinical Intake & Consent,Standardized telehealth informed consent documentation
+/noshow,Appointment Status ({date}): Client did not attend scheduled [duration]-minute session. Outreach attempted via [phone/portal] at [time]; voicemail/message left regarding rescheduling per clinic policy. No safety concerns reported at last contact.,Clinical Admin,No-show / missed appointment chart note
+/discharge,"Discharge Instructions Summary:
+- Diagnosis / reason for visit: [condition]
+- Medications reviewed & updated: [medications]
+- Activity & self-care guidance: [instructions]
+- Return precautions (seek urgent care if): [red flags]
+- Follow-up scheduled with [provider] in [timeframe].",Clinical Discharge,Patient discharge summary boilerplate
+/refletter,"Dear Dr. [Specialist Name],
+
+Thank you for evaluating [Patient Initials / DOB per secure EHR] for [reason for referral]. Relevant clinical summary: [brief history and prior workup]. Specific clinical question: [question]. Please send consultation notes to our clinic.
+
+Sincerely,
+[Clinician Name, Credentials]",Clinical Referral,Specialist referral letter template
+/medrec,"Medication Reconciliation Completed ({date}): Current prescription, OTC, and supplement list reviewed with patient. Allergies confirmed: [NKDA or list]. Adherence assessed; no unreported adverse effects noted.",Clinical Charting,Medication reconciliation charting line
+/safety,"Risk Assessment ({date}): Patient denies active or passive suicidal ideation, intent, or plan, and denies homicidal ideation. Protective factors identified: [protective factors]. Crisis resources (988 / local emergency services) reviewed.",Clinical Behavioral Health,Zero-PHI safety screening template
+/aftervisit,"Thank you for coming in today. Here is a quick recap of our next steps:
+1. [Action item 1]
+2. [Action item 2]
+3. Follow-up appointment: [date/time]
+
+If new or worsening symptoms develop, please message our care team or seek urgent evaluation.",Patient Communication,Portal after-visit summary message
+/pt,patient,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/pts,patients,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/hx,history,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/dx,diagnosis,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/ddx,differential diagnosis,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/sx,symptoms,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/tx,treatment,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/rx,prescription,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/fx,fracture,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/bx,biopsy,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/fup,follow-up,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/yom,year-old male,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/yof,year-old female,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/cc,chief complaint,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/hpi,history of present illness,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/pmh,past medical history,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/psh,past surgical history,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/fhx,family history,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/shx,social history,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/ros,review of systems,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/shob,shortness of breath,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/doex,dyspnea on exertion,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/pnd,paroxysmal nocturnal dyspnea,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/cp,chest pain,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/nv,nausea and vomiting,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/nvd,"nausea, vomiting, and diarrhea",Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/loc,loss of consciousness,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/lmp,last menstrual period,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/phx,The patient has a history of,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/prp,The patient reports,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/pdn,The patient denies,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/rosn,All other systems were reviewed and are negative.,Medical Transcription - Medical history and symptoms,Standard medical transcription abbreviation
+/pex,physical examination,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/vss,vital signs stable,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/wdwn,"well-developed, well-nourished",Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/nad,no acute distress,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/aox3,alert and oriented times three,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/ncat,normocephalic and atraumatic,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/perrla,"pupils equal, round, and reactive to light and accommodation",Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/eomi,extraocular movements intact,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/mmm,moist mucous membranes,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/jvd,jugular venous distention,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/ctab,clear to auscultation bilaterally,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/rrr,regular rate and rhythm,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/mrg,"murmurs, rubs, or gallops",Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/sntnd,"soft, nontender, and nondistended",Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/nbs,normoactive bowel sounds,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/hsm,hepatosplenomegaly,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/cvat,costovertebral angle tenderness,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/rom,range of motion,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/dtrs,deep tendon reflexes,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/cce,"clubbing, cyanosis, or edema",Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/wnl,within normal limits,Medical Transcription - Medical examination,Standard medical transcription abbreviation
+/htn,hypertension,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/hld,hyperlipidemia,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/dm1,type 1 diabetes mellitus,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/dm2,type 2 diabetes mellitus,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/cad,coronary artery disease,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/chf,congestive heart failure,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/copd,chronic obstructive pulmonary disease,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/ckd,chronic kidney disease,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/esrd,end-stage renal disease,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/aki,acute kidney injury,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/afib,atrial fibrillation,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/mi,myocardial infarction,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/cva,cerebrovascular accident,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/tia,transient ischemic attack,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/dvt,deep vein thrombosis,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/pemb,pulmonary embolism,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/gerd,gastroesophageal reflux disease,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/ibs,irritable bowel syndrome,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/ibd,inflammatory bowel disease,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/uti,urinary tract infection,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/uri,upper respiratory infection,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/osa,obstructive sleep apnea,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/bph,benign prostatic hyperplasia,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/djd,degenerative joint disease,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/ddd,degenerative disc disease,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/oa,osteoarthritis,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/ra,rheumatoid arthritis,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/mrsa,methicillin-resistant Staphylococcus aureus,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/mdd,major depressive disorder,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/gad,generalized anxiety disorder,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/ptsd,posttraumatic stress disorder,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/adhd,attention-deficit/hyperactivity disorder,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/tbi,traumatic brain injury,Medical Transcription - Medical conditions,Standard medical transcription abbreviation
+/ekg,electrocardiogram,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/eeg,electroencephalogram,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/cxr,chest x-ray,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/mri,magnetic resonance imaging,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/cbc,complete blood count,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/bmp,basic metabolic panel,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/cmp,comprehensive metabolic panel,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/lfts,liver function tests,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/tsh,thyroid-stimulating hormone,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/hba1c,hemoglobin A1c,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/hgb,hemoglobin,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/hct,hematocrit,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/wbc,white blood cell count,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/inr,international normalized ratio,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/esr,erythrocyte sedimentation rate,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/crp,C-reactive protein,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/psa,prostate-specific antigen,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/abg,arterial blood gas,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/csf,cerebrospinal fluid,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/egd,esophagogastroduodenoscopy,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/cabg,coronary artery bypass graft,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/pci,percutaneous coronary intervention,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/tka,total knee arthroplasty,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/tha,total hip arthroplasty,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/orif,open reduction and internal fixation,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/lchole,laparoscopic cholecystectomy,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/geta,general endotracheal anesthesia,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/ebl,estimated blood loss,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/infc,Informed consent was obtained.,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/rbad,"Risks, benefits, and alternatives were discussed.",Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/pdsf,prepped and draped in the usual sterile fashion,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/tpw,The patient tolerated the procedure well.,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/rrsc,The patient was taken to the recovery room in stable condition.,Medical Transcription - Medical tests and procedures,Standard medical transcription abbreviation
+/po,by mouth,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/prn,as needed,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/tid,three times daily,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/qid,four times daily,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/qam,every morning,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/qhs,every night at bedtime,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/q4h,every 4 hours,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/q6h,every 6 hours,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/q8h,every 8 hours,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/q12h,every 12 hours,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/otc,over-the-counter,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/nka,no known allergies,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/nkda,no known drug allergies,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/abx,antibiotics,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/nsaid,nonsteroidal anti-inflammatory drug,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/nsaids,nonsteroidal anti-inflammatory drugs,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/asa,aspirin,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/apap,acetaminophen,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/ntg,nitroglycerin,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/hctz,hydrochlorothiazide,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/rtc,return to clinic,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/dsc,The patient was discharged in stable condition.,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/rted,Return to the emergency department if symptoms worsen.,Medical Transcription - Medication and instructions,Standard medical transcription abbreviation
+/plf,plaintiff,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/plfs,plaintiffs,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/dft,defendant,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/dfts,defendants,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/atty,attorney,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/attys,attorneys,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/ocl,opposing counsel,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/wtn,witness,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/crpt,court reporter,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/tct,THE COURT:,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/twn,THE WITNESS:,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/yh,Your Honor,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/dpn,deposition,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/exh,Exhibit,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/ptx,Plaintiff's Exhibit,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/dfx,Defendant's Exhibit,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objf,Objection. Form.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objl,Objection. Leading.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objh,Objection. Hearsay.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objr,Objection. Relevance.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objs,Objection. Calls for speculation.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/obja,Objection. Asked and answered.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objv,Objection. Vague and ambiguous.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objc,Objection. Compound.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objn,Objection. Nonresponsive.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objm,Objection. Mischaracterizes the testimony.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objg,Objection. Argumentative.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objo,Objection. Calls for a legal conclusion.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objx,Objection. Beyond the scope.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/objd,Objection. Assumes facts not in evidence.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/lfnd,Lacks foundation.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/mts,Move to strike.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/dyr,do you recall,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/dyk,do you know,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/dyh,do you have,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/dyu,do you understand,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/idr,I don't recall,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/idk,I don't know,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/bomk,to the best of my knowledge,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/bomr,to the best of my recollection,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/rdmc,reasonable degree of medical certainty,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/itc,is that correct,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/att,at that time,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/wyps,Would you please state your name for the record?,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/hbds,having been duly sworn,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/otr,off the record,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/botr,back on the record,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/msj,motion for summary judgment,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/mtd,motion to dismiss,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/tro,temporary restraining order,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/nfq,No further questions.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/nfh,"Nothing further, Your Honor.",Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/pwt,Pass the witness.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/sust,Sustained.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/ovrl,Overruled.,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/mapp,May I approach the witness?,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/lrr,Let the record reflect that,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/rtq,Could you repeat the question?,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/lgj,ladies and gentlemen of the jury,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/brdt,beyond a reasonable doubt,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/poev,preponderance of the evidence,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/ccev,clear and convincing evidence,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/mlim,motion in limine,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/pbc,probable cause,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/stpn,stipulation,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/affd,affidavit,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/intg,interrogatories,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/sbp,subpoena,Medical Transcription - Depositions and court,Standard medical transcription abbreviation
+/wrec,"(Whereupon, a brief recess was taken.)",Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/wrft,"(Whereupon, a recess was taken from [start] to [end].)",Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/wlun,"(Whereupon, a lunch recess was taken.)",Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/wswn,"(Whereupon, the witness was sworn.)",Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/wexh,"(Whereupon, Exhibit [number] was marked for identification.)",Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/wrcv,"(Whereupon, Exhibit [number] was received in evidence.)",Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/wotr,"(Whereupon, a discussion was held off the record.)",Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/wsdb,"(Whereupon, a sidebar conference was held.)",Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/wrqb,"(Whereupon, the record was read back.)",Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/wdoc,(Witness reviews document.),Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/wjin,"(Whereupon, the jury entered the courtroom.)",Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/wjout,"(Whereupon, the jury left the courtroom.)",Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/wcnl,"(Whereupon, the proceedings concluded at [time].)",Medical Transcription - Parentheticals,Standard medical transcription abbreviation
+/dirx,DIRECT EXAMINATION,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/crsx,CROSS-EXAMINATION,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/rdrx,REDIRECT EXAMINATION,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/rcrx,RECROSS-EXAMINATION,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/exmn,EXAMINATION,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/bymr,BY MR. [name]:,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/byms,BY MS. [name]:,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/mrn,MR. [name]:,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/msn,MS. [name]:,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/tclk,THE CLERK:,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/tblf,THE BAILIFF:,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/trpt,THE REPORTER:,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/tvid,THE VIDEOGRAPHER:,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/tintp,THE INTERPRETER:,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/tdef,THE DEFENDANT:,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/tjur,THE JUROR:,Medical Transcription - Examination and court speakers,Standard medical transcription abbreviation
+/ina,[inaudible],Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/unt,[unintelligible],Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/xt,[crosstalk],Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/ovl,[overlapping speakers],Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/lgh,[laughter],Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/pse,[pause],Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/phn,[phonetic],Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/bkn,[background noise],Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/nar,[no audible response],Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/eoa,[end of audio],Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/sp1,Speaker 1:,Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/sp2,Speaker 2:,Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/sp3,Speaker 3:,Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/itvr,Interviewer:,Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/itve,Interviewee:,Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/mdr,Moderator:,Medical Transcription - Marks and speakers,Standard medical transcription abbreviation
+/bc,because,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/abt,about,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/btn,between,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/wo,without,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/govt,government,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/mgmt,management,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/devt,development,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/esp,especially,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/ppl,people,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/smth,something,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/smn,someone,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/evth,everything,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/nthg,nothing,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/wld,would,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/cld,could,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/shd,should,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/hv,have,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/ykn,you know,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/imn,I mean,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/sof,sort of,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/kof,kind of,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/alo,a lot of,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/itof,in terms of,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/wrt,with regard to,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/iow,in other words,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/otoh,on the other hand,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/fe,for example,Medical Transcription - Everyday words,Standard medical transcription abbreviation
+/eo,each other,Medical Transcription - Everyday words,Standard medical transcription abbreviation
