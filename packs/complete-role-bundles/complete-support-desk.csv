@@ -1,0 +1,211 @@
+keyword,name,text
+"/received","Acknowledge a new ticket","Hi [first name],
+
+Thanks for flagging this. I am looking into [issue] now and will update you by [time and time zone].
+
+Best,
+[your name] ([company] Support)"
+"/details","Request repro steps and error text","Hi [first name],
+
+To narrow down [issue] quickly, could you share:
+1. The exact steps right before it happened
+2. Any error text or screenshot you saw
+3. Your browser or app version
+
+Please remove any passwords or private keys before sending.
+
+Best,
+[your name]"
+"/update","Share an active progress update","Hi [first name],
+
+Quick update on [issue]: [what we confirmed so far]. My next step is [next step], and I will check back in by [time and time zone].
+
+Best,
+[your name]"
+"/resolved","Confirm a fix and ask for verification","Hi [first name],
+
+We updated [what changed] on your account. Could you try [step to confirm] and let me know if [issue] is cleared? Reply here anytime if anything still looks off.
+
+Best,
+[your name]"
+"/closecheck","Gentle bump before auto-closing","Hi [first name],
+
+Checking in on [issue] to see if you still need a hand. I will mark this thread closed on [day] to keep your queue tidy, and replying here reopens it right away.
+
+Best,
+[your name]"
+"/docguide","Share relevant help article and steps","Hi [first name],
+
+Here are the exact steps for [task]:
+1. [Step one]
+2. [Step two]
+3. [Step three]
+
+Full walkthrough: [help link]
+Reply here if any step looks different on your screen.
+
+Best,
+[your name]"
+"/cachechk","Clear cache and test in a private window","Hi [first name],
+
+Could you try signing in once from a private or incognito browser window to rule out a cached session or browser extension? If it works there, clearing cookies for [company] will fix it in your main window.
+
+Let me know what you see.
+
+Best,
+[your name]"
+"/ssohelp","Sign-in or SSO troubleshooting","Hi [first name],
+
+I checked the sign-in settings for [email]. Please confirm:
+- You are signing in with the exact address [email]
+- Your workspace uses [password / SSO provider]
+- Any spam filter is not holding emails from [company]
+
+Reply with the exact message on screen and I will unblock access right away.
+
+Best,
+[your name]"
+"/workaround","Known bug with temporary workaround","Hi [first name],
+
+You hit a confirmed bug with [feature] (tracking ref [ticket id]). Our engineering team is working on the fix. In the meantime, this workaround gets you unblocked:
+
+[workaround steps]
+
+I linked your thread to [ticket id] so I can message you the moment the fix ships.
+
+Best,
+[your name]"
+"/featurereq","Log a feature request honestly","Hi [first name],
+
+[company] does not support [requested feature] today. I logged your workflow and use case directly for our product team so we can reach back out if we ship it. In the meantime, the closest option is [closest alternative].
+
+Thanks for the clear feedback.
+
+Best,
+[your name]"
+"/refundok","Confirm refund issued","Hi [first name],
+
+I processed a full refund of [amount] for invoice [invoice id]. Stripe sends it immediately, and most banks post it back to the original card within 5 to 10 business days.
+
+Let me know if your accounting team needs an updated receipt.
+
+Best,
+[your name]"
+"/invcopy","Send invoice, receipt, or VAT update link","Hi [first name],
+
+You can download every paid invoice PDF and update your company name, billing email, or VAT/tax ID anytime here:
+[billing link]
+
+If you need a W-9 or a custom PO number added to invoice [invoice id], reply with the details and I will attach it.
+
+Best,
+[your name]"
+"/payretry","Failed card payment retry","Hi [first name],
+
+The latest renewal charge for [company] was declined by the card issuer. Your workspace is still active while you update the card here:
+[billing link]
+
+Once saved, the open invoice clears automatically within a few minutes.
+
+Best,
+[your name]"
+"/planchg","Seat or plan change confirmation","Hi [first name],
+
+Your [company] account is now updated to [plan name] effective [date]. Any unused time on your previous cycle is automatically prorated on your next invoice at [billing link].
+
+Best,
+[your name]"
+"/cancelok","Cancellation confirmed cleanly","Hi [first name],
+
+Your [company] subscription is canceled and will not renew. You keep full access through the end of the current period on [end date], and you can export your data anytime before then.
+
+If there is one thing that would have made [company] a better fit, I would genuinely appreciate hearing it.
+
+Best,
+[your name]"
+"/handoff","Warm handoff to specialist or Tier 2","Hi [first name],
+
+I am looping in [specialist name] from our [team name] team so they can resolve [issue] directly without making you repeat anything. I shared full context from this thread and they will reply by [time and time zone].
+
+Best,
+[your name]"
+"/escalate","Internal bug escalation note for engineering","Tier-2 Escalation ([ticket id])
+- Account / plan: [customer] ([plan])
+- Impact: [affected users or workflow]
+- Expected vs actual: [summary]
+- Repro steps: [steps]
+- Customer deadline / SLA: [time and time zone]"
+"/incident","Active outage or incident acknowledgment","Hi [first name],
+
+We are currently investigating an incident affecting [affected service]. Our engineering team is actively working on recovery and posting live updates here:
+[status page]
+
+Next update is scheduled for [time and time zone]. I will follow up directly on this thread once service is fully restored.
+
+Best,
+[your name]"
+"/secpack","Security, DPA, and privacy packet","Hi [first name],
+
+Here are [company]'s security and privacy documents for your review:
+- Security architecture & permissions: [help link]
+- Data Processing Addendum (DPA): [dpa link]
+- Subprocessors & uptime status: [status page]
+
+Reply if your security team has a specific questionnaire to fill out.
+
+Best,
+[your name]"
+"/slahours","After-hours or SLA expectation reply","Hi [first name],
+
+Thanks for reaching out. Our team is live [support hours] and we review every ticket in order. For urgent service issues, live status is always posted at [status page]. I will follow up on [issue] first thing during our next support window.
+
+Best,
+[your name]"
+"/vipack","VIP / priority account acknowledgment","Hi [first name],
+
+I flagged this as priority for [company] and looped in our senior engineer directly. Expect a substantive update from me by [time and time zone].
+
+Best,
+[your name]"
+"/bugfix","Fix deployed to production notice","Hi [first name],
+
+Good news: the fix for [issue] (ref [ticket id]) is live in production as of {date}. Refresh your tab or restart the app and let me know if everything looks right on your end.
+
+Best,
+[your name]"
+"/csat","Post-resolution satisfaction check","Hi [first name],
+
+Glad we got [issue] sorted out! If you have 10 seconds to rate how this thread went ([feedback link]), it helps our team improve.
+
+Best,
+[your name]"
+"/datadel","Account data export / deletion confirmation","Hi [first name],
+
+We completed your [export / deletion] request for [email] on {date}. Per our privacy policy, backups cycle out within [retention window]. Reply here if your compliance team needs a written confirmation.
+
+Best,
+[your name]"
+"/outageok","Incident resolved and postmortem note","Hi [first name],
+
+[affected service] is fully restored and monitoring clean as of [time and time zone]. We will post the full root-cause summary at [status page] within [24 hours]. Thanks for bearing with us.
+
+Best,
+[your name]"
+"/acctmerge","Duplicate account merge confirmation","Hi [first name],
+
+Before I merge [secondary email] into [primary email], please reply from [secondary email] to confirm ownership so we keep both accounts secure.
+
+Best,
+[your name]"
+"/trialext","Trial extension approved","Hi [first name],
+
+I extended your [company] evaluation through [new end date] so your team has room to finish testing [workflow]. Nothing will auto-charge when it ends.
+
+Best,
+[your name]"
+"/livecall","Quick screen-share offer for tricky ticket","Hi [first name],
+
+This might take 5 minutes on a quick screen share instead of trading screenshots. Grab any open 15-minute slot here: [calendar link].
+
+Best,
+[your name]"
