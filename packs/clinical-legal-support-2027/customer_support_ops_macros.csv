@@ -1,0 +1,72 @@
+keyword,expansion,category,language
+/triage,"Hi [Customer Name],
+
+Thanks for reporting this. To reproduce the issue quickly on our side, could you share:
+1. The exact steps right before it happened
+2. Your OS / browser version
+3. A screenshot or error text if shown
+
+I will prioritize this as soon as you reply.",Support Triage,EN
+/escalate,"Escalation Summary — Ticket #[Ticket ID]:
+- Account / Plan: [Account]
+- Impact & Severity: [P1/P2/P3]
+- Confirmed Repro Steps: [steps]
+- Logs / HAR / IDs Attached: [links]
+- Customer SLA Window: [next update time]",Jira / Helpdesk Handoff,EN
+/waitcust,Hi [Customer Name] — checking in on ticket #[Ticket ID]. Let us know if the steps above resolved the issue or if you would like us to take another look. We will keep this open until [date].,JSM Transition Comment,EN
+/refundok,"Hi [Customer Name],
+
+I have processed a full refund of [amount] back to your original payment method (reference #[id]). Stripe submits refunds immediately; most banks display the credit within 5-10 business days.",Billing & Refunds,EN
+/slaupdate,Quick status update on ticket #[Ticket ID]: our engineering team identified the root cause in [component] and is validating the fix now. Our next update will be no later than [time + timezone].,Incident Comms,EN
+/bugfixed,Good news — the fix for [issue summary] (ticket #[Ticket ID]) is now live in version [version]. Please refresh or update and let me know if anything still looks off.,Resolution,EN
+/renewal,"Hi [Name],
+
+Ahead of your upcoming renewal on [date], here is your current seat summary ([seats] users) and invoice options. Reply here if you want to adjust seats, switch to annual flat billing, or add a PO number.",CS & Renewals,EN
+/de-triage,"Hallo [Name],
+
+vielen Dank für Ihre Nachricht. Damit wir das Problem sofort nachstellen können, senden Sie uns bitte kurz:
+1. Die genauen Schritte bis zum Fehler
+2. Betriebssystem und App-/Browserversion
+3. Falls vorhanden einen Screenshot
+
+Wir melden uns umgehend zurück.",Support Triage (DE),DE
+/fr-triage,"Bonjour [Prénom],
+
+Merci pour votre message. Pour reproduire le problème rapidement, pourriez-vous nous préciser :
+1. Les étapes exactes avant l'erreur
+2. Votre système / navigateur
+3. Une capture d'écran si disponible
+
+Nous revenons vers vous dès réception.",Support Triage (FR),FR
+/es-triage,"Hola [Nombre],
+
+Gracias por escribirnos. Para reproducir el problema de inmediato, ¿podrías compartirnos?:
+1. Los pasos exactos antes del error
+2. Tu sistema operativo y navegador
+3. Una captura de pantalla si aparece un mensaje
+
+Te respondemos enseguida.",Support Triage (ES),ES
+/pt-triage,"Olá [Nome],
+
+Obrigado pelo contato. Para reproduzirmos o problema rapidamente, você poderia enviar:
+1. Os passos exatos antes do erro
+2. Seu sistema operacional e navegador
+3. Um print da tela, se houver mensagem
+
+Retornamos assim que recebermos.",Support Triage (PT-BR),PT-BR
+/ja-triage,"[お名前]様
+
+お問い合わせありがとうございます。迅速に原因を確認するため、以下の3点をお知らせいただけますでしょうか。
+1. 事象が発生した手順
+2. ご利用のOS・ブラウザのバージョン
+3. エラー画面のスクリーンショット（表示されている場合）
+
+確認次第、すぐにご連絡いたします。",Support Triage (JA),JA
+/ko-triage,"안녕하세요 [이름]님,
+
+문의 주셔서 감사합니다. 빠른 원인 확인을 위해 아래 세 가지를 공유해 주실 수 있을까요?
+1. 문제가 발생한 정확한 단계
+2. 사용 중인 OS 및 브라우저 버전
+3. 오류 메시지 스크린샷(표시된 경우)
+
+확인 즉시 안내드리겠습니다.",Support Triage (KO),KO
