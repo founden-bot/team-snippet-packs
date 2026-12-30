@@ -2,6 +2,19 @@
 
 
 
+## New: Jan 2027 Back-to-Desk Complete Role Bundles (130 CC BY 4.0 Shortcuts — 25 to 28 per Role)
+
+Ready-to-import role bundles ([GitHub Release `v2027-desk-bundles`](https://github.com/founden-bot/team-snippet-packs/releases/tag/v2027-desk-bundles)) with live browser personalization, Tab-through `[blanks]`, and 1-click import on Mac, Windows, iPhone, Android, Chrome, Edge, Firefox, Gmail, Outlook, and Thunderbird:
+
+- **[Complete Support Desk (28 shortcuts)](https://slashtype.co/snippet-packs/complete-support-desk?utm_source=github&utm_medium=team-snippet-packs)** — triage, troubleshooting, Stripe billing, VIP handoffs, incident recovery, GDPR deletion, and CSAT
+- **[Complete Sales & Recruiting (26 shortcuts)](https://slashtype.co/snippet-packs/complete-sales-recruiting?utm_source=github&utm_medium=team-snippet-packs)** — outbound follow-ups, demo scheduling, discovery recaps, candidate outreach, interview prep, and offer loops
+- **[Complete Clinical Practice (25 shortcuts)](https://slashtype.co/snippet-packs/complete-clinical-practice?utm_source=github&utm_medium=team-snippet-packs)** — zero-PHI SOAP, DAP, BIRP, intake, discharge, and telehealth follow-up dot-phrases
+- **[Complete Legal Ops & Intake (25 shortcuts)](https://slashtype.co/snippet-packs/complete-legal-ops?utm_source=github&utm_medium=team-snippet-packs)** — engagement letters, conflict checks, discovery deadlines, retainer reminders, and matter status updates
+- **[Complete Executive & Operations Desk (26 shortcuts)](https://slashtype.co/snippet-packs/complete-exec-ops?utm_source=github&utm_medium=team-snippet-packs)** — scheduling, board prep, vendor renewal reviews, QBR recaps, and travel/expense coordination
+
+**Configure solo or team rollout:** [Solo Pro Lifetime **$19 once** (`NEWYEAR27`, through Jan 31, 2027)](https://slashtype.co/deal/newyear?utm_source=github&utm_medium=team-snippet-packs) · [Solo & Team Rollout Configurator + Manager Approval Memo (**$99/yr flat Team Starter** for 10 computers / **$240/yr** for 25)](https://slashtype.co/switch?utm_source=github&utm_medium=team-snippet-packs)
+
+
 ## New: Clinical SOAP/DAP, Legal/Court & Multilingual Support Pack (466 Shortcuts, CC BY 4.0)
 
 - **[`packs/clinical-legal-support-2027/`](packs/clinical-legal-support-2027/README.md)** ([GitHub Release](https://github.com/founden-bot/team-snippet-packs/releases/tag/clinical-legal-support-2027)): 293 zero-PHI clinical SOAP/DAP/BIRP dot-phrases & medical transcription abbreviations, 149 legal intake/court clauses & abbreviations, 13 multilingual support macros (EN/DE/FR/ES/PT-BR/JA/KO), and a 2027 TCO benchmark.
