@@ -2,6 +2,10 @@
 
 
 
+## Retiring Outdated Team Replies (Two-Device & Offline Proof)
+
+Need to withdraw an expired promotion, refund window, or policy wording without leaving old copies in circulation across laptops, browsers, and helpdesks? Read the **[Two-Device & Offline Withdrawal Playbook](guides/retiring-outdated-replies.md)** or test the live **[Interactive Two-Device Withdrawal Proof](https://slashtype.co/retire-outdated-team-replies?utm_source=github&utm_medium=team-snippet-packs)** (including offline cache behavior, reconnect clearing, dormant-copy anti-resurrection, and safe personal-override alerts).
+
 ## New: Jan 2027 Back-to-Desk Complete Role Bundles (130 CC BY 4.0 Shortcuts — 25 to 28 per Role)
 
 Ready-to-import role bundles ([GitHub Release `v2027-desk-bundles`](https://github.com/founden-bot/team-snippet-packs/releases/tag/v2027-desk-bundles)) with live browser personalization, Tab-through `[blanks]`, and 1-click import on Mac, Windows, iPhone, Android, Chrome, Edge, Firefox, Gmail, Outlook, and Thunderbird:
