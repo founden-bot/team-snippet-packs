@@ -1,0 +1,208 @@
+keyword,name,text
+"/relead","Speed-to-lead buyer inquiry","Hi [first name],
+
+Thanks for reaching out about [property address]. It is currently [active / accepting showings].
+
+Would you like to tour it [day options], or should I send disclosures and comparable recent sales first?
+
+Best,
+[your name] | [brokerage] | [license #]"
+"/reshow","Private showing confirmation","Hi [first name],
+
+Your private showing is confirmed:
+- Property: [property address]
+- Date & Time: [date and time]
+- Meet at: [front entrance / driveway]
+
+Text me at [phone] if traffic runs you a few minutes late.
+
+Best,
+[your name]"
+"/reopen","Open house visitor follow-up","Hi [first name],
+
+Great meeting you at the open house at [property address] today ({date}). Here is the listing sheet and disclosure link: {clipboard}
+
+What stood out to you — and are you looking for similar homes in [neighborhood]?
+
+Best,
+[your name]"
+"/recma","Seller CMA & valuation reply","Hi [first name],
+
+I pulled the last [90] days of comparable sales and active competition near [property address]. Based on recent closings, I put together a pricing range and net-sheet walkthrough.
+
+Do you have 15 minutes [day options] to review it together?
+
+Best,
+[your name]"
+"/relist","Listing appointment prep","Hi [first name],
+
+Looking forward to visiting [property address] on [date and time]. To make our walkthrough quick, feel free to jot down any recent upgrades (roof, HVAC, kitchen, permits) and your ideal target timeline.
+
+See you then,
+[your name]"
+"/reoffer","Offer submission cover email","Hi [listing agent name],
+
+Attached is our client's complete offer package for [property address]:
+- Offer Price: [price]
+- Earnest Money: [amount]
+- Financing / Cash: [terms + pre-approval attached]
+- Inspection / Appraisal / Loan: [days]
+- Target Closing: [date]
+
+Please confirm receipt and share when you plan to present to the seller.
+
+Best,
+[your name]"
+"/recntr","Counter-offer summary note","Hi [first name],
+
+We received a counter-offer on [property address] with these key changes:
+- Price: [price]
+- Credits / Repairs: [terms]
+- Closing / Possession: [date]
+- Response deadline: [deadline]
+
+Let us jump on a quick call at [time] to decide how you want to respond.
+
+Best,
+[your name]"
+"/reaccpt","Offer accepted & next 72 hours","Congratulations [first name] — your offer on [property address] is officially accepted!
+
+Key first steps:
+1. Earnest money ([amount]) due to [escrow company] by [date]
+2. Home inspection scheduled within [days] days
+3. Send executed contract to [lender name] today
+
+I will send your full milestone calendar shortly.
+
+Best,
+[your name]"
+"/reemd","Earnest money deposit reminder","Hi [first name],
+
+Quick reminder that your earnest money deposit of [amount] for [property address] is due to [title / escrow company] by [date and time]. Always verify wire instructions by calling [verified escrow phone] directly before sending funds.
+
+Best,
+[your name]"
+"/reinsp","Home inspection scheduled","Hi [first name],
+
+Your general home inspection for [property address] is confirmed for [date and time] with [inspector name]. Plan on [2 to 3] hours; joining for the final 45-minute summary walkthrough is ideal.
+
+Inspection contingency deadline: [deadline date].
+
+Best,
+[your name]"
+"/rerep","Inspection repair request cover","Hi [listing agent name],
+
+Following our inspection at [property address], attached is our repair / credit request with the relevant report pages highlighted:
+- [item 1]
+- [item 2]
+
+Happy to talk through it directly so we keep closing on track for [closing date].
+
+Best,
+[your name]"
+"/reappr","Appraisal ordered / value update","Hi [first name],
+
+Update on [property address]: the lender's appraisal is [ordered / scheduled for date / complete at value]. Next milestone is final underwriting clear-to-close targeted for [date].
+
+Best,
+[your name]"
+"/reloan","Lender underwriting status check","Hi [lender name],
+
+Checking in on [client name]'s file for [property address] (closing [closing date]). Are there any open underwriting conditions or documents needed from the buyer or title so we hit clear-to-close on schedule?
+
+Thanks,
+[your name]"
+"/retitle","Title & escrow opening handoff","Hi [escrow officer name],
+
+Attached is the fully executed contract for [property address] to open escrow:
+- Buyer: [buyer name]
+- Seller: [seller name]
+- Purchase Price: [price] | EMD: [amount]
+- Target Closing: [closing date]
+
+Please confirm receipt and send wiring verification instructions to our client.
+
+Best,
+[your name]"
+"/rewire","Wire-fraud safety disclaimer","WIRE FRAUD WARNING: Never trust wiring instructions received solely by email, even if the email appears to come from me, your lender, or title. Before wiring any funds, independently call [title / escrow company] using a verified phone number to confirm the routing and account numbers."
+"/refinal","Final walkthrough confirmation","Hi [first name],
+
+Our final walkthrough for [property address] is set for [date and time]. We will verify agreed repairs, appliances, and overall condition before you sign closing docs.
+
+See you there,
+[your name]"
+"/reclose","Closing day checklist","Hi [first name],
+
+Closing checklist for [property address] on [closing date] at [time] ([closing location]):
+- Unexpired government-issued photo ID
+- Verified wire or cashier's check per final Closing Disclosure
+- Utilities transfer set for [transfer date]
+
+Reach me anytime before we sign!
+
+Best,
+[your name]"
+"/rekeys","Post-closing welcome & keys note","Congratulations on closing on [property address], [first name]! Welcome home.
+
+I attached your final settlement statement for tax records and a short list of trusted local contractors if you need anything as you settle in. Enjoy the new place!
+
+Best,
+[your name]"
+"/rerev","Client review & referral ask","Hi [first name],
+
+Hope you are loving [property address]! If working together felt smooth and helpful, a 2-sentence review here ([review link]) means the world to my business — and I am always grateful for introductions to friends or colleagues planning a move.
+
+Warmly,
+[your name]"
+"/reprice","Listing price adjustment review","Hi [first name],
+
+Looking at our first [days] days on market at [property address] ([showings] showings, [saves] online saves), buyers are responding well to [strength] while comparing price against [comp address]. Let us meet [day] to review a strategic adjustment to capture the next buyer bracket.
+
+Best,
+[your name]"
+"/rewkly","Weekly seller marketing update","Weekly Listing Update ({date}) - [property address]
+- Showings this week: [count]
+- Agent feedback highlights: [feedback]
+- Online views & inquiries: [metrics]
+- Planned next week: [open house / outreach]
+
+Reply or call anytime to walk through details.
+
+Best,
+[your name]"
+"/recomp","Comparable sales packet cover","Hi [first name],
+
+Here are the closest comparable sales and pending listings for [property address]: {clipboard}
+
+Pay closest attention to [standout comp] on price per square foot and days on market. Happy to talk through any of them.
+
+Best,
+[your name]"
+"/rerent","Rental / lease application reply","Hi [first name],
+
+Thanks for your interest in [property address] ([monthly rent]/mo, available [move-in date]). To schedule a tour or apply, please share your target move-in date, household size, and any pets, and review the application link here: [application link].
+
+Best,
+[your name]"
+"/retour","Virtual / video tour link","Hi [first name],
+
+Here is the video walkthrough of [property address]: {clipboard}
+
+If you want a live FaceTime or Zoom tour of any specific room, street noise, or yard details, tell me a good window and I will walk it live for you.
+
+Best,
+[your name]"
+"/rehoa","HOA & disclosure packet delivery","Hi [first name],
+
+Attached / linked are the seller disclosures and HOA documents for [property address]: {clipboard}
+
+Please review the reserve study, rules, and special assessments and confirm receipt so we stay inside the [days]-day review window.
+
+Best,
+[your name]"
+"/redrip","Quarterly past-client check-in","Hi [first name],
+
+Hope all is well at [property address]! A couple of homes in [neighborhood] closed recently and I thought of you. Let me know anytime if you want an updated equity snapshot or a contractor referral. {cursor}
+
+Best,
+[your name]"
