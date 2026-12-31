@@ -6,12 +6,13 @@
 
 Need to withdraw an expired promotion, refund window, or policy wording without leaving old copies in circulation across laptops, browsers, and helpdesks? Read the **[Two-Device & Offline Withdrawal Playbook](guides/retiring-outdated-replies.md)** or test the live **[Interactive Two-Device Withdrawal Proof](https://slashtype.co/retire-outdated-team-replies?utm_source=github&utm_medium=team-snippet-packs)** (including offline cache behavior, reconnect clearing, dormant-copy anti-resurrection, and safe personal-override alerts).
 
-## New: Jan 2027 Back-to-Desk Complete Role Bundles (130 CC BY 4.0 Shortcuts — 25 to 28 per Role)
+## New: Jan 2027 Back-to-Desk Complete Role Bundles (156 CC BY 4.0 Shortcuts — 25 to 28 per Role)
 
 Ready-to-import role bundles ([GitHub Release `v2027-desk-bundles`](https://github.com/founden-bot/team-snippet-packs/releases/tag/v2027-desk-bundles)) with live browser personalization, Tab-through `[blanks]`, and 1-click import on Mac, Windows, iPhone, Android, Chrome, Edge, Firefox, Gmail, Outlook, and Thunderbird:
 
 - **[Complete Support Desk (28 shortcuts)](https://slashtype.co/snippet-packs/complete-support-desk?utm_source=github&utm_medium=team-snippet-packs)** — triage, troubleshooting, Stripe billing, VIP handoffs, incident recovery, GDPR deletion, and CSAT
 - **[Complete Sales & Recruiting (26 shortcuts)](https://slashtype.co/snippet-packs/complete-sales-recruiting?utm_source=github&utm_medium=team-snippet-packs)** — outbound follow-ups, demo scheduling, discovery recaps, candidate outreach, interview prep, and offer loops
+- **[Complete Real Estate & Brokerage Desk (26 shortcuts)](https://slashtype.co/snippet-packs/complete-real-estate-desk?utm_source=github&utm_medium=team-snippet-packs)** — buyer speed-to-lead (`/relead`), showing confirmations (`/reshow`), open-house follow-ups, offer covers, inspection/appraisal updates, wire-fraud warnings, and closing checklists
 - **[Complete Clinical Practice (26 shortcuts)](https://slashtype.co/snippet-packs/complete-clinical-practice?utm_source=github&utm_medium=team-snippet-packs)** — zero-PHI SOAP, DAP, BIRP, intake, discharge, and telehealth follow-up dot-phrases
 - **[Complete Legal Ops & Intake (25 shortcuts)](https://slashtype.co/snippet-packs/complete-legal-ops?utm_source=github&utm_medium=team-snippet-packs)** — engagement letters, conflict checks, discovery deadlines, retainer reminders, and matter status updates
 - **[Complete Exec & Ops (25 shortcuts)](https://slashtype.co/snippet-packs/complete-exec-ops?utm_source=github&utm_medium=team-snippet-packs)** — scheduling, board prep, vendor renewal reviews, QBR recaps, and travel/expense coordination
