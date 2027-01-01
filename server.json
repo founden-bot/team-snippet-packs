@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.slashtype/slashtype",
-  "title": "Slashtype: Text Expander for Intercom, Gmail, Mac & Windows",
-  "description": "36+ role snippet packs, live Intercom App Store & Gmail add-ons, converter & flat team pricing.",
+  "title": "Slashtype: $39 Once Mac & Windows Text Expander, Role Packs & Converter",
+  "description": "45 CC BY 4.0 role snippet packs (Support, Recruiting, Clinical, Accounting, Dev), multi-format converter, and January 2027 19-app Mac comparison.",
   "websiteUrl": "https://slashtype.co",
   "repository": {
     "url": "https://github.com/founden-bot/team-snippet-packs",
     "source": "github"
   },
-  "version": "1.6.0",
+  "version": "1.7.0",
   "remotes": [
     {
       "type": "streamable-http",
