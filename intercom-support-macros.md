@@ -6,6 +6,12 @@ Free, copyable support replies built for **Intercom Inbox** (including smooth ha
 - **Setup & privacy details:** [slashtype.co/intercom](https://slashtype.co/intercom) (uses only workspace ID + open contact/teammate name when clicked; never reads or stores conversation messages, attachments, or email addresses)
 - **Sync the same library outside Intercom:** Connect one flat-rate shared library across Intercom, Gmail ([Google Workspace Marketplace `531809974917`](https://workspace.google.com/marketplace/app/slashtype_text_expander_and_canned_respo/531809974917)), Zendesk, Crisp, LiveChat, Slack, Outlook, Mac, Windows, and Chrome/Edge/Firefox — **$99/yr flat for 10 computers (Team Starter)** or **$240/yr flat for 25 computers (Team)**, or **$39 once for life** (Personal, 5 computers).
 
+## Try your existing Intercom macros with two coworkers
+
+In Intercom, open **Settings → Inbox → Macros → Export content → Shared macros**. [Preview the CSV in your browser](https://slashtype.co/import-team-replies?utm_source=github-packs&utm_medium=readme&utm_campaign=team_import&utm_content=intercom). Only rows marked Everyone qualify. Choose two plain text replies and check names, links and any missing images. Actions such as assigning a conversation stay in Intercom.
+
+Use separate free accounts for the [three-person web test](README.md#test-two-replies-your-team-already-uses). If you later connect the Inbox panel, everyone using that panel can see the connected library. Use a dedicated account with replies safe for the whole workspace.
+
 ## Intercom Native Macros vs. Slashtype for Intercom
 
 | Capability | Intercom Native Macros | TextExpander Business | Slashtype for Intercom + Team |
