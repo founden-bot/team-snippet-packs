@@ -1,0 +1,197 @@
+keyword,name,text
+/taxeng,Engagement letter & retainer cover,"Hi [first name],
+
+Attached in your client portal ([portal link]) is our [tax year] engagement letter outlining scope, timeline, and fees for [entity or individual name]. Please review, e-sign, and settle the initial retainer so we can reserve your spot in our preparation queue.
+
+Best,
+[your name] | [firm name]"
+/taxorg,Tax organizer & document checklist,"Hi [first name],
+
+Your [tax year] tax organizer is open in the portal: [portal link]. To help us prepare your return smoothly, please upload:
+1. All W-2s, 1099s, and Schedule K-1s
+2. Year-end mortgage, property tax, and charitable receipts
+3. Prior-year return (if new to our firm) and any IRS/state notices
+
+Target upload date: [due date].
+
+Best,
+[your name]"
+/taxport,Secure portal upload reminder (no emailed SSNs),"Hi [first name],
+
+For your privacy, please do not attach tax documents, SSNs, or bank details to standard email. Upload everything directly to your encrypted portal folder here: [portal link]. Let me know if you need a fresh login link.
+
+Best,
+[your name]"
+/taxw2,Missing W-2 / 1099 / brokerage forms chase,"Hi [first name],
+
+We reviewed your uploaded files for [tax year] and are still missing the item(s) below before we can finalize your draft:
+- [missing form 1, e.g. W-2 or 1099-INT]
+- [missing form 2]
+
+Please drop PDFs into [portal link] or let me know if any account closed prior to [tax year].
+
+Thanks,
+[your name]"
+/tax1099,1099-NEC contractor W-9 & Jan 31 deadline,"Hi [first name],
+
+Reminder that Forms 1099-NEC for non-employee contractors paid $600 or more are due by January 31. Please confirm we have signed Form W-9s on file for every contractor and upload any missing ones to [portal link] by [cutoff date] so we file on time.
+
+Best,
+[your name]"
+/taxk1,Schedule K-1 pending / extension heads-up,"Hi [first name],
+
+We have everything else ready for your [tax year] return, but we are still waiting on the Schedule K-1 from [entity / partnership name]. If it will not arrive before [cutoff date], we can file an automatic extension and calculate an estimated payment to avoid penalties.
+
+Let me know how you would like to proceed.
+
+Best,
+[your name]"
+/taxuncat,Uncategorized QuickBooks / Xero transactions,"Hi [first name],
+
+While reconciling [QuickBooks / Xero] for [period], a few items need your confirmation so we code them accurately:
+- {cursor}[Date] | [Vendor] | [Amount]
+
+Reply with the business purpose for each (and upload receipts to [portal link] if available).
+
+Thanks,
+[your name]"
+/taxbank,Missing bank & credit card statements,"Hi [first name],
+
+To finish reconciling [period], please upload PDF statements (ending [statement date]) for:
+- [bank / card ending XXXX]
+
+Upload directly to [portal link] so we can complete your reconciliation.
+
+Thanks,
+[your name]"
+/taxrcpt,Missing itemized receipt request,"Hi [first name],
+
+Could you upload an itemized receipt for the [amount] charge at [merchant] on [date]? A statement line alone does not document business purpose for tax or audit records. Portal folder: [portal link].
+
+Thanks,
+[your name]"
+/tax8879,Form 8879 e-file authorization request,"Hi [first name],
+
+Your [tax year] return is ready to e-file. Please review the final copy and e-sign Form 8879 in your portal ([portal link]) by [deadline]. We cannot transmit your return to the IRS or state until Form 8879 is signed.
+
+Best,
+[your name]"
+/taxdraft,Draft return ready for review,"Hi [first name],
+
+Your draft [tax year] return is uploaded to [portal link] for your review.
+- Federal result: [refund / balance due + amount]
+- State result: [refund / balance due + amount]
+
+Please check your name, address, direct-deposit details, and dependents, and reply with any questions before we issue Form 8879.
+
+Best,
+[your name]"
+/taxfiled,Federal & state e-file accepted confirmation,"Hi [first name],
+
+Good news: your [tax year] federal and [state] returns were e-filed and accepted on {date}. Your final stamped copies and payment vouchers (if applicable) are archived in [portal link].
+
+Best,
+[your name]"
+/taxest,Quarterly estimated tax voucher reminder,"Hi [first name],
+
+Friendly reminder that your [Q1 / Q2 / Q3 / Q4] estimated tax payment is due on [due date]:
+- Federal (IRS Direct Pay / EFTPS): [federal amount]
+- State ([state]): [state amount]
+
+Vouchers and direct-pay links are in your portal ([portal link]). Reply once paid so we log it for next year.
+
+Best,
+[your name]"
+/taxext,Tax extension filed + payment-still-due notice,"Hi [first name],
+
+We filed your [Form 4868 / Form 7004] extension for [tax year], extending your filing deadline to [extended date]. Please note an extension extends time to file, not time to pay. If you owe an estimated balance ([amount]), submit payment by [original due date] to minimize interest and penalties.
+
+Best,
+[your name]"
+/taxirs,IRS or state notice triage reply,"Hi [first name],
+
+Thanks for flagging that notice right away. Please do not pay or call until we review it. Upload clear scans of every page (front and back, including the notice number and response deadline) to [portal link], and we will check it against your filed return and advise next steps.
+
+Best,
+[your name]"
+/taxpay,Payroll submission cutoff reminder,"Hi [first name],
+
+Reminder that hours, PTO, reimbursements, and bonus changes for the [pay period] payroll run are due by [day and time] so direct deposits settle on [pay date]. Reply here or approve directly in [Gusto / ADP / QuickBooks Payroll].
+
+Thanks,
+[your name]"
+/taxclose,Month-end close checklist & ETA,"Hi [first name],
+
+To wrap up your [Month YYYY] close by [target date], please upload to [portal link]:
+1. Bank and credit card statements through month-end
+2. Payroll register and any new loan or lease docs
+3. Notes on large one-off purchases or owner draws
+
+Once received, we will deliver your financials within [days] business days.
+
+Best,
+[your name]"
+/taxpnl,Monthly P&L & balance sheet delivery,"Hi [first name],
+
+Your [Month YYYY] financial package (Profit & Loss, Balance Sheet, and Cash Flow) is ready in [portal link].
+- Revenue: [amount]
+- Net income: [amount]
+- Key note: [highlight]
+
+Grab a quick review slot if you want to walk through any variance: [calendar link].
+
+Best,
+[your name]"
+/taxw9,Vendor Form W-9 / W-8BEN request,"Hi [first name],
+
+Before releasing payment for invoice #[number], please upload a signed Form W-9 (US entities) or Form W-8BEN / W-8BEN-E (non-US vendors) matching the legal payee name on your invoice: [portal link].
+
+Thanks,
+[your name]"
+/taxach,ACH / wire verification & fraud-safety note,"SECURITY REMINDER: Before updating bank details or sending an ACH/wire payment, always verify routing and account numbers by calling [firm or vendor] on a previously confirmed phone number. Never act on bank-change instructions sent by email alone."
+/taxinv,Friendly upcoming / due invoice reminder,"Hi [first name],
+
+Quick reminder that invoice #[number] for [amount] is due on [due date]. You can settle via ACH or card directly here: [payment link]. Let me know if your AP team needs a copy of our W-9.
+
+Best,
+[your name]"
+/taxlate,14-day past-due invoice follow-up,"Hi [first name],
+
+Following up on invoice #[number] ([amount]), now past its [due date] due date. Could you confirm when payment is scheduled or connect me with AP if anything is holding it up? Link: [payment link].
+
+Thanks,
+[your name]"
+/taxpbc,Audit / diligence PBC document response,"Hi [first name],
+
+Uploaded PBC item #[request id] ([document name]) for [period] to `[folder path]` on {date}. Let me know if your team needs the supporting general ledger or trial balance export.
+
+Best,
+[your name]"
+/taxscop,Out-of-scope advisory / amended return note,"Hi [first name],
+
+Happy to take care of [amended return / multi-state registration / advisory project]. Because it sits outside our current [engagement scope], our flat fee estimate is [amount] with turnaround of [timeframe]. Reply to approve and I will send a brief addendum.
+
+Best,
+[your name]"
+/taxbook,15-minute tax or bookkeeping review link,"Grab any open 15-minute review slot in your time zone here: [calendar link]. If you prefer email, reply with your top two questions and I will send a written breakdown."
+/taxnew,New bookkeeping / tax client kickoff,"Welcome to [firm name], [first name]! To get your books and tax folder set up cleanly:
+1. Activate your portal login: [portal link]
+2. Invite `[bookkeeping email]` as accountant user in [QuickBooks / Xero]
+3. Upload your prior-year tax return and entity formation docs
+
+Once those are done, we will kick off your onboarding review.
+
+Best,
+[your name]"
+/taxarch,Post-filing record retention & archive note,"Hi [first name],
+
+Your complete [tax year] filing packet is saved in [portal link]. As a general rule of thumb, keep copies of filed returns indefinitely and retain supporting receipts, W-2s, 1099s, and bank records for at least 7 years (longer for property basis records).
+
+Best,
+[your name]"
+/taxoff,Tax-season office hours & turnaround SLA,"Hi [first name],
+
+Thanks for your note! During peak tax season ([start date] – [end date]), our team responds to portal messages and emails within [1–2 business days] and prepares returns in the order complete document packets are received. If something is deadline-urgent, mark the subject URGENT.
+
+Best,
+[your name]"
