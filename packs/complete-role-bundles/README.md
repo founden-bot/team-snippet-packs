@@ -4,6 +4,8 @@ Six complete, zero-overlap text-expander starter bundles built for returning Jan
 
 Every bundle is available below as a **direct CC BY 4.0 CSV download** (`keyword,name,text`) and as a **1-click interactive preview** with Tab-through `[blanks]` and `{date}` / `{clipboard}` / `{cursor}` placeholders.
 
+**Choosing replies for a team?** [Try two replies with two coworkers for free](https://slashtype.co/import-team-replies?utm_source=github-packs&utm_medium=readme&utm_campaign=team_import&utm_content=support-desk). Choose the [support desk CSV](./complete-support-desk.csv) and select just `/received` and `/details`, or paste your own approved Title and Reply columns. Each coworker can copy a reply into a draft on the web and confirm they tried it. [How to check that everyone has the latest wording](../../README.md#test-two-replies-your-team-already-uses).
+
 ## Bundles Included (156 Shortcuts, Zero Keyword Overlaps)
 
 | Role Bundle | Shortcuts | Direct CSV Download | Live Interactive Preview & 1-Click Import |
