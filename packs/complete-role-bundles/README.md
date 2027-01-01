@@ -1,30 +1,27 @@
-# Complete 2027 Desk Role Bundles (156 Ready Shortcuts, CC BY 4.0)
+# Complete Role Desk Snippet Bundles (210 Cross-Platform Shortcuts, CC BY 4.0)
 
-Six complete, zero-overlap text-expander starter bundles built for returning January 2027 solo operators and teams moving off per-seat subscriptions (TextExpander, PhraseExpress, Magical) onto one flat cross-platform library for **macOS, Windows 10/11, iPhone & iPad, Chrome, Firefox, Edge, Outlook, Gmail, and Thunderbird**.
+Eight complete role-ready text expander libraries (25 to 28 shortcuts each) built for support teams, recruiters, sales reps, developers, clinicians, legal/ops, real estate, and accounting desks migrating off per-seat subscriptions like TextExpander, Text Blaze, and Magical.
 
-Every bundle is available below as a **direct CC BY 4.0 CSV download** (`keyword,name,text`) and as a **1-click interactive preview** with Tab-through `[blanks]` and `{date}` / `{clipboard}` / `{cursor}` placeholders.
+Every shortcut uses non-overlapping `/keyword` triggers, Tab-through `[blanks]`, and `{date}`, `{clipboard}`, and `{cursor}` placeholders — compatible with **Slashtype** (native macOS, Windows, iPhone/iPad, Android, Chrome/Firefox/Edge, Raycast, Alfred, VS Code, JetBrains, Zendesk, Intercom, Gmail, Outlook), **TextExpander CSV**, **Raycast**, **Alfred**, and **Espanso**.
 
-**Choosing replies for a team?** [Try two replies with two coworkers for free](https://slashtype.co/import-team-replies?utm_source=github-packs&utm_medium=readme&utm_campaign=team_import&utm_content=support-desk). Choose the [support desk CSV](./complete-support-desk.csv) and select just `/received` and `/details`, or paste your own approved Title and Reply columns. Each coworker can copy a reply into a draft on the web and confirm they tried it. [How to check that everyone has the latest wording](../../README.md#test-two-replies-your-team-already-uses).
+## All 8 Complete Role Bundles (210 Shortcuts)
 
-## Bundles Included (156 Shortcuts, Zero Keyword Overlaps)
+| Role Bundle | Shortcuts | Sample Triggers | Download & Import |
+|---|---:|---|---|
+| **Complete Support Desk (28)** | 28 | `/received`, `/details`, `/update`, `/resolved` | [CSV](./complete-support-desk.csv) · [Try & import online](https://slashtype.co/snippet-packs/complete-support-desk#workbench) |
+| **Complete Sales & Recruiting (26)** | 26 | `/sintro`, `/swarm`, `/sbump`, `/sdisco` | [CSV](./complete-sales-recruiting.csv) · [Try & import online](https://slashtype.co/snippet-packs/complete-sales-recruiting#workbench) |
+| **Complete Clinical Practice (26)** | 26 | `/soap`, `/dap`, `/birp`, `/girp` | [CSV](./complete-clinical-practice.csv) · [Try & import online](https://slashtype.co/snippet-packs/complete-clinical-practice#workbench) |
+| **Complete Legal & Contracts (25)** | 25 | `/ndacover`, `/redline`, `/dpareq`, `/noauto` | [CSV](./complete-legal-ops.csv) · [Try & import online](https://slashtype.co/snippet-packs/complete-legal-ops#workbench) |
+| **Complete Exec & Ops (25)** | 25 | `/dblopt`, `/wintro`, `/tobcc`, `/pno` | [CSV](./complete-exec-ops.csv) · [Try & import online](https://slashtype.co/snippet-packs/complete-exec-ops#workbench) |
+| **Complete Real Estate (26)** | 26 | `/relead`, `/reshow`, `/reopen`, `/recma` | [CSV](./complete-real-estate-desk.csv) · [Try & import online](https://slashtype.co/snippet-packs/complete-real-estate-desk#workbench) |
+| **Complete Accounting & Tax (28)** | 28 | `/taxeng`, `/taxorg`, `/taxport`, `/taxw2` | [CSV](./complete-accounting-tax-desk.csv) · [Try & import online](https://slashtype.co/snippet-packs/complete-accounting-tax-desk#workbench) |
+| **Complete Developer Desk (26)** | 26 | `/devpr`, `/devlgtm`, `/devnit`, `/devblk` | [CSV](./complete-developer-desk.csv) · [Try & import online](https://slashtype.co/snippet-packs/complete-developer-desk#workbench) |
 
-| Role Bundle | Shortcuts | Direct CSV Download | Live Interactive Preview & 1-Click Import |
-| --- | ---: | --- | --- |
-| **Complete Support Desk** | 28 | [complete-support-desk.csv](./complete-support-desk.csv) | [Preview & import 28 support macros](https://slashtype.co/snippet-packs/complete-support-desk?utm_source=github-packs&utm_campaign=jan2-desk) |
-| **Complete Sales & Recruiting Desk** | 26 | [complete-sales-recruiting.csv](./complete-sales-recruiting.csv) | [Preview & import 26 GTM/hiring shortcuts](https://slashtype.co/snippet-packs/complete-sales-recruiting?utm_source=github-packs&utm_campaign=jan2-desk) |
-| **Complete Real Estate & Brokerage Desk** | 26 | [complete-real-estate-desk.csv](./complete-real-estate-desk.csv) | [Preview & import 26 brokerage & closing shortcuts](https://slashtype.co/snippet-packs/complete-real-estate-desk?utm_source=github-packs&utm_campaign=jan2-desk) |
-| **Complete Clinical & Telehealth Shells** *(zero PHI)* | 26 | [complete-clinical-practice.csv](./complete-clinical-practice.csv) | [Preview & import 26 non-PHI shells](https://slashtype.co/snippet-packs/complete-clinical-practice?utm_source=github-packs&utm_campaign=jan2-desk) |
-| **Complete Legal, Contracts & Procurement** | 25 | [complete-legal-ops.csv](./complete-legal-ops.csv) | [Preview & import 25 legal ops shortcuts](https://slashtype.co/snippet-packs/complete-legal-ops?utm_source=github-packs&utm_campaign=jan2-desk) |
-| **Complete Founder, EA & Operations** | 25 | [complete-exec-ops.csv](./complete-exec-ops.csv) | [Preview & import 25 exec & ops shortcuts](https://slashtype.co/snippet-packs/complete-exec-ops?utm_source=github-packs&utm_campaign=jan2-desk) |
+## Why Teams & Daily Typists Switch from Recurring Subscriptions
 
-## Quick Migration & Pricing (January 2027)
+- **Solo across up to 5 Macs & Windows PCs:** **$39 once for life** (no subscription; **$19 New Year offer through January 31, 2027** at [slashtype.co/deal/newyear](https://slashtype.co/deal/newyear) with code `NEWYEAR27`). Free forever for up to 20 snippets on 1 computer + browser/phone companions.
+- **Teams up to 10 computers:** **$99/yr flat** (Team Starter — compare against TextExpander's $480–$1,440/yr per-seat renewals for 10 reps).
+- **Teams up to 25 computers:** **$240/yr flat** with shared team replies, coworker suggestions, and owner review.
+- **Migrate in 60 seconds:** Drop your existing TextExpander CSV, Raycast JSON, Alfred `.alfredsnippets`, Espanso YAML, aText, or Text Blaze export into [slashtype.co/import-snippets](https://slashtype.co/import-snippets) or compare your exact team cost at [slashtype.co/switch](https://slashtype.co/switch).
 
-- **Convert existing TextExpander CSV, Raycast JSON, Alfred, Espanso YAML, aText, Beeftext, or AutoHotkey exports locally in your browser — or test 1-click sample switcher files for TextExpander, Raycast, and Espanso (no login required):** https://slashtype.co/import-snippets?utm_source=github-packs&utm_campaign=jan2-desk
-- **Try a shared small-team reply library live across Support, Sales/Recruiting, Real Estate, and Ops:** https://slashtype.co/shared-reply-library?utm_source=github-packs&utm_campaign=jan2-desk
-- **Free library:** First 20 shortcuts on 1 Mac or Windows PC + iPhone/iPad (works offline, no credit card).
-- **Personal Lifetime (New Year offer through Jan 31, 2027):** **$19 once** (normally $39, code `NEWYEAR27` applied automatically) for unlimited shortcuts across up to 5 Macs or Windows PCs + iPhone & iPad: https://slashtype.co/deal/newyear?utm_source=github-packs&utm_campaign=jan2-desk
-- **Flat Team Pricing (zero per-seat renewals):** **$99/yr flat for up to 10 computers** (Team Starter) or **$240/yr flat for up to 25 computers** (Team) — configure seats and copy a 1-page manager approval brief: https://slashtype.co/switch?utm_source=github-packs&utm_campaign=jan2-desk
-
-## License
-
-All 156 templates in these six CSV bundles are licensed under **CC BY 4.0**. Clinical shells contain zero pre-filled clinical findings and zero PHI.
+License: [CC BY 4.0](../../LICENSE) — free to copy, modify, and use commercially across your team.
