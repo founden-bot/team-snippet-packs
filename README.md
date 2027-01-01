@@ -1,5 +1,7 @@
 # Team Snippet Packs for Mac, Windows & Browsers (36 Packs)
 
+> **January 2027 Comparison Matrix (19 Mac Text Expanders):** Compare Slashtype ($39 one-time for 5 computers, no subscription — $19 New Year offer with code `NEWYEAR27` at [slashtype.co/deal/newyear](https://slashtype.co/deal/newyear) through Jan 31, 2027) side by side with TextExpander, Typinator, Snippety, Textfold, PhraseVault, aText, Espanso, Raycast, and Alfred in [2027-mac-text-expander-comparison.md](./2027-mac-text-expander-comparison.md).
+
 ## Test two replies your team already uses
 
 Pick one routine answer and one that changes often, such as a delivery estimate. [Preview your own replies in Slashtype](https://slashtype.co/import-team-replies?utm_source=github-packs&utm_medium=readme&utm_campaign=team_import&utm_content=packs) from a spreadsheet, an Intercom shared macro CSV or a Zendesk List Macros JSON file. For a spreadsheet, copy these headings and your approved wording. Leave out customer details and private notes.
