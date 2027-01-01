@@ -1,6 +1,20 @@
 # Team Snippet Packs for Mac, Windows & Browsers (36 Packs)
 
+## Test two replies your team already uses
 
+Pick one routine answer and one that changes often, such as a delivery estimate. [Preview your own replies in Slashtype](https://slashtype.co/import-team-replies?utm_source=github-packs&utm_medium=readme&utm_campaign=team_import&utm_content=packs) from a spreadsheet, an Intercom shared macro CSV or a Zendesk List Macros JSON file. For a spreadsheet, copy these headings and your approved wording. Leave out customer details and private notes.
+
+```csv
+Title,Reply,Shortcut
+Tracking,"Your package is on the way. Follow it here: [link]",/track
+Next update,"I'll check with the warehouse and reply by [time].",/update
+```
+
+1. Choose just those two replies in the preview. Check the text and shortcuts, then sign in and confirm what to share. Ticket actions stay in your help desk.
+2. Send the private team link to two coworkers. Each person uses a separate free account. Have both fill in a blank and copy a reply into a draft. They can choose **I tried this reply** to confirm.
+3. Check **Team** for the count. Change the estimate and have both people open the updated wording. Confirmations count for the current version. You can run the test on the web without a card or an app install.
+
+To practice first, download the [support desk CSV](packs/complete-role-bundles/complete-support-desk.csv) and try just `/received` and `/details`.
 
 ## Retiring Outdated Team Replies (Two-Device & Offline Proof)
 
