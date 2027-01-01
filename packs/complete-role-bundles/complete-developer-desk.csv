@@ -1,0 +1,104 @@
+keyword,name,text
+/devpr,Pull request summary & verification checklist,"## Summary ({date})
+- Change: [what changed and why]
+- Ticket / Issue: {clipboard}
+
+## Verification
+- [ ] Unit and integration tests pass (`[test command]`)
+- [ ] Checked edge cases and error handling
+- [ ] Rollback plan: [revert commit / flag off]
+
+{cursor}"
+/devlgtm,Code review LGTM with verified scope,LGTM. Checked [scope / edge case] and verified the tests cover [behavior]. Ready to merge once CI is green.
+/devnit,Non-blocking code review nit,nit (non-blocking): [suggestion] so [future reader or caller] does not have to [extra step]. Feel free to merge as-is or adjust in a follow-up.
+/devblk,Blocking code review request,"Blocking before merge: in `[file or function]`, [what can fail under condition]. Suggest changing to [concrete fix] and adding a regression test for [case]."
+/devrepro,Structured bug reproduction report,"## Bug Report ({date})
+- **Environment:** [prod / staging] · [OS / browser / commit SHA]
+- **Link / Trace:** {clipboard}
+- **Expected:** [expected behavior]
+- **Actual:** [actual behavior or error]
+- **Steps to reproduce:**
+  1. [step 1]
+  2. [step 2]
+  3. [observed result]"
+/devinc,Active production incident update,"**Incident Update ({date} · [HH:MM UTC])**
+- **Severity / Scope:** [SEV-1 / SEV-2] affecting [service or % of requests]
+- **Current status:** [investigating / mitigating / monitoring]
+- **Root cause hypothesis:** [summary]
+- **Owner:** [name] · **Next update:** [time UTC]"
+/devpm,Blameless incident postmortem shell,"# Incident Postmortem: [title] ({date})
+- **Duration:** [start UTC] to [end UTC] ([minutes] min)
+- **Customer impact:** [who and what was affected]
+- **Root cause:** [technical chain]
+- **Detection gap:** [why alerts fired late or worked]
+- **Action items:**
+  - [ ] Prevent: [owner] ([due date])
+  - [ ] Detect earlier: [owner] ([due date])"
+/devrfc,Short engineering RFC shell,"# RFC: [proposal title]
+- **Author:** [your name] · **Date:** {date} · **Status:** Draft
+- **Problem:** [concrete problem and current cost]
+- **Proposed design:** [architecture / API / data flow]
+- **Alternatives considered:** [option B and why rejected]
+- **Rollout & rollback:** [staged plan and kill switch]"
+/devadr,Architecture Decision Record (ADR),"# ADR: [decision title] ({date})
+- **Status:** Proposed
+- **Context:** [constraints and forces]
+- **Decision:** [what we will do]
+- **Consequences:** [tradeoffs, risks, and follow-ups]"
+/devsql,PostgreSQL recent rows diagnostic query,"SELECT [columns]
+FROM [table_name]
+WHERE created_at >= NOW() - INTERVAL '[7 days]'
+  AND [filter_column] = '[value]'
+ORDER BY created_at DESC
+LIMIT 100;"
+/devexp,PostgreSQL EXPLAIN ANALYZE wrapper,"EXPLAIN (ANALYZE, BUFFERS, FORMAT TEXT)
+{clipboard};"
+/devcurl,HTTP JSON health and timing check (curl),"curl -sS -o /dev/null -w ""status=%{http_code} dns=%{time_namelookup}s tls=%{time_appconnect}s ttfb=%{time_starttransfer}s total=%{time_total}s\n"" ""[https://api.example.com/health]"""
+/devk8s,Kubernetes pod logs with previous crash check,kubectl -n [namespace] logs -l app=[service] --tail=200 --since=15m
+/devdkr,Docker compose rebuild & tail single service,docker compose up -d --build [service] && docker compose logs -f --tail=100 [service]
+/devreb,Safe git fetch & interactive rebase onto main,git fetch origin && git rebase -i origin/[main]
+/devcpk,Git cherry-pick with origin commit reference,git cherry-pick -x [commit_sha]
+/devbis,Git bisect quick start commands,git bisect start && git bisect bad HEAD && git bisect good [last_known_good_sha]
+/devsec,Security vulnerability triage note,"**Security Triage ({date})**
+- **Component:** [package / route / file]
+- **Impact & exploitability:** [scope and auth required]
+- **Mitigation:** [immediate patch or WAF rule]
+- **Owner & ETA:** [name] by [time UTC]"
+/devrel,Production deploy & release handoff,"**Release {date} · `[version / commit]`**
+- **Included:** [PR links or summary]
+- **Migrations / config:** [none or exact change]
+- **Post-deploy check:** [dashboard / smoke test verified]"
+/devoncl,On-call shift handoff summary,"**On-Call Handoff ({date})**
+- **Active alerts / incidents:** [none or link]
+- **Noisy monitors to watch:** [alert name]
+- **Pending follow-ups:** [ticket / owner]
+- **Deploys in flight:** [none or PR]"
+/devflk,Flaky test quarantine & tracking issue,"**Flaky Test Report ({date})**
+- **Test:** `[file::test_name]`
+- **Failure run:** {clipboard}
+- **Failure mode:** [timeout / race / external call]
+- **Next step:** [stabilize or isolate under ticket]"
+/devapi,Breaking API change migration notice,"**API Change Notice ({date})**
+- **Endpoint / field:** `[METHOD /path]`
+- **Old behavior:** [previous shape]
+- **New behavior:** [new shape]
+- **Deprecation date:** [YYYY-MM-DD] · **Migration guide:** [link]"
+/devmig,Database migration safety review checklist,"**Migration Safety Check ({date})**
+- **Table & row count:** `[table]` (~[rows])
+- **Lock risk:** [CONCURRENTLY / expand-contract / online]
+- **Backward compatible with running app:** [yes / no]
+- **Rollback script tested:** [yes / notes]"
+/devperf,Performance benchmark comparison note,"**Benchmark ({date}) · `[target]`**
+- **Before:** p50 `[ms]` · p95 `[ms]` · p99 `[ms]`
+- **After:** p50 `[ms]` · p95 `[ms]` · p99 `[ms]`
+- **Workload:** [dataset / concurrency]
+- **Notes:** [memory / CPU / query count change]"
+/devstd,Daily engineering standup update,"**Standup ({date})**
+- **Yesterday:** [shipped or completed]
+- **Today:** [main focus]
+- **Blockers:** [none or who can unblock]"
+/dev1on1,Engineering 1:1 prep note,"**1:1 Prep ({date}) · [name]**
+- **Top wins / shipped:** [item]
+- **Friction or blockers:** [item]
+- **Career / scope topic:** [item]
+- **Action items:** [owner + next step]"
