@@ -11,6 +11,8 @@ Next update,"I'll check with the warehouse and reply by [time].",/update
 ```
 
 1. Choose just those two replies in the preview. Check the text and shortcuts, then sign in and confirm what to share. Ticket actions stay in your help desk.
+
+Using HubSpot snippets? HubSpot has no snippet export — use our free, no-sign-in [HubSpot snippet cheat sheet](https://slashtype.co/hubspot-snippet-cheat-sheet?utm_source=github-packs&utm_medium=readme&utm_campaign=hubspot-sheet) to print or save an alphabetical `#shortcut` PDF/CSV in your browser and optionally bring chosen replies into a 3-person team trial.
 2. Send the private team link to two coworkers. Each person uses a separate free account. Have both fill in a blank and copy a reply into a draft. They can choose **I tried this reply** to confirm.
 3. Check **Team** for the count. Change the estimate and have both people open the updated wording. Confirmations count for the current version. You can run the test on the web without a card or an app install.
 
