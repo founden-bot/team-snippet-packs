@@ -1,0 +1,67 @@
+abbreviation,snippet,label
+"/ndacover","Hi [first name],
+
+Attached is our standard mutual NDA so we can share confidential details openly. Please let me know if it looks good to sign as-is, or send over any proposed edits in Word.
+
+Best,
+[Your name]","Mutual NDA cover note"
+"/redline","Hi [first name],
+
+Attached is our redline of the [MSA / Order Form / NDA] with comments explaining our main points:
+1. {cursor}
+2. 
+
+Happy to jump on a 15-minute call with your counsel to close out any remaining items quickly.
+
+Best,
+[Your name]","Redline return cover"
+"/dpareq","Hi [first name],
+
+Before we move to production, please send your standard Data Processing Addendum (DPA) along with your current subprocessor list and security overview.
+
+Best,
+[Your name]","DPA request"
+"/noauto","Hi [Vendor Account / Billing Team],
+
+Per the notice terms of our agreement (Account: [Account Name / ID]), please treat this email as formal written notice of non-renewal prior to our upcoming renewal date of [renewal date]. Please confirm receipt in writing.
+
+Regards,
+[Your name], [Title]
+[Legal Entity Name]","Non-renewal notice"
+"/sigcorp","[Full Name]
+[Title] | [Legal Entity Name]
+[Street Address, City, State ZIP]
+[Email] | [Website]","Corporate signature block"
+"/invdisp","Hi [Billing Team],
+
+We received invoice #[number] dated [date] for [amount]. Before processing payment, could you clarify [discrepancy] against our signed Order Form? We will schedule payment promptly once resolved.
+
+Best,
+[Your name]","Invoice dispute / clarification"
+"/soc2req","Hi [first name],
+
+Could you share your latest SOC 2 Type II (or ISO 27001) report and penetration test summary? Happy to execute a mutual NDA first if required.
+
+Best,
+[Your name]","SOC 2 / security report request"
+"/w9send","Hi [first name],
+
+Attached are our signed W-9 and ACH payment details for vendor onboarding. Legal entity: [Legal Entity Name]. Please confirm once our account is active in AP.
+
+Best,
+[Your name]","W-9 / vendor onboarding packet"
+"/csign","Hi [first name],
+
+Attached is the fully countersigned copy of the [Agreement Name] dated {date} for your records.
+
+Best,
+[Your name]","Countersigned copy returned"
+"/subproc","Subprocessor Review ({date}): Vendor [Name] | Data Scope: {cursor} | Transfer Mechanism: [SCCs / DPF] | Approval Status: [Pending / Approved]","Subprocessor notice log"
+"/subjcon","For discussion purposes only; non-binding and subject to execution of a definitive written agreement by authorized signatories of both parties.","Subject-to-contract footer"
+"/clcheck","Contract Review ({date}):
+- Term & Auto-renewal notice window: {cursor}
+- Liability cap & carve-outs:
+- Indemnity scope:
+- IP ownership:
+- Governing law & venue:
+- Data / confidentiality obligations:","Clause review checklist"
