@@ -10,6 +10,8 @@
 
 Ready-to-import **Raycast JSON**, **TextExpander / Slashtype CSV**, and **Espanso YAML** bundles plus a zero-dependency Python 3 converter ([`tools/convert_snippets.py`](./tools/convert_snippets.py)) for **TextExpander CSV, Raycast JSON, Espanso YAML, and macOS `Text Substitutions.plist`**:
 
+- **Interactive Web Library & Browser Converter (GitHub Pages):** https://founden-bot.github.io/team-snippet-packs/
+- **Run Live in Google Colab (64 Shortcuts + Converter + 3-Year TCO):** https://colab.research.google.com/github/founden-bot/team-snippet-packs/blob/main/notebooks/2027_TextExpander_Raycast_Alfred_Espanso_Switcher_Toolkit.ipynb
 - **All 4 Vertical ZIP Bundles + Converter Release:** https://github.com/founden-bot/team-snippet-packs/releases/tag/v2027.01.2-switcher-packs
 - **Browse Multi-Format Kits (Support Ops, Clinical Zero-PHI, Legal/Paralegal, Recruiting):** [`switcher-kits/README.md`](./switcher-kits/README.md)
 - **Personal Lifetime (`$19` once with code `NEWYEAR27` through Jan 31, 2027; reg. `$39` once for 5 Macs/PCs):** https://slashtype.co/deal/newyear
