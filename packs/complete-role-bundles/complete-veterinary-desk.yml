@@ -1,0 +1,357 @@
+# Complete Veterinary Practice Snippet Pack (28 Prefix-Free Shortcuts)
+# License: CC BY 4.0 — https://slashtype.co/veterinary-text-expander
+# Works in ezyVet, AVImark, Cornerstone, Shepherd, Instinct, Digitail, IDEXX Neo, Gmail & Outlook
+matches:
+  - trigger: "/vetsoap"
+    replace: |
+      SOAP Note ({{vet_date}}) | Patient: [pet name] ([species/breed/age/sex]) | Weight: [weight kg/lb] | BCS: [score/9]
+      S (Subjective / History): [presenting complaint, duration, appetite, thirst, V/D/C/S, current meds]
+      O (Objective): T [temp] | P [hr] | R [rr] | MM/CRT [mm/crt] | Exam: [key exam findings]
+      A (Assessment / Differentials): [problem list & primary differentials]
+      P (Plan & Client Comm): [diagnostics, treatments, Rx, recheck timeline, owner approved estimate]
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetpe"
+    replace: |
+      Physical Exam ({{vet_date}}) | Weight: [weight] | BCS: [score/9] | Pain Score: [score]
+      - Attitude / Mentation: [attitude]
+      - EENT (Eyes, Ears, Nose, Throat): [findings]
+      - Oral / Dental: [gingivitis/tartar grade, lesions]
+      - Cardiovascular: [auscultation, pulses, MM/CRT]
+      - Respiratory: [lung fields, airway effort]
+      - Abdomen: [palpation findings]
+      - Lymph Nodes & Integument: [PLN, coat/skin]
+      - Musculoskeletal / Neurologic: [gait, joints, reflexes]
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetwell"
+    replace: |
+      Wellness & Preventive Visit ({{vet_date}}) | Weight: [weight] | BCS: [score/9]
+      - Lifestyle & Exposure Risks: [indoor/outdoor, boarding, travel, ticks]
+      - Vaccines Administered (Site / Manufacturer / Lot / Exp): [vaccines]
+      - Parasite Prevention Discussed: [heartworm, flea/tick, intestinal]
+      - Wellness Screening Labs: [4Dx/FeLV-FIV, fecal, CBC/Chem/UA]
+      - Next Preventive Due: [date]
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetcohat"
+    replace: |
+      Dental COHAT Procedure ({{vet_date}}) | ASA: [class] | Pre-anesthetic Labs: [results]
+      - Full-Mouth Radiographs: [findings]
+      - Periodontal Grade / Probing: [grade & pockets]
+      - Extractions & Nerve Blocks: [tooth numbers, block agent/dose, closure suture]
+      - Ultrasonic Scale & Polish: [completed]
+      - Recovery & Analgesia: [meds given, recovery status]
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetsurg"
+    replace: |
+      Surgery Report ({{vet_date}}) | Procedure: [procedure] | Surgeon: [DVM name]
+      - ASA Status / Pre-med & Induction: [protocol]
+      - Maintenance & Monitoring: [isoflurane/sevo, IV fluids, SpO2/ETCO2/BP/ECG]
+      - Surgical Findings & Closure: [approach, hemostasis, suture layers]
+      - Post-op Analgesia & Recovery: [meds, extubation time, temperature]
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetdc"
+    replace: |
+      Post-Op Discharge Instructions for [pet name] ({{vet_date}})
+      
+      1. E-Collar: Keep the protective cone on at all times for [10-14] days to prevent licking or chewing the incision.
+      2. Incision Check: Inspect twice daily. Call us for redness, swelling, discharge, odor, or missing sutures. No bathing or swimming until cleared.
+      3. Activity: Strictly leash walks only (no running, jumping, or stairs) for [days] days.
+      4. Feeding: Offer [half] a normal meal tonight; resume normal diet tomorrow if no vomiting.
+      5. Medications: Give exactly as labeled.
+      6. Recheck: [recheck date/time]. Call [clinic phone] or seek emergency care for persistent vomiting, collapse, pale gums, or severe pain.
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetdentdc"
+    replace: |
+      Dental Discharge Instructions for [pet name] ({{vet_date}})
+      
+      - Diet: Feed softened kibble or canned food only for [10-14] days so extraction sites heal cleanly (no hard chews, bones, or tug toys).
+      - Mouth Appearance: Mild blood-tinged saliva is common for 24 hours. Call us for active bleeding, facial swelling, foul odor, or refusal to eat past 24 hours.
+      - Sutures: Dissolvable sutures absorb on their own over [2-3] weeks.
+      - Medications: [pain / antibiotic schedule].
+      - Complimentary Oral Recheck: [date]. Reach us at [clinic phone] with any questions.
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetgi"
+    replace: |
+      GI Care & Bland Diet Instructions for [pet name] ({{vet_date}})
+      
+      - Feeding: Offer small, frequent meals (every [4-6] hours) of [prescription GI diet or boiled skinless chicken breast + plain white rice] for [3-5] days, then transition gradually back to regular food over [3] days.
+      - Hydration: Keep fresh water available in small frequent amounts.
+      - Medications: [anti-emetic / probiotic / GI protectant directions].
+      - When to Call or Visit ER: Repeated vomiting (unable to keep water down), bloody diarrhea, abdominal bloating, lethargy, or worsening pain.
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetear"
+    replace: |
+      Ear Care Instructions for [pet name] ({{vet_date}})
+      
+      1. Cleaner: Flush [left / right / both] ear(s) with [cleaner name] [frequency], massage the base of the ear for 30 seconds, let [pet name] shake, and wipe visible debris with cotton (never cotton swabs).
+      2. Medication: Wait [15-30] minutes after cleaning, then apply [drops/dose] [frequency] for [days] days.
+      3. Recheck Cytology: Schedule a quick ear recheck on [date] before stopping therapy so we confirm the infection has fully cleared.
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetderm"
+    replace: |
+      Allergy & Skin Care Plan for [pet name] ({{vet_date}})
+      
+      - Itch Control: [medication / injection schedule].
+      - Topical / Bathing: Bathe with [shampoo] [frequency], leaving lather on skin for 10 full minutes before rinsing.
+      - Diet / Flea Control: Maintain strict year-round flea prevention [and strict diet trial rules if applicable — zero unapproved treats].
+      - Recheck: Let us know in [2-4] weeks how itch levels look (0 to 10 scale) so we adjust before flares escalate.
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetvac"
+    replace: |
+      Post-Vaccine Care for [pet name] ({{vet_date}})
+      
+      - Normal for 24-48 hours: Mild sleepiness, slight soreness at the injection site, or mildly reduced appetite.
+      - Seek Immediate Veterinary / ER Care for: Facial or muzzle swelling, hives/welts, persistent vomiting or diarrhea, pale gums, collapse, or trouble breathing.
+      
+      If you notice a mild reaction or have concerns, call [clinic phone] so we note it in [pet name]'s chart before future boosters.
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetlabok"
+    replace: |
+      Hi [owner first name],
+      
+      Great news — [pet name]'s recent lab results ([CBC / Chemistry / Thyroid / Urinalysis] from [test date]) are all within normal reference intervals! We have saved these as [pet name]'s healthy baseline in the medical record.
+      
+      No changes are needed right now. Continue [current plan / preventives], and reach out anytime at [clinic phone] if anything changes.
+      
+      Warmly,
+      [DVM or tech name] | [clinic name]
+  - trigger: "/vetlabfu"
+    replace: |
+      Hi [owner first name],
+      
+      I reviewed [pet name]'s recent lab results from [test date] and noticed [brief high-level item, e.g. mild elevation in kidney/liver/thyroid values] that I would like to walk through with you.
+      
+      Please call us at [clinic phone] or reply with the best number and time window today ({{vet_date}}) so we can review what this means and discuss next steps together.
+      
+      Best,
+      [DVM name] | [clinic name]
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetrad"
+    replace: |
+      Hi [owner first name],
+      
+      Here is a summary of [pet name]'s [radiographs / ultrasound] from [date]:
+      - Key Findings: [summary in plain language]
+      - Specialist Radiologist Review: [completed / pending ETA]
+      - Recommended Next Step: [treatment, recheck imaging, or referral]
+      
+      Let us know your questions or reply to confirm scheduling at [clinic phone].
+      
+      Best,
+      [DVM name] | [clinic name]
+  - trigger: "/vetrx"
+    replace: |
+      Medication Summary for [pet name] ({{vet_date}})
+      - Medication & Strength: [drug name and strength]
+      - Dose & Frequency: Give [dose] every [hours] hours for [duration]
+      - Administration: Give [with food / on an empty stomach]
+      - Watch For: [expected mild effects vs stop-and-call signs]
+      - Refills: [refills remaining]; call [clinic phone] [48] hours ahead for renewals.
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetrefill"
+    replace: |
+      Hi [owner first name],
+      
+      [pet name]'s refill for [medication name] ([quantity]) has been approved on {{vet_date}}. It will be ready for [in-clinic pickup after time / fulfillment via clinic online pharmacy: {{vet_clip}}].
+      
+      Note: [pet name]'s next required exam or monitoring bloodwork before additional refills is due by [date].
+      
+      Best,
+      [your name] | [clinic name]
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+      - name: vet_clip
+        type: clipboard
+  - trigger: "/vetparas"
+    replace: |
+      Hi [owner first name],
+      
+      Quick reminder on [pet name]'s parasite prevention plan:
+      - Product & Schedule: Give [product name] every [30/90] days year-round.
+      - Annual Testing: Dogs require an annual heartworm/tick-borne screening test to keep prescriptions active and confirm protection.
+      - Species Safety Note: Never apply dog-labeled flea/tick products to cats.
+      
+      Order refills anytime here: [online pharmacy link].
+      
+      Best,
+      [clinic name]
+  - trigger: "/vettriag"
+    replace: |
+      Hi [owner first name],
+      
+      Based on what you described for [pet name], this requires immediate in-person evaluation and cannot wait for email or a routine slot. Please go directly to the nearest 24-hour veterinary emergency hospital ([local ER name and phone]) right away — especially for labored breathing, unproductive retching/bloated abdomen, straining to urinate (especially male cats), toxin ingestion, seizures, pale gums, or collapse.
+      
+      We will gladly send [pet name]'s records to the ER team as soon as you let us know where you are headed.
+      
+      [clinic name] | [clinic phone]
+  - trigger: "/vetest"
+    replace: |
+      Hi [owner first name],
+      
+      Attached is our itemized treatment plan and estimate for [pet name]'s [procedure / workup] (estimated range: $[low] to $[high]).
+      - Included: [items included]
+      - Payment / Deposit: [policy]
+      
+      Please reply with any questions or confirm approval so we can hold [date/time] on our schedule.
+      
+      Best,
+      [your name] | [clinic name]
+  - trigger: "/vetnew"
+    replace: |
+      Welcome to [clinic name], [owner first name]!
+      
+      We look forward to meeting you and [pet name] on [date] at [time]. Before your visit:
+      1. Please email prior veterinary and vaccine records to [records email] (or reply with your prior clinic's name and we will request them).
+      2. Arrive 10 minutes early for check-in.
+      3. For everyone's safety, please bring dogs on a non-retractable leash and cats in a secure carrier.
+      
+      See you soon!
+      [clinic name] | [clinic phone]
+  - trigger: "/vetxfr"
+    replace: |
+      Hello [prior clinic name] team,
+      
+      We are seeing [pet name] ([species/breed], owner [owner full name]) on [appointment date]. With the owner's authorization, could you please email [pet name]'s complete medical history, vaccination dates, recent lab results, and imaging reports to [our records email]?
+      
+      Thank you for your help!
+      [your name] | [clinic name] | [clinic phone]
+  - trigger: "/vetspec"
+    replace: |
+      Referral Summary ({{vet_date}}) | Referring DVM: [DVM name] ([clinic name], [clinic phone])
+      - Patient & Owner: [pet name] ([species/breed/age/sex]), Owner: [owner name]
+      - Reason for Referral / Consult Question: [specialty & specific question]
+      - Pertinent History & Treatments to Date: [summary]
+      - Attached Records: [SOAPs, labs, radiographs/DICOM link: {{vet_clip}}]
+      - Urgency: [routine / urgent]
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+      - name: vet_clip
+        type: clipboard
+  - trigger: "/vetpain"
+    replace: |
+      Pain Medication & NSAID Safety Guide for [pet name] ({{vet_date}})
+      
+      - Always give [NSAID name] with a meal unless directed otherwise.
+      - Stop giving the medication immediately and call [clinic phone] if you see vomiting, diarrhea, dark/tarry stool, sudden loss of appetite, increased drinking/urination, or lethargy.
+      - Never combine with steroids (prednisone) or human over-the-counter pain relievers (ibuprofen, naproxen, aspirin, acetaminophen).
+      - Ongoing refills require periodic bloodwork to verify kidney and liver safety.
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetdiab"
+    replace: |
+      Diabetes Care Check-In for [pet name] ({{vet_date}})
+      
+      - Current Insulin & Dose: [insulin type], [units] units every 12 hours immediately after meals.
+      - Home Monitoring: Watch thirst, urination, appetite, and weight. Never adjust the insulin dose without checking with our team first.
+      - Hypoglycemia Warning: If [pet name] appears weak, wobbly, disoriented, or has a seizure, rub Karo syrup/honey on the gums and go to the nearest veterinary clinic/ER immediately.
+      - Next Glucose Curve / Libre Check: [date].
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetfup"
+    replace: |
+      Hi [owner first name],
+      
+      Checking in on [pet name] following [visit / procedure] on [date]! How are [pet name]'s energy, appetite, and [incision / symptoms] looking today?
+      
+      Feel free to reply here (photos are always welcome) or call us at [clinic phone] if anything needs a closer look.
+      
+      Warmly,
+      [your name] | [clinic name]
+  - trigger: "/vetsymp"
+    replace: |
+      Dear [owner first name],
+      
+      All of us at [clinic name] are holding you in our thoughts after saying goodbye to [pet name]. It was a privilege to care for [pet name] and see the deep love and comfort you gave them every step of the way.
+      
+      Please take all the time you need, and know our team is here whenever you need anything.
+      
+      With deepest sympathy,
+      [DVM name] and the [clinic name] team
+  - trigger: "/vetnosho"
+    replace: |
+      Hi [owner first name],
+      
+      We missed seeing you and [pet name] at your [time] appointment today ({{vet_date}}) and hope everything is okay! Whenever you are ready, reply here or call [clinic phone] to pick a new time (or book directly: [booking link]).
+      
+      Warmly,
+      [clinic name]
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+  - trigger: "/vetrelf"
+    replace: |
+      Relief DVM Shift Handoff ({{vet_date}}) | Dr. [your name] -> [regular DVM / medical director]
+      - Pending Reference Labs to Follow Up: [patient, test, owner contact preference]
+      - Active Callbacks / Rechecks Needed: [patient, issue, target date]
+      - In-Hospital / Post-Op Notes: [patient status & overnight plan]
+      - Completed Charts Signed: [yes / exceptions noted]
+    vars:
+      - name: vet_date
+        type: date
+        params:
+          format: "%Y-%m-%d"
