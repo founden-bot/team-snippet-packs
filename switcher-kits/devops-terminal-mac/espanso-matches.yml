@@ -1,0 +1,40 @@
+matches:
+  - trigger: /kpods
+    replace: kubectl get pods -n {cursor}default -o wide --sort-by='.status.containerStatuses[0].restartCount'
+    label: Kubernetes pods sorted by restarts
+  - trigger: /klogs
+    replace: kubectl logs -f --tail=200 --timestamps -n [namespace] {cursor}
+    label: Tail Kubernetes pod logs with timestamps
+  - trigger: /kexec
+    replace: kubectl exec -it -n [namespace] {cursor} -- /bin/sh
+    label: Interactive shell inside Kubernetes pod
+  - trigger: /dclean
+    replace: docker container prune -f && docker image prune -f && docker system df
+    label: Prune stopped Docker containers and dangling images
+  - trigger: /dcomp
+    replace: docker compose up -d --build {cursor} && docker compose logs -f --tail=100
+    label: Rebuild and tail Docker Compose stack
+  - trigger: /sshfwd
+    replace: ssh -N -L {cursor}5432:127.0.0.1:5432 [user]@[bastion-host]
+    label: SSH local port-forward tunnel
+  - trigger: /ports
+    replace: lsof -nP -iTCP:{cursor}3000 -sTCP:LISTEN
+    label: Find process listening on macOS port
+  - trigger: /tfplan
+    replace: terraform fmt -check && terraform validate && terraform plan -out=tfplan.binary
+    label: Terraform plan out to review file
+  - trigger: /awswho
+    replace: aws sts get-caller-identity --output table
+    label: Verify active AWS CLI identity
+  - trigger: /sslcheck
+    replace: echo | openssl s_client -servername {cursor}example.com -connect example.com:443 2>/dev/null | openssl x509 -noout -subject -issuer -dates
+    label: Inspect live TLS certificate expiry
+  - trigger: /curljson
+    replace: "curl -sS -w '\\nHTTP %{http_code} in %{time_total}s\\n' -X POST '{cursor}' -H 'Content-Type: application/json' -d '{}'"
+    label: cURL JSON POST with timing summary
+  - trigger: /journal
+    replace: journalctl -u {cursor}[service] -n 200 -f --no-pager
+    label: Tail systemd service errors over SSH
+  - trigger: /ghpr
+    replace: gh pr checks --watch
+    label: Check GitHub PR checks via gh CLI
