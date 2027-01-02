@@ -327,3 +327,12 @@ New CC0 multi-format packs (CSV, Raycast JSON, Espanso YAML, Slashtype JSON) for
 - **Notion Public Zero-PHI Clinical SOAP Dot-Phrases (DR 91+):** https://congruous-piccolo-734.notion.site/Zero-PHI-Clinical-Therapy-SOAP-Dot-Phrases-4499c4ef3ea880ff9f0beba4179c325c
 - **Read the Docs Live Guide (DR 92+):** https://slashtype.readthedocs.io/en/latest/
 - **Front Community Customer Support Ops Thread:** https://community.front.com/workflows-discussion-47/free-cc-by-4-0-customer-support-ops-snippet-pack-12-shortcuts-for-front-zendesk-intercom-help-scout-gmail-slack-4234
+
+## 30% Creator, Newsletter & Mac IT/MSP Partner Program
+
+Recommend Slashtype to Mac readers, YouTube viewers, or MDM-managed teams and earn **30% commission** tracked directly in Stripe Checkout metadata (30-day attribution window, zero network fees, monthly USD payouts from $25):
+
+- **Join & copy `?via=<handle>` links:** [slashtype.co/affiliates](https://slashtype.co/affiliates)
+- **January 2027 Reader Deal ($19 once vs $39, code `NEWYEAR27` through Jan 31):** [slashtype.co/deal/newyear](https://slashtype.co/deal/newyear)
+- **Flat-Rate Team Licensing:** [Team Starter ($99/yr for up to 10 computers)](https://slashtype.co/teams) · Team ($240/yr for up to 25 computers)
+- **Jamf / JumpCloud / Installomator MDM Rollout Guide:** [slashtype.co/deploy](https://slashtype.co/deploy)
