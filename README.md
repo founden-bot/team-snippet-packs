@@ -321,3 +321,9 @@ New CC0 multi-format packs (CSV, Raycast JSON, Espanso YAML, Slashtype JSON) for
 - **Telegraph Guides:** [10-App No-Subscription Comparison](https://telegra.ph/Best-Text-Expanders-for-Mac--Windows-Without-a-Subscription-in-2027-10-Apps-Compared-01-02) · [4-Vertical Team TCO Guide](https://telegra.ph/2027-Team-Text-Expander-TCO--Department-Playbooks-Support-Recruiting-Clinical--Legal-01-02)
 - **Curated Research Index (Are.na):** [2027 No-Subscription Text Expanders & Cross-Platform Snippet Benchmarks](https://www.are.na/slashtype-research/2027-no-subscription-text-expanders-cross-platform-snippet-benchmarks)
 - **New Year 2027 Offer (Through Jan 31, 2027):** Personal Lifetime **$19** once with code `NEWYEAR27` (reg. $39) at [slashtype.co/deal/newyear](https://slashtype.co/deal/newyear) · Flat-rate Team Starter **$99/yr** (10 computers) / Team **$240/yr** (25 computers) at [slashtype.co/teams](https://slashtype.co/teams).
+
+### Public Documentation & Clinical Mirrors
+- **GitBook Switcher Guide (DR 90+):** https://slashtype.gitbook.io/slashtype-docs/2027-multi-format-text-expander-libraries-and-switcher-kit-91-shortcuts
+- **Notion Public Zero-PHI Clinical SOAP Dot-Phrases (DR 91+):** https://congruous-piccolo-734.notion.site/Zero-PHI-Clinical-Therapy-SOAP-Dot-Phrases-4499c4ef3ea880ff9f0beba4179c325c
+- **Read the Docs Live Guide (DR 92+):** https://slashtype.readthedocs.io/en/latest/
+- **Front Community Customer Support Ops Thread:** https://community.front.com/workflows-discussion-47/free-cc-by-4-0-customer-support-ops-snippet-pack-12-shortcuts-for-front-zendesk-intercom-help-scout-gmail-slack-4234
