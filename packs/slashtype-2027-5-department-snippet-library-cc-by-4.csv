@@ -1,0 +1,501 @@
+Department,Trigger,Title,Template,Works_In,Local_Only_Zero_PHI_Ready,Import_URL,License
+Customer Support,/received,Acknowledge a new ticket,"Hi [first name],
+
+Thanks for flagging this. I am looking into [issue] now and will update you by [time and time zone].
+
+Best,
+[your name] ([company] Support)","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/details,Request repro steps and error text,"Hi [first name],
+
+To narrow down [issue] quickly, could you share:
+1. The exact steps right before it happened
+2. Any error text or screenshot you saw
+3. Your browser or app version
+
+Please remove any passwords or private keys before sending.
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/update,Share an active progress update,"Hi [first name],
+
+Quick update on [issue]: [what we confirmed so far]. My next step is [next step], and I will check back in by [time and time zone].
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/resolved,Confirm a fix and ask for verification,"Hi [first name],
+
+We updated [what changed] on your account. Could you try [step to confirm] and let me know if [issue] is cleared? Reply here anytime if anything still looks off.
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/closecheck,Gentle bump before auto-closing,"Hi [first name],
+
+Checking in on [issue] to see if you still need a hand. I will mark this thread closed on [day] to keep your queue tidy, and replying here reopens it right away.
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/docguide,Share relevant help article and steps,"Hi [first name],
+
+Here are the exact steps for [task]:
+1. [Step one]
+2. [Step two]
+3. [Step three]
+
+Full walkthrough: [help link]
+Reply here if any step looks different on your screen.
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/cachechk,Clear cache and test in a private window,"Hi [first name],
+
+Could you try signing in once from a private or incognito browser window to rule out a cached session or browser extension? If it works there, clearing cookies for [company] will fix it in your main window.
+
+Let me know what you see.
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/ssohelp,Sign-in or SSO troubleshooting,"Hi [first name],
+
+I checked the sign-in settings for [email]. Please confirm:
+- You are signing in with the exact address [email]
+- Your workspace uses [password / SSO provider]
+- Any spam filter is not holding emails from [company]
+
+Reply with the exact message on screen and I will unblock access right away.
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/workaround,Known bug with temporary workaround,"Hi [first name],
+
+You hit a confirmed bug with [feature] (tracking ref [ticket id]). Our engineering team is working on the fix. In the meantime, this workaround gets you unblocked:
+
+[workaround steps]
+
+I linked your thread to [ticket id] so I can message you the moment the fix ships.
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/featurereq,Log a feature request honestly,"Hi [first name],
+
+[company] does not support [requested feature] today. I logged your workflow and use case directly for our product team so we can reach back out if we ship it. In the meantime, the closest option is [closest alternative].
+
+Thanks for the clear feedback.
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/refundok,Confirm refund issued,"Hi [first name],
+
+I processed a full refund of [amount] for invoice [invoice id]. Stripe sends it immediately, and most banks post it back to the original card within 5 to 10 business days.
+
+Let me know if your accounting team needs an updated receipt.
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/invcopy,"Send invoice, receipt, or VAT update link","Hi [first name],
+
+You can download every paid invoice PDF and update your company name, billing email, or VAT/tax ID anytime here:
+[billing link]
+
+If you need a W-9 or a custom PO number added to invoice [invoice id], reply with the details and I will attach it.
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/payretry,Failed card payment retry,"Hi [first name],
+
+The latest renewal charge for [company] was declined by the card issuer. Your workspace is still active while you update the card here:
+[billing link]
+
+Once saved, the open invoice clears automatically within a few minutes.
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/planchg,Seat or plan change confirmation,"Hi [first name],
+
+Your [company] account is now updated to [plan name] effective [date]. Any unused time on your previous cycle is automatically prorated on your next invoice at [billing link].
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Customer Support,/cancelok,Cancellation confirmed cleanly,"Hi [first name],
+
+Your [company] subscription is canceled and will not renew. You keep full access through the end of the current period on [end date], and you can export your data anytime before then.
+
+If there is one thing that would have made [company] a better fit, I would genuinely appreciate hearing it.
+
+Best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/support-reply-snippets,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/reach,First message to someone who isn't looking,"Hi [first name],
+
+I'm writing because of [something specific they did]. I'm hiring a [role] at [company] ([location], [pay range]), and the first thing they'd work on is [first project].
+
+Would a 15-minute call be worth it to you? A one-word no is fine too.
+
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/connect,Note with a connection request,"Hi [first name], I hire for [company] and liked [something specific]. We're looking for a [role]. Can I send you the details? [your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/nudge,Follow-up with one new detail,"Hi [first name],
+
+One thing I left out last time: [one new detail, such as who they'd report to].
+
+The [role] role is still open and pays [pay range]. Is it worth a short call, or is this a bad moment?
+
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/lastnote,Last message,"Hi [first name],
+
+I'll leave it here so I don't fill your inbox. If the [role] role or a move in general gets interesting later, reply to this message and I'll pick it up from there.
+
+All the best,
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/whoelse,Ask who else would fit,"Hi [first name],
+
+Thanks for the quick answer, that makes sense.
+
+Is there someone you've worked with who'd be good at this? It's a [role] at [company], [location], [pay range]. A name is enough, and I'll only say it came from you if you're happy with that.
+
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/screen,Invite to a first call,"Hi [first name],
+
+Good to hear from you. The next step is a 20-minute call: I'll tell you about the team and the [role] role, and you tell me what you want next.
+
+Pick a time here: [scheduling link]
+If none of them work, send me two times and your time zone.
+
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/times,Ask for times,"Hi [first name],
+
+The next step is a [length] interview with [interviewer]. Could you send me three times that suit you between [first day] and [last day], with your time zone? I'll confirm one of them by email.
+
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/confirm,Interview confirmation,"Hi [first name],
+
+Your interview for the [role] role is confirmed.
+
+When: [day, time and time zone]
+With: [interviewer and their job]
+Where: [meeting link or address]
+How long: [length]
+
+If something comes up, reply here and we'll move it.
+
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/resched,Move an interview,"Hi [first name],
+
+I have to move our call on [day]. I'm sorry for the trouble.
+
+Would [new time] or [second new time] work? You can also pick any other time here: [scheduling link]
+
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/prep,What to expect in the interview,"Hi [first name],
+
+Here's what to expect on [day]:
+
+- You'll speak with [interviewer], who [what they do on the team].
+- It takes [length] and covers [topics].
+- It helps to have [one useful example] ready. There's no need to prepare [what they can skip].
+
+Any questions before then, just reply.
+
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/comp,Answer about pay,"Hi [first name],
+
+Good question to ask now. The range for the [role] role is [pay range], plus [bonus, equity or benefits]. Where someone lands in it depends on [what decides it].
+
+Is that in line with what you're looking for?
+
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/nonews,No decision yet,"Hi [first name],
+
+There's no decision yet, and I didn't want you to wonder. We're still waiting for [what is still open].
+
+I expect to know more by [day] and will write to you then either way.
+
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/intake,Questions for a new role,"[role], intake with [hiring manager]
+
+Why the role is open: [new role or replacement]
+What they must get done in six months: [first results]
+Must have: [what they can't do the job without]
+Can be learned here: [what is only nice to have]
+Pay range: [pay range]
+Location: [location]
+Interviews, and who runs each: [steps]
+Who decides, and within how many days: [name and days]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/hmbrief,Introduce a candidate to the hiring manager,"[candidate name] for [role]
+
+Now: [current job and company]
+Profile: [link]
+Why I'm sending them: [what they did that matches the must-haves]
+What I'd still ask: [what the first call left open]
+Pay they're looking for: [their number]
+Can start: [notice period]
+
+Shall I book the first interview? A yes or no by [day] would help.","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Technical Recruiting,/debrief,Ask for interview feedback,"Hi [hiring manager],
+
+How was [candidate name] on [day]? Three short answers are enough:
+
+1. Would you hire them, and how sure are you?
+2. What did they say or do that shows it?
+3. What would you still want to check?
+
+I'd like to give them an answer by [answer day].
+
+[your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/recruiting-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/sintro,Short outbound intro,"Hi [first name],
+
+Noticed [specific trigger at company]. Teams in [industry] usually run into [concrete bottleneck] at that stage.
+
+We help [peer companies] solve it by [one-line outcome]. Worth a 15-minute look next week?
+
+Best,
+[Your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/swarm,Warm referral opener,"Hi [first name],
+
+[Mutual contact] suggested I reach out regarding [topic]. They mentioned your team is evaluating [goal] this quarter.
+
+Happy to share how we approached this with [customer] on a brief call. Do any slots next week work?
+
+Best,
+[Your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/sbump,Concise follow-up bump,"Hi [first name],
+
+Quick follow-up on my note below. Still happy to send a 2-minute walkthrough tailored to [company] if a live call is too much right now.
+
+Best,
+[Your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/disco,Discovery call agenda,"Hi [first name],
+
+Looking forward to our call on [date and time zone]. Proposed 20-minute agenda:
+1. Current workflow and what prompted the search
+2. Must-have requirements and timeline
+3. Quick look at whether we are a fit (and next steps if so)
+
+Anything else you want to make sure we cover?
+
+Best,
+[Your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/recap,Post-demo recap email,"Hi [first name],
+
+Thanks for the conversation today ({date}). Here is a quick summary of what we covered:
+- Goal: [customer goal]
+- Current friction: [pain point]
+- What we showed: [key capability]
+- Next steps: [owner + action + date]
+
+Links mentioned on the call: [recording / docs link].
+
+Best,
+[Your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/map,Mutual action plan skeleton,"Mutual Action Plan ([Company] x [Your Company])
+Target go-live: [Date]
+
+1. [Date] - Technical / security review ([Owner])
+2. [Date] - Pilot / sandbox validation ([Owner])
+3. [Date] - Commercial and legal sign-off ([Owner])
+4. [Date] - Onboarding kickoff ([Owner])","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/sprice,Pricing & ROI summary,"Hi [first name],
+
+As discussed, pricing for [team size / tier] is [price] ([billing cadence]), which includes [included items]. Compared to [current cost or hours saved], teams typically break even within [timeframe].
+
+Happy to walk finance or procurement through the breakdown.
+
+Best,
+[Your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/secpack,Security & legal packet handoff,"Hi [first name],
+
+Attached / linked is our security and compliance packet for your review team:
+- Security overview: [URL]
+- Standard DPA: [URL]
+- Subprocessors list: [URL]
+
+Send over any custom questionnaire and we will turn it around within [SLA].
+
+Best,
+[Your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/trial,Pilot or trial kickoff,"Hi [first name],
+
+Your [duration]-day pilot workspace is ready: [link]. To make sure you get a clear yes or no quickly, I suggest testing these three workflows first:
+1. [Workflow 1]
+2. [Workflow 2]
+3. [Workflow 3]
+
+Let us check in on [date] to review results.
+
+Best,
+[Your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/breakup,Clean breakup note,"Hi [first name],
+
+I have not heard back, so I will assume [topic] is not a priority right now and stop crowding your inbox. If it comes back onto the roadmap later, reply here anytime.
+
+Best,
+[Your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/owner,Ask for right owner,"Hi [first name],
+
+If [topic] sits with someone else on your team, could you point me to the right person so I do not keep bothering you?
+
+Thanks,
+[Your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/scase,Relevant customer proof,"Hi [first name],
+
+Thought this might be useful given what you mentioned about [pain point]: [Customer] ran into the same bottleneck and saw [measured outcome] after switching. Summary here: [link].
+
+Best,
+[Your name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/crmlog,CRM call log template,"Call Date: {date}
+Attendees: [Names]
+Pain / Trigger: [What hurts today]
+Decision Process: [Stakeholders + steps]
+Timeline: [Target date]
+Risks: [Blockers]
+Next Step: [Action + owner + date]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Sales Ops / RevOps,/sbook,Scheduling link with time zone,"You can pick any open slot in your own time zone here: [calendar link]. If none of those line up, reply with two times that work for you and I will make one fit.","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Optional (Local or Cloud Sync),https://slashtype.co/hubspot-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/soap,SOAP progress note shell,"Date of Service: {date} | Modality: [in-person or telehealth] | Duration: [minutes] min
+
+Subjective:
+- Interval history and client report: [interval update]
+
+Objective:
+- Observations, presentation, or vitals: [clinical observations]
+
+Assessment:
+- Clinical impression and response to care: [clinical assessment]
+
+Plan:
+- Interventions, between-session practice, and follow-up: [next steps and return interval]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/dap,DAP therapy note shell,"Session Date: {date} | Modality: [in-person or telehealth] | Length: [minutes] min | Code: [CPT code]
+
+Data:
+- Client statements and session themes: [reported updates]
+- Clinician observations and interventions used: [interventions and observations]
+
+Assessment:
+- Clinical formulation and progress toward treatment goals: [progress assessment]
+
+Plan:
+- Focus for next visit and home practice: [next session plan]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/birp,BIRP behavioral progress note shell,"Date: {date} | Length: [minutes] min | Modality: [in-person or telehealth]
+
+Behavior:
+- Presenting behaviors, mood, and reported updates: [client presentation]
+
+Intervention:
+- Therapeutic techniques applied: [interventions used]
+
+Response:
+- Client engagement and reaction during session: [client response]
+
+Plan:
+- Action items and next appointment: [follow-up plan]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/girp,GIRP goal-oriented note shell,"Date: {date} | Length: [minutes] min
+
+Goals Addressed:
+- Active treatment plan goal: [treatment goal]
+
+Intervention:
+- Clinical methods used in session: [interventions used]
+
+Response:
+- Observed progress and client feedback: [client response]
+
+Plan:
+- Continued focus and next visit date: [plan and next visit]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/mse,Mental Status Exam (MSE) shell,"Mental Status Exam ({date}):
+- Appearance and grooming: [appearance observation]
+- Behavior and psychomotor activity: [behavior observation]
+- Speech: [rate, volume, and tone]
+- Mood (client-reported): [reported mood]
+- Affect (clinician-observed): [range and congruence]
+- Thought process and content: [thought process and content]
+- Perception: [perceptual findings]
+- Orientation, attention, and memory: [cognitive findings]
+- Insight and judgment: [insight and judgment]
+- Safety screening: [SI, HI, and self-harm findings]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/telechk,Telehealth verification and consent log,"Telehealth Session Log ({date}, {time}):
+- Platform and format: [audio-video platform]
+- Client identity verification: [verification status]
+- Client physical location at session start: [city and state]
+- Emergency contact and local crisis plan confirmation: [confirmation status]
+- Verbal consent to telehealth and private setting: [consent status]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/intake,Diagnostic and biopsychosocial intake shell,"Initial Intake Summary ({date}) | Clinician: [clinician name]
+
+Presenting Concern:
+- [chief concern and onset]
+
+History of Present Symptoms:
+- [duration, frequency, and functional impact]
+
+Prior Treatment and Medications:
+- [prior care and current medications]
+
+Medical, Family, and Psychosocial History:
+- [relevant history and support system]
+
+Safety and Risk Screening:
+- [risk screening findings]
+
+Initial Formulation and Treatment Goals:
+- [working formulation, goals, and recommended frequency]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/riskchk,Safety and risk screening shell,"Risk and Safety Screening ({date}):
+- Suicidal ideation, intent, or plan: [state client report and details]
+- Self-harm urges or recent behavior: [state client report]
+- Harm to others / homicidal ideation: [state client report]
+- Protective factors identified: [protective factors]
+- Safety plan and crisis resources reviewed: [actions taken and resources confirmed]
+- Clinical risk level and follow-up plan: [level and next check-in]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/txrev,Treatment plan review shell,"Treatment Plan Review ({date}) | Clinician: [clinician name]
+- Goal 1 and measurable objective: [goal 1 and status]
+- Goal 2 and measurable objective: [goal 2 and status]
+- Client input and barriers noted: [client feedback]
+- Plan adjustments and target next review: [updated plan and next review date]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/outcome,Outcome measure check-in (PHQ-9 / GAD-7),"Outcome Measures ({date}):
+- Instrument and score: [measure name and score] (prior score: [prior score on date])
+- Functional change discussed with client: [key symptom or daily-functioning shifts]
+- Impact on treatment plan: [continue or adjust focus]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/avs,Patient after-visit summary and home practice,"After-Visit Summary ({date}) - [practice name]
+
+Key takeaways from today's session:
+- [main focus]
+
+Between-session practice:
+- [skill or exercise to practice]
+
+Next appointment: [next date and time]
+Questions or scheduling changes: [portal link] or [office contact]
+
+[clinician name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/medfu,Medication follow-up and side-effect check,"Medication Follow-Up ({date}) | Provider: [clinician name]
+- Current regimen and adherence: [medication status and adherence]
+- Symptom response since last visit: [reported response]
+- Side effects or tolerability concerns: [side effects reported]
+- Vitals, labs, or screening reviewed: [vitals or labs]
+- Plan (continue, adjust, or taper) and education discussed: [plan and return precautions]
+- Follow-up interval: [next visit window]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/carecoord,Care coordination and referral log,"Care Coordination Log ({date}):
+- Signed Release of Information (ROI) on file: [yes and date signed]
+- Contacted: [provider name, role, and clinic]
+- Purpose of contact: [coordination focus]
+- Summary of discussion and recommendations: [summary]
+- Follow-up required: [owner and next step]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/newclient,New client intake forms and portal link,"Welcome to [practice name].
+
+Your first session is scheduled for [date and time] ([in-person or telehealth]).
+Before we meet, please complete your intake forms and review our [cancellation window] cancellation policy in the client portal:
+[portal link]
+
+Please send clinical questions through the portal rather than regular email. For scheduling help, reach us at [office contact].
+
+[clinician name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Clinical & Therapy (Zero-PHI),/latemsg,Late cancellation and rescheduling reminder,"Hi [first name],
+
+I received your note about moving our [date and time] session. Per our intake agreement at [practice name], changes within [cancellation window] incur the late-cancellation fee.
+
+Open times to reschedule are available in the portal here: [portal link]
+Reply or reach [office contact] if you need a hand picking a slot.
+
+[clinician name]","Mac, Windows, iOS, Android, Chrome/Edge/Firefox, Zendesk, Intercom, HubSpot, SimplePractice, Word, Outlook",Yes (Free 20 snippets without account on Mac/Windows),https://slashtype.co/clinical-notes-text-expander-mac,CC BY 4.0 (Slashtype — slashtype.co)
+Legal Ops & Law Firms,/confid,Email Confidentiality & Privilege Footer,"CONFIDENTIALITY NOTICE: This message and any attachments are intended solely for the addressee(s) and may contain privileged attorney-client information. If received in error, please notify the sender and delete all copies.","Mac, Windows, Microsoft Word, Outlook, Gmail, iOS, Chrome/Edge/Firefox",Yes (100% local-only mode without cloud account available),https://slashtype.co/snippet-packs,CC BY 4.0 (Slashtype — slashtype.co)
+Legal Ops & Law Firms,/intake,New Client Matter Intake Acknowledgment,Thank you for contacting [Firm Name]. We have opened a preliminary conflict check for [Matter Name]. Please do not send confidential documents until we confirm no conflict exists and return a countersigned engagement letter.,"Mac, Windows, Microsoft Word, Outlook, Gmail, iOS, Chrome/Edge/Firefox",Yes (100% local-only mode without cloud account available),https://slashtype.co/snippet-packs,CC BY 4.0 (Slashtype — slashtype.co)
+Legal Ops & Law Firms,/conflict,Conflict Check Request (Internal),CONFLICT CHECK REQUEST — Prospective Client: [Client Name] | Adverse Party: [Adverse Party] | Matter Type: [Practice Area] | Responsible Attorney: [Attorney] | Please reply within 24 hours.,"Mac, Windows, Microsoft Word, Outlook, Gmail, iOS, Chrome/Edge/Firefox",Yes (100% local-only mode without cloud account available),https://slashtype.co/snippet-packs,CC BY 4.0 (Slashtype — slashtype.co)
+Legal Ops & Law Firms,/redline,Redline Return Cover Note,Attached please find our clean and redlined revisions to the [Agreement Name] dated [Date]. Key open commercial points for discussion: 1) [Point 1] 2) [Point 2]. Available [Time Slot] to walk through.,"Mac, Windows, Microsoft Word, Outlook, Gmail, iOS, Chrome/Edge/Firefox",Yes (100% local-only mode without cloud account available),https://slashtype.co/snippet-packs,CC BY 4.0 (Slashtype — slashtype.co)
+Legal Ops & Law Firms,/deadline,Court / Filing Deadline Confirmation,Confirming the upcoming filing deadline of [Deadline Date] at [Time + Zone] for [Filing Name] in [Court/Forum]. Final sign-off requested by [Internal Cutoff].,"Mac, Windows, Microsoft Word, Outlook, Gmail, iOS, Chrome/Edge/Firefox",Yes (100% local-only mode without cloud account available),https://slashtype.co/snippet-packs,CC BY 4.0 (Slashtype — slashtype.co)
+Legal Ops & Law Firms,/nda-mut,Standard Mutual NDA Transmittal,"Attached is our standard mutual non-disclosure agreement for [Project/Purpose]. It is balanced, non-exclusive, and carries a [2]-year confidentiality term. Please let us know if you have edits or are ready for signature.","Mac, Windows, Microsoft Word, Outlook, Gmail, iOS, Chrome/Edge/Firefox",Yes (100% local-only mode without cloud account available),https://slashtype.co/snippet-packs,CC BY 4.0 (Slashtype — slashtype.co)
+Legal Ops & Law Firms,/retainer,Engagement Letter & Retainer Follow-Up,"Following up on the engagement letter sent on [Date] for [Matter Name]. Once executed and the initial retainer of [Amount] is received, we will immediately commence work on [First Deliverable].","Mac, Windows, Microsoft Word, Outlook, Gmail, iOS, Chrome/Edge/Firefox",Yes (100% local-only mode without cloud account available),https://slashtype.co/snippet-packs,CC BY 4.0 (Slashtype — slashtype.co)
+Legal Ops & Law Firms,/status-l,Weekly Matter Status Update,Matter Update — [Matter Name] (Week of [Date]): Completed: [Completed Items]. Next Steps: [Upcoming Milestones]. Pending From Client: [Client Action Items].,"Mac, Windows, Microsoft Word, Outlook, Gmail, iOS, Chrome/Edge/Firefox",Yes (100% local-only mode without cloud account available),https://slashtype.co/snippet-packs,CC BY 4.0 (Slashtype — slashtype.co)
