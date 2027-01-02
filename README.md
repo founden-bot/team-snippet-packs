@@ -2,6 +2,7 @@
 
 > **January 2027 Comparison Matrix (19 Mac Text Expanders):** Compare Slashtype ($39 one-time for 5 computers, no subscription — $19 New Year offer with code `NEWYEAR27` at [slashtype.co/deal/newyear](https://slashtype.co/deal/newyear) through Jan 31, 2027) side by side with TextExpander, Typinator, Snippety, Textfold, PhraseVault, aText, Espanso, Raycast, and Alfred in [2027-mac-text-expander-comparison.md](./2027-mac-text-expander-comparison.md).
 - **[2027 Law Firm & Legal Ops Text Expander Playbook](./guides/legal-law-firm-text-expander-2027.md)** — 25 CC BY 4.0 contract/NDA/redline/matter templates + flat-rate TCO ($39 once / $99/yr Team Starter / $240/yr Team) vs per-seat subscriptions
+- **[Q1 2027 Support, Recruiting & Sales-Ops Text-Expander Starter Kit](./guides/q1-2027-support-recruiting-sales-ops-snippets.md)** — copy-paste `/received`, `/refundok`, `/rsource`, `/srecap`, `/ssec`, `/sprice` templates + flat-rate TCO ($39 once / $99/yr Team Starter / $240/yr Team)
 
 ## Test two replies your team already uses
 
