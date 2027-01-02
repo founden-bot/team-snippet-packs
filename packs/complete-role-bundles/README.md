@@ -25,3 +25,8 @@ Every shortcut uses non-overlapping `/keyword` triggers, Tab-through `[blanks]`,
 - **Migrate in 60 seconds:** Drop your existing TextExpander CSV, Raycast JSON, Alfred `.alfredsnippets`, Espanso YAML, aText, or Text Blaze export into [slashtype.co/import-snippets](https://slashtype.co/import-snippets) or compare your exact team cost at [slashtype.co/switch](https://slashtype.co/switch).
 
 License: [CC BY 4.0](../../LICENSE) — free to copy, modify, and use commercially across your team.
+
+## Complete Veterinary Practice Bundle (28 Shortcuts)
+
+- 28 blank, prefix-free veterinary SOAP, physical exam, dental COHAT, surgery/GI/ear/derm discharge, lab callback, Rx dosing, ER triage, and relief-vet handoff templates: [`complete-veterinary-desk.csv`](./complete-veterinary-desk.csv), [`complete-veterinary-desk.json`](./complete-veterinary-desk.json), [`complete-veterinary-desk.yml`](./complete-veterinary-desk.yml)
+- Live workbench: https://slashtype.co/veterinary-text-expander
