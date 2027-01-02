@@ -6,6 +6,15 @@
 - **[2027 Law Firm & Legal Ops Text Expander Playbook](./guides/legal-law-firm-text-expander-2027.md)** — 25 CC BY 4.0 contract/NDA/redline/matter templates + flat-rate TCO ($39 once / $99/yr Team Starter / $240/yr Team) vs per-seat subscriptions
 - **[Q1 2027 Support, Recruiting & Sales-Ops Text-Expander Starter Kit](./guides/q1-2027-support-recruiting-sales-ops-snippets.md)** — copy-paste `/received`, `/refundok`, `/rsource`, `/srecap`, `/ssec`, `/sprice` templates + flat-rate TCO ($39 once / $99/yr Team Starter / $240/yr Team)
 
+## Multi-Format Vertical Switcher Kits & Format Converter (`v2027.01.2-switcher-packs`)
+
+Ready-to-import **Raycast JSON**, **TextExpander / Slashtype CSV**, and **Espanso YAML** bundles plus a zero-dependency Python 3 converter ([`tools/convert_snippets.py`](./tools/convert_snippets.py)) for **TextExpander CSV, Raycast JSON, Espanso YAML, and macOS `Text Substitutions.plist`**:
+
+- **All 4 Vertical ZIP Bundles + Converter Release:** https://github.com/founden-bot/team-snippet-packs/releases/tag/v2027.01.2-switcher-packs
+- **Browse Multi-Format Kits (Support Ops, Clinical Zero-PHI, Legal/Paralegal, Recruiting):** [`switcher-kits/README.md`](./switcher-kits/README.md)
+- **Personal Lifetime (`$19` once with code `NEWYEAR27` through Jan 31, 2027; reg. `$39` once for 5 Macs/PCs):** https://slashtype.co/deal/newyear
+- **Team Starter (`$99/yr` flat for up to 10 Macs/PCs through Mar 31, 2027 — saves `$3,303` over 3 years vs TextExpander Business):** https://slashtype.co/teams
+
 ## Test two replies your team already uses
 
 Pick one routine answer and one that changes often, such as a delivery estimate. [Preview your own replies in Slashtype](https://slashtype.co/import-team-replies?utm_source=github-packs&utm_medium=readme&utm_campaign=team_import&utm_content=packs) from a spreadsheet, an Intercom shared macro CSV or a Zendesk List Macros JSON file. For a spreadsheet, copy these headings and your approved wording. Leave out customer details and private notes.
