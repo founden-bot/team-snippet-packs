@@ -17,7 +17,7 @@ $19 once lifetime New Year deal (code NEWYEAR27, through Jan 31, 2027, reg. $39 
 $99/yr flat Team Starter (up to 10 Macs/PCs, through Mar 31, 2027):
   https://slashtype.co/teams
 """
-import argparse, csv, io, json, plistlib, re, sys
+import argparse, csv, io, json, plistlib, re, sys, uuid, zipfile
 from pathlib import Path
 
 
@@ -142,6 +142,25 @@ def dump_espanso(rows):
     return "\n".join(out) + "\n"
 
 
+
+
+def dump_alfred_zip(rows, out_path: Path):
+    with zipfile.ZipFile(out_path, "w", zipfile.ZIP_DEFLATED) as zf:
+        zf.writestr("info.plist", plistlib.dumps({"snippetkeywordprefix": "", "snippetkeywordsuffix": ""}))
+        for r in rows:
+            uid = str(uuid.uuid4()).upper()
+            payload = {
+                "alfredsnippet": {
+                    "snippet": r["text"],
+                    "uid": uid,
+                    "name": r["name"],
+                    "keyword": r["keyword"],
+                }
+            }
+            safe = re.sub(r"[^A-Za-z0-9_-]+", "_", r["name"])[:40] or "snippet"
+            zf.writestr(f"{safe} [{uid}].json", json.dumps(payload, indent=2, ensure_ascii=False))
+
+
 def detect_and_load(path: Path):
     suf = path.suffix.lower()
     raw = path.read_bytes()
@@ -158,7 +177,7 @@ def detect_and_load(path: Path):
 def main():
     p = argparse.ArgumentParser(description="Convert snippet libraries between TextExpander CSV, Raycast JSON, Espanso YAML, macOS .plist, and Slashtype CSV.")
     p.add_argument("input", type=Path, help="Input file (.csv, .json, .yml, .yaml, .plist)")
-    p.add_argument("--to", required=True, choices=["csv", "raycast", "espanso"], help="Output format")
+    p.add_argument("--to", required=True, choices=["csv", "raycast", "espanso", "alfred"], help="Output format")
     p.add_argument("-o", "--output", type=Path, help="Output file (defaults to stdout)")
     p.add_argument("--slash", action="store_true", help="Prefix bare keywords with /")
     args = p.parse_args()
@@ -168,6 +187,12 @@ def main():
         for r in rows:
             r["keyword"] = normalize_keyword(r["keyword"], ensure_slash=True)
 
+    if args.to == "alfred":
+        if not args.output:
+            sys.exit("--to alfred requires -o <output.alfredsnippets>")
+        dump_alfred_zip(rows, args.output)
+        print(f"Converted {len(rows)} snippets -> {args.output}", file=sys.stderr)
+        return
     if args.to == "csv":
         res = dump_csv(rows)
     elif args.to == "raycast":

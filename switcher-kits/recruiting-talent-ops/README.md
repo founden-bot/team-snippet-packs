@@ -6,6 +6,7 @@ Every file in this folder is formatted for instant import into your current or n
 - [`raycast-snippets.json`](./raycast-snippets.json) — import into **Raycast** (`Import Snippets`) or **Slashtype**
 - [`textexpander-slashtype.csv`](./textexpander-slashtype.csv) — import into **Slashtype**, **TextExpander**, or **aText**
 - [`espanso-matches.yml`](./espanso-matches.yml) — drop into your **Espanso** `match/` directory
+- [`slashtype-recruiting-talent-ops.alfredsnippets`](./slashtype-recruiting-talent-ops.alfredsnippets) — double-click to import directly into **Alfred Powerpack** or drop into **Slashtype** — drop into your **Espanso** `match/` directory
 
 ## 1-Click Import & 2027 Zero-Subscription Pricing
 

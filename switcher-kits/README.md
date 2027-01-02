@@ -11,7 +11,7 @@ Ready-to-import CC BY 4.0 snippet libraries for **Support Ops**, **Clinical / Me
 
 | Vertical Kit | Shortcuts | Formats Included | 1-Click Slashtype Import |
 | :--- | :---: | :--- | :--- |
-| [Mac & Windows Customer Support & Helpdesk Ops Pack](./support-ops/README.md) | 12 | Raycast `.json`, TextExpander/Slashtype `.csv`, Espanso `.yml` | [Import into Slashtype](https://slashtype.co/app/import?pack=zendesk-intercom-support-pack) |
-| [Zero-PHI Clinical, Medical & Therapy SOAP/DAP Dot-Phrases Pack](./clinical-zero-phi/README.md) | 20 | Raycast `.json`, TextExpander/Slashtype `.csv`, Espanso `.yml` | [Import into Slashtype](https://slashtype.co/app/import?pack=clinicians-soap-notes) |
-| [Legal & Paralegal Contract, Redline & Matter Ops Pack](./legal-paralegal-ops/README.md) | 12 | Raycast `.json`, TextExpander/Slashtype `.csv`, Espanso `.yml` | [Import into Slashtype](https://slashtype.co/app/import?pack=legal-contracts) |
-| [Recruiting, Sourcing & Hiring Ops Pack](./recruiting-talent-ops/README.md) | 20 | Raycast `.json`, TextExpander/Slashtype `.csv`, Espanso `.yml` | [Import into Slashtype](https://slashtype.co/app/import?pack=technical-recruiter) |
+| [Mac & Windows Customer Support & Helpdesk Ops Pack](./support-ops/README.md) | 12 | Raycast `.json`, Alfred `.alfredsnippets`, TextExpander/Slashtype `.csv`, Espanso `.yml` | [Import into Slashtype](https://slashtype.co/app/import?pack=zendesk-intercom-support-pack) |
+| [Zero-PHI Clinical, Medical & Therapy SOAP/DAP Dot-Phrases Pack](./clinical-zero-phi/README.md) | 20 | Raycast `.json`, Alfred `.alfredsnippets`, TextExpander/Slashtype `.csv`, Espanso `.yml` | [Import into Slashtype](https://slashtype.co/app/import?pack=clinicians-soap-notes) |
+| [Legal & Paralegal Contract, Redline & Matter Ops Pack](./legal-paralegal-ops/README.md) | 12 | Raycast `.json`, Alfred `.alfredsnippets`, TextExpander/Slashtype `.csv`, Espanso `.yml` | [Import into Slashtype](https://slashtype.co/app/import?pack=legal-contracts) |
+| [Recruiting, Sourcing & Hiring Ops Pack](./recruiting-talent-ops/README.md) | 20 | Raycast `.json`, Alfred `.alfredsnippets`, TextExpander/Slashtype `.csv`, Espanso `.yml` | [Import into Slashtype](https://slashtype.co/app/import?pack=technical-recruiter) |
