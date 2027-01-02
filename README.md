@@ -299,3 +299,14 @@ New CC0 multi-format packs (CSV, Raycast JSON, Espanso YAML, Slashtype JSON) for
 ## Full 2027 Documentation & No-Subscription Comparison
 - **Docs & 2027 Mac/Windows Comparison Matrix (10+ apps vs TextExpander, Text Blaze & Typedesk):** [founden-bot.github.io/slashtype-docs](https://founden-bot.github.io/slashtype-docs/)
 - **Live MCP & A2A Directories:** Listed on Official MCP Registry (`co.slashtype/slashtype`), [A2A Directory](https://a2a.directory/agents/slashtype), Glama, and `mcpub.dev` (`https://slashtype.co/api/mcp` & `https://slashtype.co/api/mcp/library`).
+
+### January 2027 Open-Access Benchmarks, Slide Deck & Vertical Playbooks
+- **Read the Docs 2027 Hub & `llms.txt`:** [slashtype.readthedocs.io](https://slashtype.readthedocs.io/en/latest/) ([`llms.txt`](https://slashtype.readthedocs.io/en/latest/llms.txt))
+- **6-Slide Executive Team TCO PDF Deck (Jan 2027 — $297 vs $3,600 for 10 PCs, $720 vs $9,000 for 25 PCs):** [Download PDF](https://founden-bot.github.io/slashtype-docs/assets/Slashtype-2027-Team-TCO-Deck.pdf)
+- **67-Row 5-Department Snippet Library CSV (CC BY 4.0 — Support, Recruiting, Sales Ops, Clinical Zero-PHI, Legal Ops):** [`packs/slashtype-2027-5-department-snippet-library-cc-by-4.csv`](packs/slashtype-2027-5-department-snippet-library-cc-by-4.csv) ([Direct Download](https://founden-bot.github.io/slashtype-docs/assets/Slashtype-2027-5-Department-Snippet-Library-CC-BY-4.csv))
+- **RPubs Benchmark Report #1 (10-App Pricing & 3-Year TCO):** [rpubs.com/slashtype/2027-text-expander-pricing-and-team-tco-benchmark](https://rpubs.com/slashtype/2027-text-expander-pricing-and-team-tco-benchmark)
+- **RPubs Playbook #2 (4-Vertical Workflows: Support, Recruiting, Clinical Zero-PHI & Legal Ops):** [rpubs.com/slashtype/2027-support-recruiting-clinical-legal-text-expander-workflows](https://rpubs.com/slashtype/2027-support-recruiting-clinical-legal-text-expander-workflows)
+- **Substack Switcher & TCO Guide:** [Switching Off TextExpander, Text Blaze & Typedesk in 2027](https://slashtype.substack.com/p/switching-off-textexpander-text-blaze)
+- **Telegraph Guides:** [10-App No-Subscription Comparison](https://telegra.ph/Best-Text-Expanders-for-Mac--Windows-Without-a-Subscription-in-2027-10-Apps-Compared-01-02) · [4-Vertical Team TCO Guide](https://telegra.ph/Best-Text-Expander-for-Support-Recruiting-Medical--Legal-Teams-in-2027-Flat-Rate-vs-Per-Seat-TCO-01-02)
+- **Curated Research Index (Are.na):** [2027 No-Subscription Text Expanders & Cross-Platform Snippet Benchmarks](https://www.are.na/slashtype-research/2027-no-subscription-text-expanders-cross-platform-snippet-benchmarks)
+- **New Year 2027 Offer (Through Jan 31, 2027):** Personal Lifetime **$19** once with code `NEWYEAR27` (reg. $39) at [slashtype.co/deal/newyear](https://slashtype.co/deal/newyear) · Flat-rate Team Starter **$99/yr** (10 computers) / Team **$240/yr** (25 computers) at [slashtype.co/team](https://slashtype.co/team).
